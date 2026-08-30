@@ -1,0 +1,202 @@
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={theme:{extend:{"colors":{"primary-container":"#008468","tertiary":"#994034","surface-container-low":"#f2f4f5","on-error":"#ffffff","secondary-fixed":"#d7e5e2","on-secondary-fixed-variant":"#3d4947","tertiary-fixed":"#ffdad4","text-primary":"#222222","on-background":"#191c1d","on-tertiary":"#ffffff","secondary-container":"#d7e5e2","outline-variant":"#bccac2","surface-dim":"#d8dadb","on-secondary-container":"#5a6765","on-error-container":"#93000a","inverse-surface":"#2e3132","inverse-primary":"#63dbb6","primary-fixed-dim":"#63dbb6","on-tertiary-fixed-variant":"#7d2c21","primary":"#006952","surface-container-high":"#e6e8e9","on-tertiary-container":"#fffbff","on-surface":"#191c1d","error-container":"#ffdad6","primary-fixed":"#81f8d1","surface-container":"#eceeef","on-secondary-fixed":"#121e1c","surface-container-lowest":"#ffffff","surface-tint":"#006b54","on-secondary":"#ffffff","secondary":"#54615f","on-surface-variant":"#3d4944","on-primary":"#ffffff","surface":"#f8fafb","on-primary-fixed-variant":"#00513e","secondary-fixed-dim":"#bcc9c7","tertiary-fixed-dim":"#ffb4a8","on-primary-fixed":"#002117","outline":"#6d7a74","idbi-accent":"#F16522","idbi-deep":"#00836C","surface-variant":"#e1e3e4","inverse-on-surface":"#eff1f2","on-tertiary-fixed":"#410100","error":"#ba1a1a","surface-container-highest":"#e1e3e4","surface-bright":"#f8fafb","white":"#FFFFFF","on-primary-container":"#f5fff8","tertiary-container":"#b8584a","background":"#f8fafb"},"borderRadius":{"DEFAULT":"0.125rem","lg":"0.25rem","xl":"0.5rem","full":"0.75rem"},"spacing":{"sidebar-width":"260px","gutter":"16px","sidebar-indent":"12px","component-padding-y":"12px","component-padding-x":"16px","container-margin":"24px"},"fontFamily":{"display-lg-mobile":["Montserrat"],"headline-sm":["Montserrat"],"display-lg":["Montserrat"],"label-md":["Montserrat"],"headline-md":["Montserrat"],"body-md":["Montserrat"],"body-lg":["Montserrat"]},"fontSize":{"display-lg-mobile":["26px",{"lineHeight":"32px","fontWeight":"700"}],"headline-sm":["20px",{"lineHeight":"28px","fontWeight":"600"}],"display-lg":["32px",{"lineHeight":"40px","letterSpacing":"-0.02em","fontWeight":"700"}],"label-md":["12px",{"lineHeight":"16px","letterSpacing":"0.05em","fontWeight":"600"}],"headline-md":["24px",{"lineHeight":"32px","fontWeight":"600"}],"body-md":["14px",{"lineHeight":"20px","fontWeight":"400"}],"body-lg":["16px",{"lineHeight":"24px","fontWeight":"400"}]}}}}</script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@100..900&display=swap" rel="stylesheet"/></head><body class="bg-surface font-body-md text-on-surface"><aside class="fixed left-0 top-0 h-full w-sidebar-width bg-surface-container-lowest shadow-[1px_0_0_rgba(0,0,0,0.05)] z-50 flex flex-col overflow-y-auto"><div class="p-6 flex items-center gap-3 border-b border-surface-variant"><div class="w-10 h-10 bg-primary rounded-lg flex items-center justify-center"><span class="material-symbols-outlined text-on-primary">account_balance</span></div><div class="flex flex-col"><span class="font-headline-sm text-[16px] text-primary leading-tight uppercase font-bold tracking-tight">IDBI Bank</span><span class="text-label-md text-on-surface-variant uppercase">Tax Application</span></div></div><nav class="flex-1 py-4 px-3 flex flex-col gap-1" data-active-classes="bg-secondary-fixed text-primary font-semibold"><a aria-current="page" class="flex items-center px-4 py-3 rounded-xl transition-all gap-3 bg-secondary-fixed text-primary font-semibold" data-path="dashboard" href="#"><span class="material-symbols-outlined text-[20px]">dashboard</span><span class="font-body-md">Dashboard</span></a><div class="px-4 py-3 mt-4 mb-1 text-label-md text-on-surface-variant uppercase tracking-widest font-bold">Query Management</div><a class="flex items-center px-4 py-2 ml-sidebar-indent rounded-xl text-on-surface-variant hover:bg-surface-container transition-all gap-3" data-path="query-bucket" href="#"><span class="material-symbols-outlined text-[20px]">inventory_2</span><span class="font-body-md">Query Bucket</span></a><a class="flex items-center px-4 py-2 ml-sidebar-indent rounded-xl text-on-surface-variant hover:bg-surface-container transition-all gap-3" data-path="my-queries" href="#"><span class="material-symbols-outlined text-[20px]">person_search</span><span class="font-body-md">My Queries</span></a><a class="flex items-center px-4 py-2 ml-sidebar-indent rounded-xl text-on-surface-variant hover:bg-surface-container transition-all gap-3" data-path="all-queries" href="#"><span class="material-symbols-outlined text-[20px]">view_list</span><span class="font-body-md">All Queries</span></a><div class="px-4 py-3 mt-4 mb-1 text-label-md text-on-surface-variant uppercase tracking-widest font-bold">Knowledge Repository</div><a class="flex items-center px-4 py-2 ml-sidebar-indent rounded-xl text-on-surface-variant hover:bg-surface-container transition-all gap-3" data-path="search-knowledge" href="#"><span class="material-symbols-outlined text-[20px]">search</span><span class="font-body-md">Search Knowledge</span></a><a class="flex items-center px-4 py-2 ml-sidebar-indent rounded-xl text-on-surface-variant hover:bg-surface-container transition-all gap-3" data-path="faqs" href="#"><span class="material-symbols-outlined text-[20px]">quiz</span><span class="font-body-md">FAQs</span></a><a class="flex items-center px-4 py-2 ml-sidebar-indent rounded-xl text-on-surface-variant hover:bg-surface-container transition-all gap-3" data-path="advisories" href="#"><span class="material-symbols-outlined text-[20px]">assignment_late</span><span class="font-body-md">Advisories</span></a><a class="flex items-center px-4 py-2 ml-sidebar-indent rounded-xl text-on-surface-variant hover:bg-surface-container transition-all gap-3" data-path="circulars" href="#"><span class="material-symbols-outlined text-[20px]">history_edu</span><span class="font-body-md">Circulars</span></a><a class="flex items-center px-4 py-2 ml-sidebar-indent rounded-xl text-on-surface-variant hover:bg-surface-container transition-all gap-3" data-path="clarifications" href="#"><span class="material-symbols-outlined text-[20px]">task_alt</span><span class="font-body-md">Clarifications</span></a><a class="flex items-center px-4 py-2 ml-sidebar-indent rounded-xl text-on-surface-variant hover:bg-surface-container transition-all gap-3" data-path="guidance-notes" href="#"><span class="material-symbols-outlined text-[20px]">description</span><span class="font-body-md">Guidance Notes</span></a><div class="px-4 py-3 mt-4 mb-1 text-label-md text-on-surface-variant uppercase tracking-widest font-bold">Knowledge Management</div><a class="flex items-center px-4 py-2 ml-sidebar-indent rounded-xl text-on-surface-variant hover:bg-surface-container transition-all gap-3" data-path="create-faq" href="#"><span class="material-symbols-outlined text-[20px]">add_box</span><span class="font-body-md">Create FAQ</span></a><a class="flex items-center px-4 py-2 ml-sidebar-indent rounded-xl text-on-surface-variant hover:bg-surface-container transition-all gap-3" data-path="upload-knowledge" href="#"><span class="material-symbols-outlined text-[20px]">cloud_upload</span><span class="font-body-md">Upload Knowledge Document</span></a><a class="flex items-center px-4 py-3 mt-4 rounded-xl text-on-surface-variant hover:bg-surface-container transition-all gap-3" data-path="notifications" href="#"><span class="material-symbols-outlined text-[20px]">notifications</span><span class="font-body-md">Notifications</span></a></nav></aside><div class="pl-sidebar-width min-h-screen flex flex-col"><header class="fixed top-0 left-sidebar-width right-0 h-16 bg-surface-container-lowest/80 backdrop-blur-md shadow-[0_1px_4px_rgba(0,0,0,0.04)] z-40 flex items-center justify-between px-container-margin"><div class="flex items-center gap-4"></div><div class="flex items-center gap-6"><button class="relative p-2 text-on-surface-variant hover:bg-surface-container rounded-full transition-colors"><span class="material-symbols-outlined">notifications</span><span class="absolute top-2 right-2 w-2 h-2 bg-error rounded-full"></span></button><div class="flex items-center gap-3 pl-4 border-l border-surface-variant"><div class="text-right flex flex-col"><span class="font-label-md text-on-surface leading-none">Corporate Tax Cell</span><span class="text-[10px] text-on-surface-variant uppercase tracking-tighter">Corporate Office</span></div><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="flex-1 pt-16 bg-surface-container-low px-container-margin py-container-margin"><div class="flex flex-col w-full gap-8">
+<!-- Header Section -->
+<div class="flex flex-col gap-2">
+<div class="flex items-center gap-2 text-label-md text-on-surface-variant uppercase tracking-widest font-bold">
+<span>Knowledge Management</span>
+<span class="material-symbols-outlined text-[16px]">chevron_right</span>
+<span class="text-primary">Create FAQ</span>
+</div>
+<div class="flex items-center justify-between">
+<div>
+<h1 class="font-display-lg text-on-surface m-0 p-0">Create FAQ</h1>
+<p class="font-body-lg text-on-surface-variant mt-1">Create reusable tax knowledge for Branch users and authorized application users.</p>
+</div>
+<!-- Decorative element: Progress/Status -->
+<div class="flex items-center gap-3 bg-surface-container-lowest shadow-sm p-2 pr-4 rounded-full">
+<div class="w-10 h-10 rounded-full bg-secondary-fixed flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[20px]">edit_document</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-md text-on-surface-variant">STATUS</span>
+<span class="font-body-md text-on-surface font-semibold leading-none">Drafting</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Main Workspace Grid -->
+<div class="grid grid-cols-1 xl:grid-cols-12 gap-gutter items-start">
+<!-- Left Column (65%) -->
+<div class="xl:col-span-8 flex flex-col gap-6">
+<!-- FAQ Content Card -->
+<section class="bg-surface-container-lowest shadow-md rounded-xl p-8 flex flex-col gap-8">
+<div class="flex items-center gap-3 text-primary mb-2">
+<span class="material-symbols-outlined">quiz</span>
+<h2 class="font-headline-sm text-on-surface">FAQ Content</h2>
+</div>
+<div class="flex flex-col gap-2">
+<label class="font-label-md text-on-surface-variant uppercase tracking-widest" for="question">Question <span class="text-error">*</span></label>
+<input class="w-full bg-surface-container-low hover:bg-surface-container focus:bg-surface-container focus:shadow-[inset_0_-2px_0_0_#006952] outline-none text-body-lg text-on-surface p-4 rounded-t-lg transition-all shadow-[inset_0_-1px_0_0_#bccac2]" id="question" placeholder="Enter the frequently asked question..." type="text"/>
+</div>
+<div class="flex flex-col gap-2">
+<label class="font-label-md text-on-surface-variant uppercase tracking-widest" for="answer">Answer <span class="text-error">*</span></label>
+<div class="flex flex-col rounded-xl overflow-hidden shadow-sm">
+<!-- Rich Text Toolbar -->
+<div class="bg-surface-container flex items-center gap-1 p-2">
+<button class="w-8 h-8 rounded hover:bg-surface-variant text-on-surface-variant flex items-center justify-center transition-colors"><span class="material-symbols-outlined text-[18px]">format_bold</span></button>
+<button class="w-8 h-8 rounded hover:bg-surface-variant text-on-surface-variant flex items-center justify-center transition-colors"><span class="material-symbols-outlined text-[18px]">format_italic</span></button>
+<button class="w-8 h-8 rounded hover:bg-surface-variant text-on-surface-variant flex items-center justify-center transition-colors"><span class="material-symbols-outlined text-[18px]">format_underlined</span></button>
+<div class="w-px h-5 bg-outline-variant mx-1"></div>
+<button class="w-8 h-8 rounded hover:bg-surface-variant text-on-surface-variant flex items-center justify-center transition-colors"><span class="material-symbols-outlined text-[18px]">format_list_bulleted</span></button>
+<button class="w-8 h-8 rounded hover:bg-surface-variant text-on-surface-variant flex items-center justify-center transition-colors"><span class="material-symbols-outlined text-[18px]">format_list_numbered</span></button>
+<div class="w-px h-5 bg-outline-variant mx-1"></div>
+<button class="w-8 h-8 rounded hover:bg-surface-variant text-on-surface-variant flex items-center justify-center transition-colors"><span class="material-symbols-outlined text-[18px]">link</span></button>
+</div>
+<!-- Editor Area -->
+<textarea class="w-full bg-surface-container-lowest outline-none text-body-lg text-on-surface p-4 resize-y" id="answer" placeholder="Enter a clear and reusable answer..." rows="8"></textarea>
+</div>
+</div>
+</section>
+<!-- Supporting References Card -->
+<section class="bg-surface-container-lowest shadow-md rounded-xl p-8 flex flex-col gap-6">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-3 text-primary">
+<span class="material-symbols-outlined">library_books</span>
+<h2 class="font-headline-sm text-on-surface">Supporting References</h2>
+</div>
+<span class="font-label-md text-on-surface-variant bg-surface-container px-3 py-1 rounded-full">Optional</span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<button class="flex items-center justify-center gap-2 p-6 bg-surface-container-low hover:bg-surface-container text-primary rounded-xl transition-all shadow-[inset_0_0_0_1px_#008468]">
+<span class="material-symbols-outlined">add_link</span>
+<span class="font-label-md tracking-widest uppercase">Add Reference</span>
+</button>
+<button class="flex flex-col items-center justify-center gap-2 p-6 bg-surface-container-low hover:bg-surface-container text-on-surface-variant rounded-xl transition-all">
+<span class="material-symbols-outlined text-[32px] text-outline">upload_file</span>
+<span class="font-label-md tracking-widest uppercase">Attach Document</span>
+</button>
+</div>
+</section>
+</div>
+<!-- Right Column (35%) -->
+<div class="xl:col-span-4 flex flex-col gap-6">
+<!-- Knowledge Classification -->
+<section class="bg-surface-container-lowest shadow-md rounded-xl p-6 flex flex-col gap-6">
+<h2 class="font-headline-sm text-on-surface flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">category</span>
+          Classification
+        </h2>
+<div class="flex flex-col gap-4">
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-on-surface-variant uppercase tracking-widest">Tax Type <span class="text-error">*</span></label>
+<select class="w-full bg-surface-container-low hover:bg-surface-container focus:bg-surface-container outline-none text-body-md text-on-surface p-3 rounded-lg appearance-none shadow-[inset_0_-1px_0_0_#bccac2]">
+<option>Direct Tax</option>
+<option>Indirect Tax (GST)</option>
+<option>FATCA / CRS</option>
+</select>
+</div>
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-on-surface-variant uppercase tracking-widest">Category <span class="text-error">*</span></label>
+<select class="w-full bg-surface-container-low hover:bg-surface-container outline-none text-body-md text-on-surface p-3 rounded-lg appearance-none shadow-[inset_0_-1px_0_0_#bccac2]">
+<option value="">Select Category</option>
+<option>TDS Returns</option>
+<option>Tax Remittance</option>
+<option>Assessment</option>
+</select>
+</div>
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-on-surface-variant uppercase tracking-widest">Subcategory</label>
+<select class="w-full bg-surface-container-low hover:bg-surface-container outline-none text-body-md text-on-surface p-3 rounded-lg appearance-none shadow-[inset_0_-1px_0_0_#bccac2]">
+<option value="">Select Subcategory</option>
+<option>Form 16/16A</option>
+<option>Challan Correction</option>
+</select>
+</div>
+<div class="flex flex-col gap-2 mt-2">
+<label class="font-label-md text-on-surface-variant uppercase tracking-widest">Keywords / Tags</label>
+<div class="flex flex-wrap gap-2">
+<div class="flex items-center gap-1 bg-secondary-fixed text-on-secondary-fixed-variant px-3 py-1.5 rounded-full text-label-md">
+                Section 194Q
+                <button class="hover:text-error"><span class="material-symbols-outlined text-[14px]">close</span></button>
+</div>
+<div class="flex items-center gap-1 bg-secondary-fixed text-on-secondary-fixed-variant px-3 py-1.5 rounded-full text-label-md">
+                TDS
+                <button class="hover:text-error"><span class="material-symbols-outlined text-[14px]">close</span></button>
+</div>
+<button class="flex items-center gap-1 bg-surface-container hover:bg-surface-variant text-on-surface-variant px-3 py-1.5 rounded-full text-label-md transition-colors">
+<span class="material-symbols-outlined text-[14px]">add</span> Add Tag
+              </button>
+</div>
+</div>
+</div>
+</section>
+<!-- Applicability -->
+<section class="bg-surface-container-lowest shadow-md rounded-xl p-6 flex flex-col gap-6">
+<h2 class="font-headline-sm text-on-surface flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">rule</span>
+          Applicability
+        </h2>
+<div class="flex flex-col gap-4">
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-on-surface-variant uppercase tracking-widest">State / UT</label>
+<select class="w-full bg-surface-container-low hover:bg-surface-container outline-none text-body-md text-on-surface p-3 rounded-lg appearance-none shadow-[inset_0_-1px_0_0_#bccac2]">
+<option>Bank-wide / All India</option>
+<option>Maharashtra</option>
+<option>Delhi</option>
+</select>
+</div>
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-on-surface-variant uppercase tracking-widest">Financial Year</label>
+<select class="w-full bg-surface-container-low hover:bg-surface-container outline-none text-body-md text-on-surface p-3 rounded-lg appearance-none shadow-[inset_0_-1px_0_0_#bccac2]">
+<option>2023-24</option>
+<option>2024-25</option>
+<option>All Years</option>
+</select>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-on-surface-variant uppercase tracking-widest">Valid From</label>
+<input class="w-full bg-surface-container-low outline-none text-body-md text-on-surface p-3 rounded-lg shadow-[inset_0_-1px_0_0_#bccac2]" type="date"/>
+</div>
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-on-surface-variant uppercase tracking-widest">Valid To</label>
+<input class="w-full bg-surface-container-low outline-none text-body-md text-on-surface p-3 rounded-lg shadow-[inset_0_-1px_0_0_#bccac2]" type="date"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Similar Knowledge (Optional Search Panel) -->
+<section class="bg-surface-container shadow-sm rounded-xl p-6 flex flex-col gap-4">
+<div class="flex items-center justify-between">
+<h2 class="font-label-md uppercase tracking-widest text-on-surface-variant">Similar Entries Found</h2>
+<span class="bg-primary text-on-primary text-[10px] px-2 py-0.5 rounded-full font-bold">2</span>
+</div>
+<div class="flex flex-col gap-3">
+<!-- Item 1 -->
+<div class="bg-surface-container-lowest p-3 rounded-lg shadow-sm hover:shadow-md cursor-pointer transition-shadow">
+<h3 class="font-body-md font-semibold text-primary line-clamp-1">TDS deduction under 194Q</h3>
+<p class="text-[12px] text-on-surface-variant mt-1 line-clamp-2">Clarification regarding the deduction of tax at source on purchase of goods...</p>
+</div>
+<!-- Item 2 -->
+<div class="bg-surface-container-lowest p-3 rounded-lg shadow-sm hover:shadow-md cursor-pointer transition-shadow">
+<h3 class="font-body-md font-semibold text-primary line-clamp-1">Applicability of 194Q for FY 23-24</h3>
+<p class="text-[12px] text-on-surface-variant mt-1 line-clamp-2">Guidelines for branch staff regarding limits and threshold calculation...</p>
+</div>
+</div>
+</section>
+</div>
+</div>
+<!-- Footer Actions -->
+<div class="mt-8 pt-6 flex items-center justify-end gap-4 shadow-[0_-1px_0_0_#e1e3e4]">
+<button class="font-label-md uppercase tracking-widest text-on-surface-variant hover:text-error px-6 py-3 rounded-lg transition-colors">
+      Cancel
+    </button>
+<button class="font-label-md uppercase tracking-widest bg-secondary-fixed text-on-secondary-fixed-variant hover:bg-secondary-fixed-dim px-6 py-3 rounded-lg transition-colors shadow-sm">
+      Save Draft
+    </button>
+<button class="font-label-md uppercase tracking-widest bg-primary text-on-primary hover:bg-primary-container px-8 py-3 rounded-lg transition-colors shadow-md">
+      Save FAQ
+    </button>
+</div>
+</div></main></div></body></html>

@@ -1,0 +1,407 @@
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"on-primary":"#ffffff","on-tertiary-fixed-variant":"#3d4947","surface-tint":"#006b54","on-background":"#1a1c1e","tertiary-container":"#6a7775","background":"#f9f9fc","error":"#ba1a1a","on-surface":"#1a1c1e","secondary-fixed-dim":"#ffb77f","on-secondary-container":"#613100","inverse-on-surface":"#f0f0f3","secondary-container":"#ff8a00","on-secondary":"#ffffff","surface-container-lowest":"#ffffff","on-secondary-fixed-variant":"#6f3900","surface":"#FFFFFF","primary":"#006952","on-tertiary":"#ffffff","secondary-fixed":"#ffdcc4","error-container":"#ffdad6","outline":"#6d7a74","pending":"#FF8A00","on-tertiary-fixed":"#121e1c","inverse-primary":"#63dbb6","surface-container-low":"#f3f3f6","tertiary-fixed":"#d7e5e2","outline-variant":"#bccac2","page-bg":"#F5F7F8","on-primary-container":"#f5fff8","on-primary-fixed":"#002117","primary-container":"#008468","on-error":"#ffffff","inactive":"#9E9E9E","on-tertiary-container":"#f3fffc","surface-container":"#eeeef0","tertiary-fixed-dim":"#bcc9c7","tertiary":"#525f5d","primary-fixed-dim":"#63dbb6","on-secondary-fixed":"#2f1500","surface-variant":"#e2e2e5","surface-container-high":"#e8e8ea","info":"#0288D1","surface-container-highest":"#e2e2e5","inverse-surface":"#2f3133","on-error-container":"#93000a","secondary":"#914c00","primary-fixed":"#81f8d1","surface-dim":"#dadadc","on-surface-variant":"#3d4944","success":"#009B7A","critical":"#D32F2F","on-primary-fixed-variant":"#00513e","surface-bright":"#f9f9fc"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"stack-md":"16px","margin-desktop":"32px","unit":"4px","card-padding":"24px","stack-sm":"8px","stack-lg":"32px","margin-mobile":"16px","gutter-desktop":"24px"},"fontFamily":{"label-sm":["Inter"],"label-md":["Inter"],"body-lg":["Inter"],"headline-lg-mobile":["Inter"],"body-sm":["Inter"],"title-md":["Inter"],"headline-lg":["Inter"],"headline-xl":["Inter"],"body-md":["Inter"]},"fontSize":{"label-sm":["12px",{"lineHeight":"16px","letterSpacing":"0.05em","fontWeight":"600"}],"label-md":["14px",{"lineHeight":"16px","letterSpacing":"0.01em","fontWeight":"500"}],"body-lg":["18px",{"lineHeight":"28px","fontWeight":"400"}],"headline-lg-mobile":["24px",{"lineHeight":"32px","fontWeight":"600"}],"body-sm":["14px",{"lineHeight":"20px","fontWeight":"400"}],"title-md":["20px",{"lineHeight":"28px","fontWeight":"600"}],"headline-lg":["28px",{"lineHeight":"36px","letterSpacing":"-0.01em","fontWeight":"600"}],"headline-xl":["36px",{"lineHeight":"44px","letterSpacing":"-0.02em","fontWeight":"700"}],"body-md":["16px",{"lineHeight":"24px","fontWeight":"400"}]}}}}</script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet"/></head><body class="bg-page-bg font-body-md text-on-surface"><aside class="fixed left-0 top-0 h-full w-72 bg-surface z-50 border-r border-outline-variant flex flex-col"><div class="p-stack-lg border-b border-outline-variant flex items-center gap-unit"><div class="w-10 h-10 bg-primary-container rounded flex items-center justify-center"><span class="material-symbols-outlined text-on-primary-container">account_balance</span></div><div class="flex flex-col"><span class="font-title-md text-primary leading-none">IDBI BANK</span><span class="text-[10px] text-on-surface-variant font-label-sm uppercase tracking-widest">Central Tax Repo</span></div></div><nav class="flex-1 py-stack-md overflow-y-auto" data-active-classes="bg-surface-container-high text-primary border-l-4 border-primary"><a class="flex items-center px-6 py-3 text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all group" data-path="dashboard" href="#"><span class="material-symbols-outlined mr-4 group-hover:text-primary">dashboard</span><span class="font-label-md">Dashboard</span></a><a class="flex items-center px-6 py-3 text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all group" data-path="query-knowledge" href="#"><span class="material-symbols-outlined mr-4 group-hover:text-primary">quiz</span><span class="font-label-md">Query & Knowledge</span></a><a class="flex items-center px-6 py-3 text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all group" data-path="tax-management" href="#"><span class="material-symbols-outlined mr-4 group-hover:text-primary">account_balance_wallet</span><span class="font-label-md">Tax Management</span></a><a class="flex items-center px-6 py-3 text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all group" data-path="global-search" href="#"><span class="material-symbols-outlined mr-4 group-hover:text-primary">search</span><span class="font-label-md">Global Search</span></a><a aria-current="page" class="flex items-center px-6 py-3 transition-all group bg-surface-container-high text-primary border-l-4 border-primary" data-path="reports" href="#"><span class="material-symbols-outlined mr-4 group-hover:text-primary">analytics</span><span class="font-label-md">Reports</span></a><a class="flex items-center px-6 py-3 text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all group" data-path="notifications" href="#"><span class="material-symbols-outlined mr-4 group-hover:text-primary">notifications</span><span class="font-label-md">Notifications</span></a><a class="flex items-center px-6 py-3 text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all group" data-path="administration" href="#"><span class="material-symbols-outlined mr-4 group-hover:text-primary">admin_panel_settings</span><span class="font-label-md">Administration</span></a></nav></aside><div class="pl-72"><header class="fixed top-0 left-72 right-0 h-16 bg-primary z-40 flex items-center justify-between px-margin-desktop shadow-md"><div class="flex items-center gap-stack-md"><img alt="IDBI Logo" class="h-8 object-contain brightness-0 invert" src="https://lh3.googleusercontent.com/aida/AEtjO1X7haZys8r5v3BOODU_Gy48a5mxgv5oA8Yp6U1lpuoQrFOiiXKST1OSoJys35lFwos7Zi5iSTxG2QOAcmR4RoWyha_Y5tCltc8FJvgRgzcFboFWzDWl2FfZ5mJNAvAPpi8Sxhi1xpDatLtiz043XTD0jFqSrsfkzmdfrX2ZQKn5cLPLmyHN1yZXTEC-_TwV63zN8AWt4PtnLyJYN-8mmxOOpunzHtkTv2huF8tQGLJNcyZ7I8oRJR_vZKHxWINfLX3bgdOwzlkd"/><div class="h-6 w-[1px] bg-on-primary/30"></div><span class="text-on-primary font-title-md">Query Management System</span></div><div class="flex items-center gap-stack-md"><button class="p-2 text-on-primary hover:bg-on-primary/10 rounded-full transition-colors relative"><span class="material-symbols-outlined">notifications</span><span class="absolute top-2 right-2 w-2 h-2 bg-secondary rounded-full border-2 border-primary"></span></button><div class="flex items-center gap-stack-sm pl-stack-md border-l border-on-primary/30"><div class="text-right hidden lg:block"><div class="text-on-primary font-label-md">Finacle Admin</div><div class="text-on-primary/70 text-[10px] uppercase font-bold">IDBI-HO-TAX</div></div><img alt="Profile" class="w-9 h-9 rounded-full object-cover border-2 border-on-primary/50" src="https://lh3.googleusercontent.com/aida/AEtjO1WmhHFFtYduQNq8SrO2FvPEhH1771HLTmBRkk_WYvke-mIyWb3dIwXTYQ8tyQu7URVm725W4HQLbW_FWyfsH7hT1RxuBotp1G7Eii9ifr05XMhznfC98ZeKsr3_U5_Laez2jEP_D3y2mpUGotXoU0a-_e65TsQEYJ_c5hWnyowM9FvZTbWUbmQu5EKENiWvgOElyHtRYowTVOvXeN7Ezz_56cEX1PVoeKN0R2-E9QFLdOFfrEI75vSw5pA"/></div></div></header><main class="pt-16 min-h-screen"><div class="flex flex-col w-full min-h-screen bg-page-bg p-stack-lg gap-stack-lg">
+<!-- Header Section -->
+<div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-stack-md bg-surface p-card-padding rounded-xl shadow-sm border border-surface-variant">
+<div>
+<h1 class="font-headline-lg text-primary mb-1">Reports & Analytics Center</h1>
+<p class="font-body-sm text-on-surface-variant">Access, generate, and export detailed operational and compliance reports across all modules.</p>
+</div>
+<div class="flex items-center gap-stack-sm w-full md:w-auto">
+<div class="relative w-full md:w-64">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-outline">search</span>
+<input class="w-full pl-10 pr-4 py-2 bg-surface-container-low border border-outline-variant rounded-lg font-body-sm text-on-surface focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-colors" placeholder="Search reports..." type="text"/>
+</div>
+<button class="bg-primary-container text-on-primary-container px-4 py-2 rounded-lg font-label-md flex items-center gap-2 hover:bg-primary hover:text-on-primary transition-colors whitespace-nowrap border border-primary-container">
+<span class="material-symbols-outlined text-[18px]">filter_list</span>
+                Filter
+            </button>
+</div>
+</div>
+<!-- Main Content Layout -->
+<div class="flex flex-col lg:flex-row gap-stack-lg">
+<!-- Sidebar Navigation -->
+<div class="w-full lg:w-64 flex-shrink-0 flex flex-col gap-unit">
+<div class="font-label-sm text-on-surface-variant uppercase tracking-widest mb-2 px-3">Categories</div>
+<button class="flex items-center justify-between w-full px-4 py-3 bg-surface-container-high text-primary rounded-lg border-l-4 border-primary shadow-sm text-left group">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined">query_stats</span>
+<span class="font-label-md">Query Analytics</span>
+</div>
+<span class="bg-primary/10 text-primary px-2 py-0.5 rounded-full text-[10px] font-bold">12</span>
+</button>
+<button class="flex items-center justify-between w-full px-4 py-3 bg-transparent text-on-surface-variant hover:bg-surface-container rounded-lg border-l-4 border-transparent hover:border-outline-variant transition-colors text-left group">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined group-hover:text-primary">library_books</span>
+<span class="font-label-md">Knowledge Usage</span>
+</div>
+<span class="bg-surface-variant text-on-surface-variant px-2 py-0.5 rounded-full text-[10px] font-bold">8</span>
+</button>
+<button class="flex items-center justify-between w-full px-4 py-3 bg-transparent text-on-surface-variant hover:bg-surface-container rounded-lg border-l-4 border-transparent hover:border-outline-variant transition-colors text-left group">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined group-hover:text-primary">account_balance_wallet</span>
+<span class="font-label-md">Tax Collection</span>
+</div>
+<span class="bg-surface-variant text-on-surface-variant px-2 py-0.5 rounded-full text-[10px] font-bold">5</span>
+</button>
+<button class="flex items-center justify-between w-full px-4 py-3 bg-transparent text-on-surface-variant hover:bg-surface-container rounded-lg border-l-4 border-transparent hover:border-outline-variant transition-colors text-left group">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined group-hover:text-primary">fact_check</span>
+<span class="font-label-md">Compliance & Filing</span>
+</div>
+<span class="bg-surface-variant text-on-surface-variant px-2 py-0.5 rounded-full text-[10px] font-bold">15</span>
+</button>
+<button class="flex items-center justify-between w-full px-4 py-3 bg-transparent text-on-surface-variant hover:bg-surface-container rounded-lg border-l-4 border-transparent hover:border-outline-variant transition-colors text-left group">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined group-hover:text-primary">gavel</span>
+<span class="font-label-md">Litigation & Audit</span>
+</div>
+<span class="bg-surface-variant text-on-surface-variant px-2 py-0.5 rounded-full text-[10px] font-bold">9</span>
+</button>
+<div class="mt-stack-md bg-surface p-4 rounded-xl border border-surface-variant shadow-sm relative overflow-hidden group cursor-pointer hover:shadow-md transition-shadow">
+<div class="absolute inset-0 bg-gradient-to-br from-primary/5 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
+<div class="flex items-start gap-3 relative z-10">
+<div class="w-10 h-10 rounded-full bg-secondary-container/20 flex items-center justify-center flex-shrink-0 text-secondary-container">
+<span class="material-symbols-outlined">schedule_send</span>
+</div>
+<div>
+<h3 class="font-label-md text-on-surface mb-1">Scheduled Reports</h3>
+<p class="font-body-sm text-on-surface-variant text-[12px] leading-tight">Manage automated report deliveries</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Report Catalog Grid -->
+<div class="flex-1">
+<div class="flex items-center justify-between mb-4">
+<h2 class="font-title-md text-on-surface">Query Analytics</h2>
+<div class="flex items-center gap-2">
+<span class="font-label-sm text-on-surface-variant">Sort by:</span>
+<select class="bg-surface border border-outline-variant rounded-md px-2 py-1 font-body-sm text-on-surface focus:outline-none focus:border-primary">
+<option>Most Popular</option>
+<option>Recently Added</option>
+<option>Alphabetical</option>
+</select>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-stack-md">
+<!-- Report Card 1 (Active) -->
+<div class="bg-surface rounded-xl border border-primary ring-1 ring-primary/20 shadow-md p-card-padding flex flex-col h-full relative overflow-hidden transition-all">
+<div class="absolute top-0 right-0 w-24 h-24 bg-primary/5 rounded-bl-[100px] -z-10"></div>
+<div class="flex justify-between items-start mb-4">
+<div class="flex items-center gap-3">
+<div class="w-12 h-12 bg-primary-container text-on-primary-container rounded-lg flex items-center justify-center">
+<span class="material-symbols-outlined text-[24px]">trending_up</span>
+</div>
+<div>
+<h3 class="font-title-md text-primary leading-tight">Query Volume Trends</h3>
+<div class="flex gap-2 mt-1">
+<span class="bg-surface-container text-on-surface-variant px-2 py-0.5 rounded text-[10px] font-label-sm">Daily</span>
+<span class="bg-surface-container text-on-surface-variant px-2 py-0.5 rounded text-[10px] font-label-sm">Branch-wise</span>
+</div>
+</div>
+</div>
+<button class="text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined">more_vert</span>
+</button>
+</div>
+<p class="font-body-sm text-on-surface-variant mb-6 flex-1 line-clamp-3">
+                         Analyzes the number of queries raised across different branches over a specified time period. Helps identify branches with high query volumes and potential training needs.
+                     </p>
+<div class="bg-surface-container-lowest p-3 rounded-lg border border-outline-variant/50 mb-4">
+<div class="font-label-sm text-on-surface-variant mb-2">Available Filters:</div>
+<div class="flex flex-wrap gap-2">
+<span class="inline-flex items-center gap-1 bg-surface text-on-surface border border-outline-variant px-2 py-1 rounded-md text-[11px]"><span class="material-symbols-outlined text-[14px]">calendar_month</span> Date Range</span>
+<span class="inline-flex items-center gap-1 bg-surface text-on-surface border border-outline-variant px-2 py-1 rounded-md text-[11px]"><span class="material-symbols-outlined text-[14px]">account_tree</span> Branch</span>
+<span class="inline-flex items-center gap-1 bg-surface text-on-surface border border-outline-variant px-2 py-1 rounded-md text-[11px]"><span class="material-symbols-outlined text-[14px]">category</span> Tax Type</span>
+</div>
+</div>
+<div class="flex items-center justify-between mt-auto pt-4 border-t border-outline-variant/50">
+<div class="font-label-sm text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-success">check_circle</span>
+                             Updated Today
+                         </div>
+<div class="flex gap-2">
+<button class="bg-surface border border-primary text-primary px-3 py-1.5 rounded-lg font-label-md hover:bg-primary/5 transition-colors flex items-center gap-2" onclick="openReportModal()">
+<span class="material-symbols-outlined text-[18px]">visibility</span>
+                                 Preview
+                             </button>
+<button class="bg-primary text-on-primary px-3 py-1.5 rounded-lg font-label-md hover:bg-primary-container hover:text-on-primary-container transition-colors shadow-sm flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]">download</span>
+                                 Export
+                             </button>
+</div>
+</div>
+</div>
+<!-- Report Card 2 -->
+<div class="bg-surface rounded-xl border border-outline-variant p-card-padding flex flex-col h-full hover:shadow-md transition-shadow">
+<div class="flex justify-between items-start mb-4">
+<div class="flex items-center gap-3">
+<div class="w-12 h-12 bg-surface-container-high text-tertiary rounded-lg flex items-center justify-center border border-outline-variant">
+<span class="material-symbols-outlined text-[24px]">timer</span>
+</div>
+<div>
+<h3 class="font-title-md text-on-surface leading-tight">TAT Analysis</h3>
+<div class="flex gap-2 mt-1">
+<span class="bg-surface-container text-on-surface-variant px-2 py-0.5 rounded text-[10px] font-label-sm">Monthly</span>
+<span class="bg-surface-container text-on-surface-variant px-2 py-0.5 rounded text-[10px] font-label-sm">User-wise</span>
+</div>
+</div>
+</div>
+<button class="text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined">more_vert</span>
+</button>
+</div>
+<p class="font-body-sm text-on-surface-variant mb-6 flex-1 line-clamp-3">
+                         Turnaround Time (TAT) report for query resolution. Details average response times by Taxation Cell officers and highlights SLA breaches.
+                     </p>
+<div class="bg-surface-container-lowest p-3 rounded-lg border border-outline-variant/50 mb-4">
+<div class="font-label-sm text-on-surface-variant mb-2">Available Filters:</div>
+<div class="flex flex-wrap gap-2">
+<span class="inline-flex items-center gap-1 bg-surface text-on-surface border border-outline-variant px-2 py-1 rounded-md text-[11px]"><span class="material-symbols-outlined text-[14px]">calendar_month</span> Date Range</span>
+<span class="inline-flex items-center gap-1 bg-surface text-on-surface border border-outline-variant px-2 py-1 rounded-md text-[11px]"><span class="material-symbols-outlined text-[14px]">person</span> Assigned Officer</span>
+</div>
+</div>
+<div class="flex items-center justify-between mt-auto pt-4 border-t border-outline-variant/50">
+<div class="font-label-sm text-on-surface-variant">Last run: 2 days ago</div>
+<div class="flex gap-2">
+<button class="bg-surface border border-outline-variant text-on-surface px-3 py-1.5 rounded-lg font-label-md hover:bg-surface-container transition-colors flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]">download</span>
+                                 Generate
+                             </button>
+</div>
+</div>
+</div>
+<!-- Report Card 3 -->
+<div class="bg-surface rounded-xl border border-outline-variant p-card-padding flex flex-col h-full hover:shadow-md transition-shadow">
+<div class="flex justify-between items-start mb-4">
+<div class="flex items-center gap-3">
+<div class="w-12 h-12 bg-surface-container-high text-tertiary rounded-lg flex items-center justify-center border border-outline-variant">
+<span class="material-symbols-outlined text-[24px]">category</span>
+</div>
+<div>
+<h3 class="font-title-md text-on-surface leading-tight">Query Categorization</h3>
+<div class="flex gap-2 mt-1">
+<span class="bg-surface-container text-on-surface-variant px-2 py-0.5 rounded text-[10px] font-label-sm">Summary</span>
+</div>
+</div>
+</div>
+<button class="text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined">more_vert</span>
+</button>
+</div>
+<p class="font-body-sm text-on-surface-variant mb-6 flex-1 line-clamp-3">
+                         Breakdown of queries by subject category (e.g., ITC Reversal, RCM, E-Invoicing) to identify common pain points and knowledge gaps across the network.
+                     </p>
+<div class="bg-surface-container-lowest p-3 rounded-lg border border-outline-variant/50 mb-4">
+<div class="font-label-sm text-on-surface-variant mb-2">Available Filters:</div>
+<div class="flex flex-wrap gap-2">
+<span class="inline-flex items-center gap-1 bg-surface text-on-surface border border-outline-variant px-2 py-1 rounded-md text-[11px]"><span class="material-symbols-outlined text-[14px]">calendar_month</span> Date Range</span>
+<span class="inline-flex items-center gap-1 bg-surface text-on-surface border border-outline-variant px-2 py-1 rounded-md text-[11px]"><span class="material-symbols-outlined text-[14px]">flag</span> Priority</span>
+</div>
+</div>
+<div class="flex items-center justify-between mt-auto pt-4 border-t border-outline-variant/50">
+<div class="font-label-sm text-on-surface-variant">Last run: 1 week ago</div>
+<div class="flex gap-2">
+<button class="bg-surface border border-outline-variant text-on-surface px-3 py-1.5 rounded-lg font-label-md hover:bg-surface-container transition-colors flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]">download</span>
+                                 Generate
+                             </button>
+</div>
+</div>
+</div>
+</div>
+<!-- Pagination -->
+<div class="mt-8 flex items-center justify-between border-t border-outline-variant pt-4">
+<div class="font-body-sm text-on-surface-variant">Showing 1-3 of 12 reports</div>
+<div class="flex items-center gap-2">
+<button class="p-2 border border-outline-variant rounded-md text-on-surface-variant hover:bg-surface-container disabled:opacity-50" disabled="">
+<span class="material-symbols-outlined text-[20px]">chevron_left</span>
+</button>
+<button class="w-8 h-8 flex items-center justify-center rounded-md bg-primary text-on-primary font-label-md">1</button>
+<button class="w-8 h-8 flex items-center justify-center rounded-md border border-outline-variant hover:bg-surface-container font-label-md text-on-surface">2</button>
+<button class="w-8 h-8 flex items-center justify-center rounded-md border border-outline-variant hover:bg-surface-container font-label-md text-on-surface">3</button>
+<span class="text-on-surface-variant">...</span>
+<button class="p-2 border border-outline-variant rounded-md text-on-surface-variant hover:bg-surface-container">
+<span class="material-symbols-outlined text-[20px]">chevron_right</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Modal Overlay (Hidden by default, shown via JS) -->
+<div class="fixed inset-0 z-[100] flex items-center justify-center hidden" id="reportPreviewModal">
+<div class="absolute inset-0 bg-on-surface/50 backdrop-blur-sm" onclick="closeReportModal()"></div>
+<div class="bg-surface w-full max-w-4xl max-h-[90vh] rounded-xl shadow-2xl relative z-10 flex flex-col m-margin-mobile overflow-hidden transform scale-95 opacity-0 transition-all duration-200" id="modalContent">
+<!-- Modal Header -->
+<div class="flex items-center justify-between p-6 border-b border-outline-variant bg-surface-container-lowest">
+<div>
+<div class="flex items-center gap-3 mb-1">
+<div class="w-8 h-8 bg-primary-container text-on-primary-container rounded flex items-center justify-center">
+<span class="material-symbols-outlined text-[18px]">trending_up</span>
+</div>
+<h2 class="font-title-md text-on-surface">Query Volume Trends Preview</h2>
+</div>
+<p class="font-body-sm text-on-surface-variant">Configure parameters to generate report data.</p>
+</div>
+<button class="p-2 text-on-surface-variant hover:bg-surface-container rounded-full transition-colors" onclick="closeReportModal()">
+<span class="material-symbols-outlined">close</span>
+</button>
+</div>
+<!-- Modal Body -->
+<div class="p-6 overflow-y-auto flex-1 bg-page-bg">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Filters Column -->
+<div class="col-span-1 flex flex-col gap-4">
+<div class="bg-surface p-4 rounded-xl border border-outline-variant shadow-sm">
+<h3 class="font-label-md text-on-surface border-b border-outline-variant pb-2 mb-4">Parameters</h3>
+<div class="mb-4">
+<label class="block font-label-sm text-on-surface-variant mb-1">Date Range</label>
+<div class="flex items-center border border-outline-variant rounded-md overflow-hidden bg-surface-container-lowest">
+<span class="material-symbols-outlined text-outline px-2 text-[18px]">date_range</span>
+<input class="w-full py-1.5 pr-2 font-body-sm text-on-surface bg-transparent focus:outline-none text-[13px]" type="text" value="01-Jun-2026 to 11-Jun-2026"/>
+</div>
+</div>
+<div class="mb-4">
+<label class="block font-label-sm text-on-surface-variant mb-1">Branch Zone</label>
+<select class="w-full border border-outline-variant rounded-md py-1.5 px-2 font-body-sm text-on-surface bg-surface-container-lowest focus:outline-none focus:border-primary text-[13px]">
+<option>All Zones</option>
+<option>North Zone</option>
+<option selected="">West Zone</option>
+<option>South Zone</option>
+</select>
+</div>
+<div class="mb-4">
+<label class="block font-label-sm text-on-surface-variant mb-1">Tax Type</label>
+<select class="w-full border border-outline-variant rounded-md py-1.5 px-2 font-body-sm text-on-surface bg-surface-container-lowest focus:outline-none focus:border-primary text-[13px]">
+<option selected="">GST</option>
+<option>TDS</option>
+<option>Professional Tax</option>
+</select>
+</div>
+<button class="w-full bg-surface-container-high text-primary font-label-md py-2 rounded-md hover:bg-surface-variant transition-colors border border-outline-variant/50">
+                            Apply Filters
+                        </button>
+</div>
+</div>
+<!-- Preview Area -->
+<div class="col-span-1 md:col-span-2 flex flex-col">
+<div class="bg-surface rounded-xl border border-outline-variant shadow-sm flex-1 flex flex-col p-4 relative">
+<div class="flex justify-between items-center mb-4">
+<h3 class="font-label-md text-on-surface">Data Preview (Top 5 Rows)</h3>
+<span class="bg-secondary-container/10 text-secondary-container px-2 py-1 rounded text-[10px] font-bold">Sample Data</span>
+</div>
+<div class="overflow-x-auto border border-outline-variant rounded-lg">
+<table class="w-full text-left border-collapse">
+<thead class="bg-surface-container-low font-label-sm text-on-surface-variant">
+<tr>
+<th class="p-2 border-b border-outline-variant font-medium">Branch</th>
+<th class="p-2 border-b border-outline-variant font-medium">Zone</th>
+<th class="p-2 border-b border-outline-variant font-medium text-right">Queries Raised</th>
+<th class="p-2 border-b border-outline-variant font-medium text-right">Avg TAT (Days)</th>
+</tr>
+</thead>
+<tbody class="font-body-sm text-on-surface text-[13px]">
+<tr class="hover:bg-surface-container-lowest border-b border-outline-variant/30">
+<td class="p-2">Mumbai Main</td>
+<td class="p-2">West</td>
+<td class="p-2 text-right">45</td>
+<td class="p-2 text-right text-success">1.2</td>
+</tr>
+<tr class="hover:bg-surface-container-lowest border-b border-outline-variant/30 bg-surface-container-low/30">
+<td class="p-2">Pune Central</td>
+<td class="p-2">West</td>
+<td class="p-2 text-right">32</td>
+<td class="p-2 text-right">2.1</td>
+</tr>
+<tr class="hover:bg-surface-container-lowest border-b border-outline-variant/30">
+<td class="p-2">Delhi Connaught</td>
+<td class="p-2">North</td>
+<td class="p-2 text-right">28</td>
+<td class="p-2 text-right text-error">3.5</td>
+</tr>
+<tr class="hover:bg-surface-container-lowest border-b border-outline-variant/30 bg-surface-container-low/30">
+<td class="p-2">Chennai Mount Rd</td>
+<td class="p-2">South</td>
+<td class="p-2 text-right">22</td>
+<td class="p-2 text-right">2.0</td>
+</tr>
+<tr class="hover:bg-surface-container-lowest">
+<td class="p-2">Ahmedabad Ashram Rd</td>
+<td class="p-2">West</td>
+<td class="p-2 text-right">18</td>
+<td class="p-2 text-right">1.8</td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- Decorative chart element -->
+<div class="mt-6 border-t border-outline-variant/50 pt-4 opacity-70">
+<div class="h-24 w-full flex items-end justify-around gap-2 px-4">
+<div class="w-8 bg-primary/20 rounded-t-sm h-[80%]"></div>
+<div class="w-8 bg-primary/40 rounded-t-sm h-[60%]"></div>
+<div class="w-8 bg-primary/60 rounded-t-sm h-[90%]"></div>
+<div class="w-8 bg-primary/80 rounded-t-sm h-[40%]"></div>
+<div class="w-8 bg-primary rounded-t-sm h-[100%]"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Modal Footer -->
+<div class="p-4 border-t border-outline-variant bg-surface flex justify-between items-center">
+<div class="font-body-sm text-on-surface-variant flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]">info</span>
+                 Full report contains approx. 150 rows.
+             </div>
+<div class="flex gap-3">
+<button class="px-4 py-2 rounded-lg font-label-md text-primary border border-primary hover:bg-primary/5 transition-colors" onclick="closeReportModal()">
+                     Cancel
+                 </button>
+<div class="relative group">
+<button class="px-4 py-2 rounded-lg font-label-md bg-primary text-on-primary shadow-sm hover:bg-primary-container hover:text-on-primary-container transition-colors flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]">download</span>
+                         Download
+                         <span class="material-symbols-outlined text-[18px]">arrow_drop_down</span>
+</button>
+<div class="absolute bottom-full right-0 mb-2 w-48 bg-surface rounded-lg shadow-xl border border-outline-variant overflow-hidden hidden group-hover:block z-20">
+<button class="w-full text-left px-4 py-2 hover:bg-surface-container text-on-surface font-body-sm flex items-center gap-2">
+<img alt="Excel" class="w-4 h-4" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCv6RIx-R9jB1UQU3KZq-4ik8aXG4_fMqAooMrQ2h1KcrEKlpTKx8xZZTwGUBj4iqfoMrsEJEIijzoSR6UqFZdjOcRhECI8mIf0erB0APXss71PwxyiylZZP1ih1I2vFzCFThUDH5M1ulCHjismDlfyY7hjTUlol1Ism-vJj-JT8XTjRYifjIRsnKpZH-lWCO677rSOwMSoR1d-ndCS8oA0zrG0KoJgMq1Em-5tX7RAebqOPD2OLSzF"/> Excel (.xlsx)
+                         </button>
+<button class="w-full text-left px-4 py-2 hover:bg-surface-container text-on-surface font-body-sm flex items-center gap-2">
+<img alt="PDF" class="w-4 h-4" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDhiRGIHkZN_Ny0-jeVc3UuqMNtLDQBRHGGhtmjjMuOz0Lr84V0uObdDoHT-ztkL-AFG89-w7CNiiuwt0xpGsyZr-V_0UISqvrp0NO-KNsjWSjDr3G5MAS4slLBASBZwJZt-SM8UERGaMxjZBoCi3PebC53X92yGUwPJeu_6CFEqhRpIIg0uMqhXvGmkYno8vUJcmxImSU_171ukvsANztKLca5HE_BzjnH69XxCY3PUXEADtgjEdE9"/> PDF Document
+                         </button>
+<button class="w-full text-left px-4 py-2 hover:bg-surface-container text-on-surface font-body-sm flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px] text-outline">data_object</span> CSV Data
+                         </button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<script>
+    function openReportModal() {
+        const modal = document.getElementById('reportPreviewModal');
+        const content = document.getElementById('modalContent');
+        modal.classList.remove('hidden');
+        // Small delay to allow display:block to apply before animating opacity/transform
+        setTimeout(() => {
+            content.classList.remove('scale-95', 'opacity-0');
+            content.classList.add('scale-100', 'opacity-100');
+        }, 10);
+    }
+
+    function closeReportModal() {
+        const modal = document.getElementById('reportPreviewModal');
+        const content = document.getElementById('modalContent');
+        content.classList.remove('scale-100', 'opacity-100');
+        content.classList.add('scale-95', 'opacity-0');
+        
+        setTimeout(() => {
+            modal.classList.add('hidden');
+        }, 200); // Wait for transition to finish
+    }
+</script></main></div></body></html>

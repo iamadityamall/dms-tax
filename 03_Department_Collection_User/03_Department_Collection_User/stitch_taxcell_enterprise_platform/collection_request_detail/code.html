@@ -1,0 +1,266 @@
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={theme:{extend:{"colors":{"surface-variant":"#e2e2e5","surface-dim":"#dadadc","on-tertiary-fixed":"#121e1c","on-primary":"#ffffff","outline":"#6d7a74","tertiary-container":"#6a7775","primary-container":"#008468","inverse-on-surface":"#f0f0f3","secondary-fixed-dim":"#ffb77f","error":"#ba1a1a","surface-tint":"#006b54","on-primary-fixed-variant":"#00513e","on-secondary":"#ffffff","on-surface-variant":"#3d4944","surface-container-highest":"#e2e2e5","secondary":"#914c00","error-container":"#ffdad6","page-bg":"#F5F7F8","on-secondary-fixed-variant":"#6f3900","on-tertiary":"#ffffff","on-tertiary-fixed-variant":"#3d4947","on-primary-fixed":"#002117","on-primary-container":"#f5fff8","on-tertiary-container":"#f3fffc","surface-container-high":"#e8e8ea","surface-container":"#eeeef0","tertiary-fixed-dim":"#bcc9c7","surface-container-lowest":"#ffffff","primary":"#006952","on-surface":"#1a1c1e","on-secondary-container":"#613100","background":"#f9f9fc","on-error-container":"#93000a","success":"#009B7A","secondary-container":"#ff8a00","critical":"#D32F2F","primary-fixed":"#81f8d1","outline-variant":"#bccac2","tertiary":"#525f5d","on-secondary-fixed":"#2f1500","on-background":"#1a1c1e","inverse-primary":"#63dbb6","info":"#0288D1","inverse-surface":"#2f3133","pending":"#FF8A00","secondary-fixed":"#ffdcc4","on-error":"#ffffff","inactive":"#9E9E9E","surface-bright":"#f9f9fc","surface":"#FFFFFF","primary-fixed-dim":"#63dbb6","tertiary-fixed":"#d7e5e2","surface-container-low":"#f3f3f6"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"card-padding":"24px","margin-desktop":"32px","gutter-desktop":"24px","unit":"4px","stack-lg":"32px","margin-mobile":"16px","stack-sm":"8px","stack-md":"16px"},"fontFamily":{"label-sm":["Inter"],"body-lg":["Inter"],"title-md":["Inter"],"headline-lg-mobile":["Inter"],"body-sm":["Inter"],"headline-lg":["Inter"],"body-md":["Inter"],"label-md":["Inter"],"headline-xl":["Inter"]},"fontSize":{"label-sm":["12px",{"lineHeight":"16px","letterSpacing":"0.05em","fontWeight":"600"}],"body-lg":["18px",{"lineHeight":"28px","fontWeight":"400"}],"title-md":["20px",{"lineHeight":"28px","fontWeight":"600"}],"headline-lg-mobile":["24px",{"lineHeight":"32px","fontWeight":"600"}],"body-sm":["14px",{"lineHeight":"20px","fontWeight":"400"}],"headline-lg":["28px",{"lineHeight":"36px","letterSpacing":"-0.01em","fontWeight":"600"}],"body-md":["16px",{"lineHeight":"24px","fontWeight":"400"}],"label-md":["14px",{"lineHeight":"16px","letterSpacing":"0.01em","fontWeight":"500"}],"headline-xl":["36px",{"lineHeight":"44px","letterSpacing":"-0.02em","fontWeight":"700"}]}}}}</script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet"/></head><body class="bg-page-bg font-body-md text-on-surface"><header class="fixed top-0 left-0 w-full h-16 bg-primary z-[60] px-margin-desktop flex items-center justify-between shadow-md"><div class="flex items-center gap-stack-lg"><div class="bg-white px-3 py-1 rounded-sm flex items-center justify-center"><div class="text-primary font-bold text-lg tracking-tighter">IDBI BANK</div></div><div class="h-8 w-[1px] bg-white/20"></div><span class="text-on-primary font-headline-lg text-[18px] uppercase tracking-wide">Centralized Tax Repository & Query Management System</span></div><div class="flex items-center gap-stack-lg flex-1 justify-end"><div class="relative max-w-md w-full mx-stack-lg"><span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-white/70">search</span><input class="w-full bg-white/10 border border-white/20 rounded-lg py-2 pl-10 pr-4 text-white placeholder:text-white/60 focus:outline-none focus:bg-white/20 transition-all" placeholder="Search records, TAN, or documents..." type="text"/></div><div class="flex items-center gap-stack-md text-on-primary"><button class="p-2 hover:bg-white/10 rounded-full relative"><span class="material-symbols-outlined">notifications</span><span class="absolute top-1.5 right-1.5 w-2 h-2 bg-secondary rounded-full"></span></button><div class="flex items-center gap-3 pl-stack-md border-l border-white/20"><div class="text-right"><p class="text-label-md leading-none">Rahul Sharma</p><p class="text-[11px] opacity-80 leading-tight uppercase tracking-tighter">Treasury • Collection User</p></div><div class="w-8 h-8 rounded-full bg-surface-container-lowest flex items-center justify-center"><span class="material-symbols-outlined text-primary text-[20px]">person</span></div></div></div></div></header><aside class="fixed left-0 top-16 bottom-0 w-72 bg-surface border-r border-outline-variant z-50 overflow-y-auto"><nav class="py-stack-md px-4 flex flex-col gap-1" data-active-classes="bg-primary-container/10 text-primary border-l-4 border-primary font-semibold"><a class="flex items-center gap-3 px-4 py-3 rounded-lg text-on-surface-variant hover:bg-surface-container transition-all group" data-path="dashboard" href="#"><span class="material-symbols-outlined text-[22px] group-hover:text-primary">dashboard</span><span class="text-label-md">Dashboard</span></a><div class="my-2 px-4 text-[10px] uppercase font-bold text-outline tracking-widest">Collections</div><a aria-current="page" class="flex items-center gap-3 px-4 py-3 rounded-lg transition-all group bg-primary-container/10 text-primary border-l-4 border-primary font-semibold" data-path="my-collections" href="#"><span class="material-symbols-outlined text-[22px] group-hover:text-primary">payments</span><span class="text-label-md">My Collections</span></a><a class="flex items-center gap-3 px-4 py-3 rounded-lg text-on-surface-variant hover:bg-surface-container transition-all group" data-path="pending-requirements" href="#"><span class="material-symbols-outlined text-[22px] group-hover:text-primary">pending_actions</span><span class="text-label-md">Pending Requirements</span></a><a class="flex items-center gap-3 px-4 py-3 rounded-lg text-on-surface-variant hover:bg-surface-container transition-all group" data-path="uploaded-documents" href="#"><span class="material-symbols-outlined text-[22px] group-hover:text-primary">folder_open</span><span class="text-label-md">Uploaded Documents</span></a><a class="flex items-center gap-3 px-4 py-3 rounded-lg text-on-surface-variant hover:bg-surface-container transition-all group" data-path="rejected-re-upload" href="#"><span class="material-symbols-outlined text-[22px] group-hover:text-primary">rule</span><span class="text-label-md">Rejected / Re-upload</span></a><a class="flex items-center gap-3 px-4 py-3 rounded-lg text-on-surface-variant hover:bg-surface-container transition-all group" data-path="completed-collections" href="#"><span class="material-symbols-outlined text-[22px] group-hover:text-primary">task_alt</span><span class="text-label-md">Completed Collections</span></a><div class="my-2 px-4 text-[10px] uppercase font-bold text-outline tracking-widest mt-4">Support</div><a class="flex items-center gap-3 px-4 py-3 rounded-lg text-on-surface-variant hover:bg-surface-container transition-all group" data-path="notifications" href="#"><span class="material-symbols-outlined text-[22px] group-hover:text-primary">notifications</span><span class="text-label-md">Notifications</span></a><a class="flex items-center gap-3 px-4 py-3 rounded-lg text-on-surface-variant hover:bg-surface-container transition-all group" data-path="help-support" href="#"><span class="material-symbols-outlined text-[22px] group-hover:text-primary">help</span><span class="text-label-md">Help & Support</span></a></nav></aside><div class="pl-72 pt-16 min-h-screen flex flex-col"><main class="flex-1 p-margin-desktop bg-page-bg"><div class="flex flex-col w-full gap-stack-lg animate-[fadeIn_0.5s_ease-out]">
+<!-- Header Section -->
+<div class="flex flex-col md:flex-row justify-between items-start md:items-end gap-stack-md bg-surface p-card-padding rounded-xl shadow-sm relative overflow-hidden">
+<div class="absolute inset-0 bg-gradient-to-br from-primary/5 via-transparent to-transparent opacity-50"></div>
+<div class="relative z-10 flex flex-col gap-2">
+<div class="flex items-center gap-2">
+<span class="bg-primary/10 text-primary px-3 py-1 rounded-full font-label-sm tracking-wider uppercase">GST Monthly Collection</span>
+<span class="text-on-surface-variant font-label-md">COL-2026-0081</span>
+</div>
+<h1 class="text-on-surface font-headline-xl">August 2026</h1>
+<p class="text-on-surface-variant font-body-md mt-1">Submit required transaction extracts and reconciliation reports for GST filing.</p>
+</div>
+<div class="relative z-10 flex items-center gap-4">
+<button class="flex items-center gap-2 px-4 py-2 border border-primary text-primary rounded-lg font-label-md hover:bg-primary/5 transition-colors">
+<span class="material-symbols-outlined text-[18px]">download</span>
+        Download All
+      </button>
+<button class="flex items-center gap-2 px-6 py-2 bg-primary text-on-primary rounded-lg font-label-md shadow-md hover:bg-primary/90 transition-colors">
+<span class="material-symbols-outlined text-[18px]">send</span>
+        Submit Collection
+      </button>
+</div>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-desktop">
+<!-- Main Content Area -->
+<div class="lg:col-span-8 flex flex-col gap-stack-lg">
+<!-- Key Information & Progress Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-stack-md">
+<!-- Info Card -->
+<div class="bg-surface p-card-padding rounded-xl shadow-sm flex flex-col justify-between">
+<h2 class="text-on-surface font-title-md mb-4 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">info</span> Collection Details
+           </h2>
+<div class="grid grid-cols-2 gap-y-4 gap-x-2">
+<div class="flex flex-col">
+<span class="text-outline font-label-sm uppercase tracking-widest">Tax Type</span>
+<span class="text-on-surface font-body-md font-medium mt-1">GST</span>
+</div>
+<div class="flex flex-col">
+<span class="text-outline font-label-sm uppercase tracking-widest">Period</span>
+<span class="text-on-surface font-body-md font-medium mt-1">Aug 2026</span>
+</div>
+<div class="flex flex-col">
+<span class="text-outline font-label-sm uppercase tracking-widest">Department</span>
+<span class="text-on-surface font-body-md font-medium mt-1">Treasury</span>
+</div>
+<div class="flex flex-col">
+<span class="text-outline font-label-sm uppercase tracking-widest">Due Date</span>
+<span class="text-critical font-body-md font-medium mt-1 flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">schedule</span> 05 Sep 2026
+               </span>
+</div>
+</div>
+</div>
+<!-- Progress Card -->
+<div class="bg-surface-container p-card-padding rounded-xl relative overflow-hidden group hover:shadow-md transition-shadow">
+<!-- Abstract Background Shape -->
+<div class="absolute -right-8 -bottom-8 w-32 h-32 bg-primary/10 rounded-full blur-2xl group-hover:bg-primary/20 transition-colors duration-500"></div>
+<div class="relative z-10 h-full flex flex-col justify-between">
+<h2 class="text-on-surface font-title-md mb-2 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">donut_large</span> Overall Progress
+            </h2>
+<div class="flex flex-col gap-3 mt-4">
+<div class="flex justify-between items-end">
+<span class="text-on-surface-variant font-body-md">2 of 3 Requirements Completed</span>
+<span class="text-primary font-headline-lg">67%</span>
+</div>
+<div class="w-full bg-outline-variant/30 h-2 rounded-full overflow-hidden">
+<div class="bg-primary h-full rounded-full w-[67%] transition-all duration-1000 ease-out" id="progress-bar-fill"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Required Documents Table -->
+<div class="bg-surface rounded-xl shadow-sm overflow-hidden flex flex-col">
+<div class="p-card-padding pb-4 flex justify-between items-center border-b border-surface-container">
+<h2 class="text-on-surface font-title-md flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">folder_managed</span> Required Documents
+          </h2>
+<span class="bg-surface-container text-on-surface-variant px-3 py-1 rounded-full font-label-sm">3 Items</span>
+</div>
+<div class="overflow-x-auto">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-surface-container-lowest border-b border-surface-container">
+<th class="p-4 font-label-sm text-outline uppercase tracking-wider">Requirement</th>
+<th class="p-4 font-label-sm text-outline uppercase tracking-wider">File & Uploader</th>
+<th class="p-4 font-label-sm text-outline uppercase tracking-wider">Date</th>
+<th class="p-4 font-label-sm text-outline uppercase tracking-wider">Status</th>
+<th class="p-4 font-label-sm text-outline uppercase tracking-wider text-right">Action</th>
+</tr>
+</thead>
+<tbody class="text-body-sm text-on-surface">
+<!-- Row 1: Accepted -->
+<tr class="border-b border-surface-container hover:bg-surface-container-lowest/50 transition-colors group">
+<td class="p-4">
+<div class="flex flex-col">
+<span class="font-medium text-on-surface">GST Transaction Data</span>
+<span class="text-on-surface-variant text-[12px]">Monthly extract</span>
+</div>
+</td>
+<td class="p-4">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[18px]">table</span>
+</div>
+<div class="flex flex-col">
+<span class="text-primary font-medium truncate max-w-[150px]" title="GST_Transaction_Aug2026.xlsx">GST_Transaction_Aug2026.xlsx</span>
+<span class="text-on-surface-variant text-[12px]">Amit Patil</span>
+</div>
+</div>
+</td>
+<td class="p-4 text-on-surface-variant">02 Sep</td>
+<td class="p-4">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-[#E6F4F1] text-success font-label-sm">
+<span class="material-symbols-outlined text-[14px]">check_circle</span> Accepted
+                  </span>
+</td>
+<td class="p-4 text-right">
+<button class="text-primary hover:bg-primary/10 p-2 rounded-full transition-colors opacity-0 group-hover:opacity-100 focus:opacity-100" title="View Document">
+<span class="material-symbols-outlined">visibility</span>
+</button>
+</td>
+</tr>
+<!-- Row 2: Under Review -->
+<tr class="border-b border-surface-container hover:bg-surface-container-lowest/50 transition-colors group">
+<td class="p-4">
+<div class="flex flex-col">
+<span class="font-medium text-on-surface">Reconciliation Report</span>
+<span class="text-on-surface-variant text-[12px]">Treasury GST recon</span>
+</div>
+</td>
+<td class="p-4">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[18px]">table</span>
+</div>
+<div class="flex flex-col">
+<span class="text-primary font-medium truncate max-w-[150px]" title="Treasury_Recon_Aug2026.xlsx">Treasury_Recon_Aug2026.xlsx</span>
+<span class="text-on-surface-variant text-[12px]">Rahul Sharma</span>
+</div>
+</div>
+</td>
+<td class="p-4 text-on-surface-variant">03 Sep</td>
+<td class="p-4">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-[#FFF3E0] text-pending font-label-sm">
+<span class="material-symbols-outlined text-[14px]">hourglass_empty</span> Under Review
+                  </span>
+</td>
+<td class="p-4 text-right">
+<button class="text-primary hover:bg-primary/10 p-2 rounded-full transition-colors opacity-0 group-hover:opacity-100 focus:opacity-100" title="View Document">
+<span class="material-symbols-outlined">visibility</span>
+</button>
+</td>
+</tr>
+<!-- Row 3: Pending -->
+<tr class="border-b border-surface-container hover:bg-surface-container-lowest/50 transition-colors bg-surface-container-lowest/30">
+<td class="p-4 border-l-4 border-pending">
+<div class="flex flex-col">
+<span class="font-medium text-on-surface">Exception Report</span>
+<span class="text-on-surface-variant text-[12px]">Monthly exception</span>
+</div>
+</td>
+<td class="p-4">
+<div class="flex items-center gap-3 text-outline">
+<span class="material-symbols-outlined text-[20px] opacity-50">description</span>
+<span class="italic text-[12px]">Not uploaded yet</span>
+</div>
+</td>
+<td class="p-4 text-outline">—</td>
+<td class="p-4">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-surface-container text-on-surface-variant font-label-sm">
+<span class="material-symbols-outlined text-[14px]">error</span> Pending
+                  </span>
+</td>
+<td class="p-4 text-right">
+<button class="px-4 py-1.5 border border-primary text-primary rounded font-label-sm hover:bg-primary/5 transition-colors inline-flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">upload</span> Upload
+                  </button>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<!-- Notes Section -->
+<div class="bg-inverse-surface text-inverse-on-surface p-card-padding rounded-xl shadow-md relative overflow-hidden">
+<div class="absolute right-0 top-0 opacity-10 pointer-events-none">
+<span class="material-symbols-outlined text-[120px] -mt-4 -mr-4" style="font-variation-settings: 'FILL' 1;">speaker_notes</span>
+</div>
+<h3 class="font-title-md mb-2 flex items-center gap-2 text-inverse-primary">
+<span class="material-symbols-outlined">speaker_notes</span> Collection Notes
+         </h3>
+<p class="font-body-sm text-surface-variant/90 max-w-[80%] leading-relaxed">
+           Instructions from Tax Cell: For August 2026 reporting, please ensure all B2B transactions are reconciled against GSTR-2B before final submission. Exception reports must include reason codes for any unmatched entries. Contact Tax Cell helpline (ext 4500) for clarification on specific HSN codes.
+         </p>
+</div>
+</div>
+<!-- Sidebar Area -->
+<div class="lg:col-span-4 flex flex-col gap-stack-lg">
+<!-- Activity Timeline -->
+<div class="bg-surface p-card-padding rounded-xl shadow-sm sticky top-24">
+<h2 class="text-on-surface font-title-md mb-6 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">history</span> Activity History
+        </h2>
+<div class="relative border-l-2 border-surface-container ml-3 space-y-6">
+<!-- Timeline Item 1 -->
+<div class="relative pl-6">
+<div class="absolute w-4 h-4 rounded-full bg-pending -left-[9px] top-1 border-2 border-surface"></div>
+<p class="font-label-md text-on-surface">Reconciliation Report uploaded</p>
+<p class="font-body-sm text-on-surface-variant mt-0.5">Rahul Sharma</p>
+<p class="font-label-sm text-outline mt-1">03 Sep 2026, 14:30</p>
+</div>
+<!-- Timeline Item 2 -->
+<div class="relative pl-6">
+<div class="absolute w-4 h-4 rounded-full bg-success -left-[9px] top-1 border-2 border-surface"></div>
+<p class="font-label-md text-on-surface">GST Transaction Data accepted</p>
+<p class="font-body-sm text-on-surface-variant mt-0.5">Tax Cell Reviewer</p>
+<p class="font-label-sm text-outline mt-1">02 Sep 2026, 16:45</p>
+</div>
+<!-- Timeline Item 3 -->
+<div class="relative pl-6">
+<div class="absolute w-4 h-4 rounded-full bg-surface-container-high border-2 border-surface -left-[9px] top-1 flex items-center justify-center">
+<span class="w-1.5 h-1.5 bg-outline rounded-full"></span>
+</div>
+<p class="font-label-md text-on-surface">GST Transaction Data uploaded</p>
+<p class="font-body-sm text-on-surface-variant mt-0.5">Amit Patil</p>
+<p class="font-label-sm text-outline mt-1">02 Sep 2026, 10:15</p>
+</div>
+<!-- Timeline Item 4 -->
+<div class="relative pl-6">
+<div class="absolute w-4 h-4 rounded-full bg-surface-container-high border-2 border-surface -left-[9px] top-1 flex items-center justify-center">
+<span class="w-1.5 h-1.5 bg-outline rounded-full"></span>
+</div>
+<p class="font-label-md text-on-surface">Collection Request initiated</p>
+<p class="font-body-sm text-on-surface-variant mt-0.5">System Automated</p>
+<p class="font-label-sm text-outline mt-1">01 Sep 2026, 00:01</p>
+</div>
+</div>
+</div>
+<!-- Decorative Image / Placeholder -->
+<div class="hidden lg:block relative h-48 rounded-xl overflow-hidden shadow-sm">
+<div class="absolute inset-0 bg-cover bg-center" data-alt="Abstract, high-tech geometric visualization of data sorting and reconciliation in enterprise software, using shades of deep green (#006952) and soft off-white, clean corporate aesthetic, modern minimalist lighting, 3d render style." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDmTwGwjbSxTUKvJ86Jz63bAOJlPn-wBsmaaG4o9-14b_6xa443OkFtQgurNXA3zNbGVy7a9x8nMMPFNmczI7Ofh9Pn-5-cACOyXymYksXhfDTVL9M6Xyc_KnsPxoEFKtB9ylWyJqT2ZGBsEqMgXdEQoKmnlbEoNoU8lKHHq46Oouf69qZXhaQB4bua8bLpNtouemoaA9f0edy-LNtnyvgJbPWWlIR2ZszzKPfS9sk9vQG8xpBHEtOO')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 to-transparent flex items-end p-4">
+<span class="text-on-primary font-label-md tracking-wider uppercase opacity-80">Secure Data Pipeline</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<script>
+  // Simple animation trigger for progress bar on load
+  document.addEventListener('DOMContentLoaded', () => {
+    const bar = document.getElementById('progress-bar-fill');
+    if(bar) {
+        // Reset and animate to show effect
+        bar.style.width = '0%';
+        setTimeout(() => {
+            bar.style.width = '67%';
+        }, 100);
+    }
+  });
+</script></main><footer class="p-stack-md bg-surface border-t border-outline-variant flex justify-between items-center px-margin-desktop"><p class="text-label-sm text-on-surface-variant">© 2024 IDBI Bank. All Rights Reserved. System Version 2.4.0-Enterprise</p><div class="flex gap-stack-md"><a class="text-label-sm text-primary hover:underline" href="#">Privacy Policy</a><a class="text-label-sm text-primary hover:underline" href="#">Terms of Use</a></div></footer></div></body></html>

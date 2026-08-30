@@ -1,0 +1,218 @@
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={theme:{extend:{"colors":{"primary-container":"#008468","tertiary":"#994034","surface-container-low":"#f2f4f5","on-error":"#ffffff","secondary-fixed":"#d7e5e2","on-secondary-fixed-variant":"#3d4947","tertiary-fixed":"#ffdad4","text-primary":"#222222","on-background":"#191c1d","on-tertiary":"#ffffff","secondary-container":"#d7e5e2","outline-variant":"#bccac2","surface-dim":"#d8dadb","on-secondary-container":"#5a6765","on-error-container":"#93000a","inverse-surface":"#2e3132","inverse-primary":"#63dbb6","primary-fixed-dim":"#63dbb6","on-tertiary-fixed-variant":"#7d2c21","primary":"#006952","surface-container-high":"#e6e8e9","on-tertiary-container":"#fffbff","on-surface":"#191c1d","error-container":"#ffdad6","primary-fixed":"#81f8d1","surface-container":"#eceeef","on-secondary-fixed":"#121e1c","surface-container-lowest":"#ffffff","surface-tint":"#006b54","on-secondary":"#ffffff","secondary":"#54615f","on-surface-variant":"#3d4944","on-primary":"#ffffff","surface":"#f8fafb","on-primary-fixed-variant":"#00513e","secondary-fixed-dim":"#bcc9c7","tertiary-fixed-dim":"#ffb4a8","on-primary-fixed":"#002117","outline":"#6d7a74","idbi-accent":"#F16522","idbi-deep":"#00836C","surface-variant":"#e1e3e4","inverse-on-surface":"#eff1f2","on-tertiary-fixed":"#410100","error":"#ba1a1a","surface-container-highest":"#e1e3e4","surface-bright":"#f8fafb","white":"#FFFFFF","on-primary-container":"#f5fff8","tertiary-container":"#b8584a","background":"#f8fafb"},"borderRadius":{"DEFAULT":"0.125rem","lg":"0.25rem","xl":"0.5rem","full":"0.75rem"},"spacing":{"sidebar-width":"260px","gutter":"16px","sidebar-indent":"12px","component-padding-y":"12px","component-padding-x":"16px","container-margin":"24px"},"fontFamily":{"display-lg-mobile":["Montserrat"],"headline-sm":["Montserrat"],"display-lg":["Montserrat"],"label-md":["Montserrat"],"headline-md":["Montserrat"],"body-md":["Montserrat"],"body-lg":["Montserrat"]},"fontSize":{"display-lg-mobile":["26px",{"lineHeight":"32px","fontWeight":"700"}],"headline-sm":["20px",{"lineHeight":"28px","fontWeight":"600"}],"display-lg":["32px",{"lineHeight":"40px","letterSpacing":"-0.02em","fontWeight":"700"}],"label-md":["12px",{"lineHeight":"16px","letterSpacing":"0.05em","fontWeight":"600"}],"headline-md":["24px",{"lineHeight":"32px","fontWeight":"600"}],"body-md":["14px",{"lineHeight":"20px","fontWeight":"400"}],"body-lg":["16px",{"lineHeight":"24px","fontWeight":"400"}]}}}}</script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@100..900&display=swap" rel="stylesheet"/></head><body class="bg-surface font-body-md text-on-surface"><aside class="fixed left-0 top-0 h-full w-sidebar-width bg-surface-container-lowest shadow-[1px_0_0_rgba(0,0,0,0.05)] z-50 flex flex-col overflow-y-auto"><div class="p-6 flex items-center gap-3 border-b border-surface-variant"><div class="w-10 h-10 bg-primary rounded-lg flex items-center justify-center"><span class="material-symbols-outlined text-on-primary">account_balance</span></div><div class="flex flex-col"><span class="font-headline-sm text-[16px] text-primary leading-tight uppercase font-bold tracking-tight">IDBI Bank</span><span class="text-label-md text-on-surface-variant uppercase">Tax Application</span></div></div><nav class="flex-1 py-4 px-3 flex flex-col gap-1" data-active-classes="bg-secondary-fixed text-primary font-semibold"><a aria-current="page" class="flex items-center px-4 py-3 rounded-xl transition-all gap-3 bg-secondary-fixed text-primary font-semibold" data-path="dashboard" href="#"><span class="material-symbols-outlined text-[20px]">dashboard</span><span class="font-body-md">Dashboard</span></a><div class="px-4 py-3 mt-4 mb-1 text-label-md text-on-surface-variant uppercase tracking-widest font-bold">Query Management</div><a class="flex items-center px-4 py-2 ml-sidebar-indent rounded-xl text-on-surface-variant hover:bg-surface-container transition-all gap-3" data-path="query-bucket" href="#"><span class="material-symbols-outlined text-[20px]">inventory_2</span><span class="font-body-md">Query Bucket</span></a><a class="flex items-center px-4 py-2 ml-sidebar-indent rounded-xl text-on-surface-variant hover:bg-surface-container transition-all gap-3" data-path="my-queries" href="#"><span class="material-symbols-outlined text-[20px]">person_search</span><span class="font-body-md">My Queries</span></a><a class="flex items-center px-4 py-2 ml-sidebar-indent rounded-xl text-on-surface-variant hover:bg-surface-container transition-all gap-3" data-path="all-queries" href="#"><span class="material-symbols-outlined text-[20px]">view_list</span><span class="font-body-md">All Queries</span></a><div class="px-4 py-3 mt-4 mb-1 text-label-md text-on-surface-variant uppercase tracking-widest font-bold">Knowledge Repository</div><a class="flex items-center px-4 py-2 ml-sidebar-indent rounded-xl text-on-surface-variant hover:bg-surface-container transition-all gap-3" data-path="search-knowledge" href="#"><span class="material-symbols-outlined text-[20px]">search</span><span class="font-body-md">Search Knowledge</span></a><a class="flex items-center px-4 py-2 ml-sidebar-indent rounded-xl text-on-surface-variant hover:bg-surface-container transition-all gap-3" data-path="faqs" href="#"><span class="material-symbols-outlined text-[20px]">quiz</span><span class="font-body-md">FAQs</span></a><a class="flex items-center px-4 py-2 ml-sidebar-indent rounded-xl text-on-surface-variant hover:bg-surface-container transition-all gap-3" data-path="advisories" href="#"><span class="material-symbols-outlined text-[20px]">assignment_late</span><span class="font-body-md">Advisories</span></a><a class="flex items-center px-4 py-2 ml-sidebar-indent rounded-xl text-on-surface-variant hover:bg-surface-container transition-all gap-3" data-path="circulars" href="#"><span class="material-symbols-outlined text-[20px]">history_edu</span><span class="font-body-md">Circulars</span></a><a class="flex items-center px-4 py-2 ml-sidebar-indent rounded-xl text-on-surface-variant hover:bg-surface-container transition-all gap-3" data-path="clarifications" href="#"><span class="material-symbols-outlined text-[20px]">task_alt</span><span class="font-body-md">Clarifications</span></a><a class="flex items-center px-4 py-2 ml-sidebar-indent rounded-xl text-on-surface-variant hover:bg-surface-container transition-all gap-3" data-path="guidance-notes" href="#"><span class="material-symbols-outlined text-[20px]">description</span><span class="font-body-md">Guidance Notes</span></a><div class="px-4 py-3 mt-4 mb-1 text-label-md text-on-surface-variant uppercase tracking-widest font-bold">Knowledge Management</div><a class="flex items-center px-4 py-2 ml-sidebar-indent rounded-xl text-on-surface-variant hover:bg-surface-container transition-all gap-3" data-path="create-faq" href="#"><span class="material-symbols-outlined text-[20px]">add_box</span><span class="font-body-md">Create FAQ</span></a><a class="flex items-center px-4 py-2 ml-sidebar-indent rounded-xl text-on-surface-variant hover:bg-surface-container transition-all gap-3" data-path="upload-knowledge" href="#"><span class="material-symbols-outlined text-[20px]">cloud_upload</span><span class="font-body-md">Upload Knowledge Document</span></a><a class="flex items-center px-4 py-3 mt-4 rounded-xl text-on-surface-variant hover:bg-surface-container transition-all gap-3" data-path="notifications" href="#"><span class="material-symbols-outlined text-[20px]">notifications</span><span class="font-body-md">Notifications</span></a></nav></aside><div class="pl-sidebar-width min-h-screen flex flex-col"><header class="fixed top-0 left-sidebar-width right-0 h-16 bg-surface-container-lowest/80 backdrop-blur-md shadow-[0_1px_4px_rgba(0,0,0,0.04)] z-40 flex items-center justify-between px-container-margin"><div class="flex items-center gap-4"></div><div class="flex items-center gap-6"><button class="relative p-2 text-on-surface-variant hover:bg-surface-container rounded-full transition-colors"><span class="material-symbols-outlined">notifications</span><span class="absolute top-2 right-2 w-2 h-2 bg-error rounded-full"></span></button><div class="flex items-center gap-3 pl-4 border-l border-surface-variant"><div class="text-right flex flex-col"><span class="font-label-md text-on-surface leading-none">Corporate Tax Cell</span><span class="text-[10px] text-on-surface-variant uppercase tracking-tighter">Corporate Office</span></div><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="flex-1 pt-16 bg-surface-container-low px-container-margin py-container-margin"><div class="flex flex-col w-full gap-8">
+<!-- Page Header & Actions -->
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+<div class="flex flex-col gap-1">
+<h1 class="font-display-lg text-primary tracking-tight">Knowledge Management</h1>
+<p class="font-body-md text-on-surface-variant">Create, maintain and track Taxation Cell knowledge content.</p>
+</div>
+<div class="flex items-center gap-3">
+<button class="bg-primary/10 text-primary px-5 py-2.5 rounded-xl font-label-md hover:bg-primary/20 transition-colors uppercase tracking-wide flex items-center gap-2">
+<span class="material-symbols-outlined text-[20px]">cloud_upload</span>
+        Upload Knowledge Document
+      </button>
+<button class="bg-primary text-on-primary px-5 py-2.5 rounded-xl font-label-md shadow-sm hover:shadow-md transition-shadow uppercase tracking-wide flex items-center gap-2">
+<span class="material-symbols-outlined text-[20px]">add_circle</span>
+        Create FAQ
+      </button>
+</div>
+</div>
+<!-- Summary Cards -->
+<div class="grid grid-cols-2 md:grid-cols-5 gap-4">
+<div class="bg-surface-container-lowest p-5 rounded-2xl shadow-sm flex flex-col gap-2 relative overflow-hidden group">
+<div class="absolute -right-4 -bottom-4 w-16 h-16 bg-primary/5 rounded-full transition-transform group-hover:scale-150"></div>
+<span class="font-label-md text-on-surface-variant uppercase tracking-wider z-10">FAQ</span>
+<span class="font-display-lg text-primary z-10">24</span>
+</div>
+<div class="bg-surface-container-lowest p-5 rounded-2xl shadow-sm flex flex-col gap-2 relative overflow-hidden group">
+<div class="absolute -right-4 -bottom-4 w-16 h-16 bg-primary/5 rounded-full transition-transform group-hover:scale-150"></div>
+<span class="font-label-md text-on-surface-variant uppercase tracking-wider z-10">Advisories</span>
+<span class="font-display-lg text-primary z-10">18</span>
+</div>
+<div class="bg-surface-container-lowest p-5 rounded-2xl shadow-sm flex flex-col gap-2 relative overflow-hidden group">
+<div class="absolute -right-4 -bottom-4 w-16 h-16 bg-primary/5 rounded-full transition-transform group-hover:scale-150"></div>
+<span class="font-label-md text-on-surface-variant uppercase tracking-wider z-10">Circulars</span>
+<span class="font-display-lg text-primary z-10">32</span>
+</div>
+<div class="bg-surface-container-lowest p-5 rounded-2xl shadow-sm flex flex-col gap-2 relative overflow-hidden group">
+<div class="absolute -right-4 -bottom-4 w-16 h-16 bg-primary/5 rounded-full transition-transform group-hover:scale-150"></div>
+<span class="font-label-md text-on-surface-variant uppercase tracking-wider z-10">Clarifications</span>
+<span class="font-display-lg text-primary z-10">12</span>
+</div>
+<div class="bg-surface-container-lowest p-5 rounded-2xl shadow-sm flex flex-col gap-2 relative overflow-hidden group">
+<div class="absolute -right-4 -bottom-4 w-16 h-16 bg-primary/5 rounded-full transition-transform group-hover:scale-150"></div>
+<span class="font-label-md text-on-surface-variant uppercase tracking-wider z-10">Guidance Notes</span>
+<span class="font-display-lg text-primary z-10">15</span>
+</div>
+</div>
+<!-- Main Layout Split -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+<!-- Left Column: Tabs, Filters, Table -->
+<div class="lg:col-span-8 flex flex-col gap-6">
+<!-- Tabs -->
+<div class="flex items-center gap-2 overflow-x-auto pb-2 -mb-2 no-scrollbar">
+<button class="px-5 py-2 rounded-full bg-primary text-on-primary font-label-md shadow-sm whitespace-nowrap">All Knowledge</button>
+<button class="px-5 py-2 rounded-full bg-surface-container-lowest text-on-surface-variant hover:bg-surface-container font-label-md shadow-sm whitespace-nowrap transition-colors">FAQs</button>
+<button class="px-5 py-2 rounded-full bg-surface-container-lowest text-on-surface-variant hover:bg-surface-container font-label-md shadow-sm whitespace-nowrap transition-colors">Advisories</button>
+<button class="px-5 py-2 rounded-full bg-surface-container-lowest text-on-surface-variant hover:bg-surface-container font-label-md shadow-sm whitespace-nowrap transition-colors">Circulars</button>
+<button class="px-5 py-2 rounded-full bg-surface-container-lowest text-on-surface-variant hover:bg-surface-container font-label-md shadow-sm whitespace-nowrap transition-colors">Clarifications</button>
+<button class="px-5 py-2 rounded-full bg-surface-container-lowest text-on-surface-variant hover:bg-surface-container font-label-md shadow-sm whitespace-nowrap transition-colors">Guidance Notes</button>
+</div>
+<!-- Filters & Search Bar -->
+<div class="bg-surface-container-lowest rounded-2xl p-5 shadow-sm flex flex-col gap-4">
+<div class="flex flex-col md:flex-row gap-4 w-full">
+<div class="flex-1 relative">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-on-surface-variant">search</span>
+<input class="w-full bg-surface-container-low text-on-surface font-body-md rounded-xl pl-12 pr-4 py-3 focus:outline-none focus:ring-2 focus:ring-primary/50 transition-all placeholder:text-on-surface-variant" placeholder="Search by title, reference number or keyword..." type="text"/>
+</div>
+<button class="bg-surface-container-low text-on-surface-variant px-4 py-3 rounded-xl font-label-md hover:bg-surface-container transition-colors flex items-center justify-center gap-2 shrink-0">
+<span class="material-symbols-outlined text-[20px]">filter_list</span>
+            More Filters
+          </button>
+</div>
+<div class="flex flex-wrap gap-3">
+<select class="bg-surface-container-low text-on-surface font-body-md rounded-lg px-3 py-2 focus:outline-none cursor-pointer appearance-none">
+<option>Knowledge Type</option>
+</select>
+<select class="bg-surface-container-low text-on-surface font-body-md rounded-lg px-3 py-2 focus:outline-none cursor-pointer appearance-none">
+<option>Tax Type</option>
+<option>Direct Tax</option>
+<option>GST</option>
+</select>
+<select class="bg-surface-container-low text-on-surface font-body-md rounded-lg px-3 py-2 focus:outline-none cursor-pointer appearance-none">
+<option>Status</option>
+<option>Published</option>
+<option>Draft</option>
+</select>
+<select class="bg-surface-container-low text-on-surface font-body-md rounded-lg px-3 py-2 focus:outline-none cursor-pointer appearance-none">
+<option>Financial Year</option>
+</select>
+<select class="bg-surface-container-low text-on-surface font-body-md rounded-lg px-3 py-2 focus:outline-none cursor-pointer appearance-none">
+<option>State / UT</option>
+</select>
+</div>
+</div>
+<!-- Knowledge Table (Card Rows) -->
+<div class="flex flex-col gap-3">
+<!-- Header pseudo-row -->
+<div class="hidden md:grid grid-cols-12 gap-4 px-5 py-2 text-label-md text-on-surface-variant uppercase tracking-wider">
+<div class="col-span-5">Knowledge Item</div>
+<div class="col-span-2">Tax Type / Geo</div>
+<div class="col-span-2">Version</div>
+<div class="col-span-2">Status</div>
+<div class="col-span-1 text-right">Action</div>
+</div>
+<!-- Row 1 -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-4 px-5 py-4 bg-surface-container-lowest rounded-2xl shadow-sm items-center hover:-translate-y-0.5 transition-transform cursor-pointer">
+<div class="col-span-5 flex flex-col gap-1 min-w-0">
+<div class="flex items-center gap-2">
+<span class="px-2 py-0.5 rounded text-[10px] font-bold bg-primary/10 text-primary uppercase tracking-wider">FAQ</span>
+<span class="font-label-md text-on-surface-variant">FAQ-2026-0045</span>
+</div>
+<span class="font-headline-sm text-[15px] leading-snug text-on-surface truncate" title="When is Section 194Q applicable to purchase transactions?">When is Section 194Q applicable to purchase transactions?</span>
+</div>
+<div class="col-span-2 flex flex-col gap-0.5">
+<span class="font-body-md text-on-surface">Direct Tax</span>
+<span class="text-[11px] text-on-surface-variant uppercase">Bank-wide</span>
+</div>
+<div class="col-span-2 flex flex-col gap-0.5">
+<span class="font-body-md text-on-surface">v1.2</span>
+<span class="text-[11px] text-on-surface-variant">Oct 12, 2026</span>
+</div>
+<div class="col-span-2">
+<span class="inline-flex items-center px-2.5 py-1 rounded-full bg-primary-container/20 text-primary text-[11px] font-bold uppercase tracking-wider">Published</span>
+</div>
+<div class="col-span-1 flex justify-end">
+<button class="w-8 h-8 rounded-full bg-surface-container-low text-on-surface-variant hover:bg-primary/10 hover:text-primary flex items-center justify-center transition-colors">
+<span class="material-symbols-outlined text-[18px]">more_vert</span>
+</button>
+</div>
+</div>
+<!-- Row 2 -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-4 px-5 py-4 bg-surface-container-lowest rounded-2xl shadow-sm items-center hover:-translate-y-0.5 transition-transform cursor-pointer relative overflow-hidden">
+<div class="absolute left-0 top-0 bottom-0 w-1 bg-primary"></div>
+<div class="col-span-5 flex flex-col gap-1 min-w-0">
+<div class="flex items-center gap-2">
+<span class="px-2 py-0.5 rounded text-[10px] font-bold bg-secondary-container text-on-secondary-container uppercase tracking-wider">Circular</span>
+<span class="font-label-md text-on-surface-variant">CIR-2026-0032</span>
+</div>
+<span class="font-headline-sm text-[15px] leading-snug text-on-surface truncate" title="GST Input Tax Credit Clarification">GST Input Tax Credit Clarification</span>
+</div>
+<div class="col-span-2 flex flex-col gap-0.5">
+<span class="font-body-md text-on-surface">GST</span>
+<span class="text-[11px] text-on-surface-variant uppercase">Maharashtra</span>
+</div>
+<div class="col-span-2 flex flex-col gap-0.5">
+<span class="font-body-md text-on-surface">v2.0</span>
+<span class="text-[11px] text-on-surface-variant">Oct 10, 2026</span>
+</div>
+<div class="col-span-2">
+<span class="inline-flex items-center px-2.5 py-1 rounded-full bg-primary-container/20 text-primary text-[11px] font-bold uppercase tracking-wider">Published</span>
+</div>
+<div class="col-span-1 flex justify-end">
+<button class="w-8 h-8 rounded-full bg-surface-container-low text-on-surface-variant hover:bg-primary/10 hover:text-primary flex items-center justify-center transition-colors">
+<span class="material-symbols-outlined text-[18px]">more_vert</span>
+</button>
+</div>
+</div>
+<!-- Row 3 -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-4 px-5 py-4 bg-surface-container-lowest rounded-2xl shadow-sm items-center hover:-translate-y-0.5 transition-transform cursor-pointer">
+<div class="col-span-5 flex flex-col gap-1 min-w-0">
+<div class="flex items-center gap-2">
+<span class="px-2 py-0.5 rounded text-[10px] font-bold bg-tertiary-container/20 text-tertiary uppercase tracking-wider">Advisory</span>
+<span class="font-label-md text-on-surface-variant">ADV-2026-0018</span>
+</div>
+<span class="font-headline-sm text-[15px] leading-snug text-on-surface truncate" title="TDS Compliance Advisory">TDS Compliance Advisory</span>
+</div>
+<div class="col-span-2 flex flex-col gap-0.5">
+<span class="font-body-md text-on-surface">Direct Tax</span>
+<span class="text-[11px] text-on-surface-variant uppercase">Bank-wide</span>
+</div>
+<div class="col-span-2 flex flex-col gap-0.5">
+<span class="font-body-md text-on-surface">v1.0</span>
+<span class="text-[11px] text-on-surface-variant">Oct 08, 2026</span>
+</div>
+<div class="col-span-2">
+<span class="inline-flex items-center px-2.5 py-1 rounded-full bg-surface-container-high text-on-surface-variant text-[11px] font-bold uppercase tracking-wider">Draft</span>
+</div>
+<div class="col-span-1 flex justify-end">
+<button class="w-8 h-8 rounded-full bg-surface-container-low text-on-surface-variant hover:bg-primary/10 hover:text-primary flex items-center justify-center transition-colors">
+<span class="material-symbols-outlined text-[18px]">more_vert</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Right Column: Document Preview Pane -->
+<div class="lg:col-span-4 bg-surface-container-lowest rounded-2xl shadow-xl flex flex-col sticky top-24 overflow-hidden h-[800px]">
+<div class="p-5 bg-surface flex items-center justify-between z-10 shadow-sm relative">
+<div class="flex flex-col">
+<span class="text-[11px] font-label-md text-on-surface-variant uppercase tracking-widest">Document Preview</span>
+<span class="font-headline-sm text-primary text-sm mt-1">CIR-2026-0032</span>
+</div>
+<div class="flex gap-2">
+<button class="w-8 h-8 rounded-full bg-surface-container-lowest text-on-surface-variant flex items-center justify-center hover:bg-primary/10 transition-colors shadow-sm">
+<span class="material-symbols-outlined text-[18px]">fullscreen</span>
+</button>
+<button class="w-8 h-8 rounded-full bg-surface-container-lowest text-on-surface-variant flex items-center justify-center hover:bg-primary/10 transition-colors shadow-sm">
+<span class="material-symbols-outlined text-[18px]">close</span>
+</button>
+</div>
+</div>
+<div class="flex-1 overflow-y-auto bg-surface-container-low p-4 flex flex-col gap-6 items-center">
+<!-- Document Pages (Placeholder Images) -->
+<div class="w-full bg-white shadow-md rounded-md p-2 flex flex-col relative group">
+<div class="absolute inset-0 bg-primary/0 group-hover:bg-primary/5 transition-colors z-10 pointer-events-none rounded-md"></div>
+<img alt="Page 1" class="w-full h-auto object-cover rounded-sm shadow-sm" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCVPRUzLcJmZGimecmMJd3nBPpakAzwzm3FoOew2ZVFU1vySgRBx5XsjZn4bkKtCiXwaV8-093AQ02jh5TMnQ2-OGMmMSeQ_Al9uNiul-f7gYxP1EeKbJ9gkgAQm2K5oPbyvDkn7J9kXe8lOZh_Rt6z4dzZdtp9qVsKwLr8eT3YtOK0__0ZIphzFuWQ6wWJyZaeodGM8xguE1MOH8H6kSCo_mmhgMl1I1lLCfYUPM68Cf_n_edQ-ug1hFZbhaf7fMzW5X8"/>
+<div class="text-center mt-3 mb-1 text-[10px] text-on-surface-variant uppercase tracking-widest font-bold">Page 1 of 2</div>
+</div>
+<div class="w-full bg-white shadow-md rounded-md p-2 flex flex-col relative group">
+<div class="absolute inset-0 bg-primary/0 group-hover:bg-primary/5 transition-colors z-10 pointer-events-none rounded-md"></div>
+<img alt="Page 2" class="w-full h-auto object-cover rounded-sm shadow-sm opacity-90" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDDTmqtCS4nHuvIHwU5ESULQH6W0SqbDcf5Gswl15d4NL3mD5bO94-dbMdG3yVvCI10qtEkK3LHEPLX6SwC8SsniVqr6ycm9t1k1Qnu0C-Jzy4PMUa_xIFEMIjmUzpLM7a72s-HruFxm4SRTcneIfPlZnQlA7hS1O4WVXvswxR-uq6g8gRZoMAyP-5EQEDuwfsWmj2IaqPVlJV9X6Wvr30rIbCMz8PBZiSkMUEFMx7W7q5JCwgnqxQHNp9i5QH1FqMv-nQ"/>
+<div class="text-center mt-3 mb-1 text-[10px] text-on-surface-variant uppercase tracking-widest font-bold">Page 2 of 2</div>
+</div>
+</div>
+</div>
+</div>
+</div></main></div></body></html>
