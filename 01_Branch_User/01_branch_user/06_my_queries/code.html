@@ -1,0 +1,1008 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <style>
+      @layer base {
+        html,
+        body {
+          margin: 0;
+          padding: 0;
+        }
+        body {
+          overscroll-behavior: none;
+        }
+        main > :first-child {
+          margin-top: 0 !important;
+        }
+        main > :last-child {
+          margin-bottom: 0 !important;
+        }
+      }
+      ::-webkit-scrollbar {
+        display: none;
+      }
+    </style>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-secondary": "#ffffff",
+              "secondary-fixed-dim": "#82d7ba",
+              "border-neutral": "#DDE2E5",
+              "on-background": "#191c1d",
+              "error-container": "#ffdad6",
+              "on-primary-fixed": "#00210e",
+              "inverse-primary": "#92d6a4",
+              "secondary-container": "#9bf0d3",
+              "on-secondary-container": "#0c7058",
+              "primary-fixed-dim": "#92d6a4",
+              "on-error": "#ffffff",
+              "tertiary-container": "#6e3100",
+              "surface-tint": "#296a42",
+              "on-error-container": "#93000a",
+              "on-primary": "#ffffff",
+              "surface-container-high": "#e6e8e9",
+              "inverse-on-surface": "#eff1f2",
+              "surface-dim": "#d8dadb",
+              "surface-container-low": "#f2f4f5",
+              "surface-container": "#eceeef",
+              "primary-container": "#004d28",
+              "primary-fixed": "#adf2bf",
+              "on-tertiary-container": "#ff944d",
+              secondary: "#016b54",
+              "status-green-bg": "#E6F0EA",
+              "outline-variant": "#c0c9bf",
+              "secondary-fixed": "#9ef3d6",
+              "on-surface": "#191c1d",
+              "mint-bg": "#E6F4F1",
+              outline: "#707970",
+              "surface-variant": "#e1e3e4",
+              "on-tertiary-fixed-variant": "#753400",
+              primary: "#009B7A",
+              "surface-bright": "#f8fafb",
+              "on-surface-variant": "#404941",
+              "text-charcoal": "#1A1A1A",
+              surface: "#f8fafb",
+              "surface-container-lowest": "#ffffff",
+              "inverse-surface": "#2e3132",
+              "status-orange-bg": "#FEF1E9",
+              "on-tertiary": "#ffffff",
+              "on-tertiary-fixed": "#321200",
+              error: "#ba1a1a",
+              "tertiary-fixed": "#ffdbc8",
+              background: "#F7F9FA",
+              "tertiary-fixed-dim": "#ffb68b",
+              tertiary: "#4c2000",
+              "on-primary-container": "#7bbd8e",
+              "on-secondary-fixed-variant": "#00513f",
+              "on-primary-fixed-variant": "#08522c",
+              "surface-container-highest": "#e1e3e4",
+              "on-secondary-fixed": "#002118",
+              "idbi-green": "#009B7A",
+            },
+            borderRadius: {
+              DEFAULT: "0.125rem",
+              lg: "0.25rem",
+              xl: "0.5rem",
+              full: "0.75rem",
+            },
+            spacing: {
+              "sidebar-width": "240px",
+              unit: "4px",
+              "margin-page": "24px",
+              gutter: "12px",
+              "card-padding": "16px",
+              "gutter-desktop": "24px",
+              "margin-desktop": "24px",
+              "stack-lg": "32px",
+              "stack-md": "16px",
+              "stack-sm": "8px",
+            },
+            fontFamily: {
+              "label-xs": ["Inter"],
+              "display-sm": ["Inter"],
+              "body-sm": ["Inter"],
+              "headline-md-mobile": ["Inter"],
+              "headline-md": ["Inter"],
+              "title-sm": ["Inter"],
+              "body-md": ["Inter"],
+              "label-md": ["Inter"],
+              "body-lg": ["Inter"],
+              "headline-xl": ["Inter"],
+              "headline-lg": ["Inter"],
+              "label-sm": ["Inter"],
+              "title-md": ["Inter"],
+            },
+            fontSize: {
+              "label-xs": [
+                "11px",
+                {
+                  lineHeight: "14px",
+                  fontWeight: "500",
+                },
+              ],
+              "display-sm": [
+                "24px",
+                {
+                  lineHeight: "32px",
+                  letterSpacing: "-0.01em",
+                  fontWeight: "700",
+                },
+              ],
+              "body-sm": [
+                "13px",
+                {
+                  lineHeight: "18px",
+                  fontWeight: "400",
+                },
+              ],
+              "headline-md-mobile": [
+                "16px",
+                {
+                  lineHeight: "22px",
+                  fontWeight: "600",
+                },
+              ],
+              "headline-md": [
+                "20px",
+                {
+                  lineHeight: "24px",
+                  fontWeight: "600",
+                },
+              ],
+              "title-sm": [
+                "16px",
+                {
+                  lineHeight: "20px",
+                  fontWeight: "600",
+                },
+              ],
+              "body-md": [
+                "13px",
+                {
+                  lineHeight: "20px",
+                  fontWeight: "400",
+                },
+              ],
+              "label-md": [
+                "12px",
+                {
+                  lineHeight: "16px",
+                  letterSpacing: "0.02em",
+                  fontWeight: "600",
+                },
+              ],
+              "label-sm": ["11px", { lineHeight: "14px", fontWeight: "600" }],
+              "body-lg": ["16px", { lineHeight: "24px", fontWeight: "400" }],
+              "headline-xl": [
+                "28px",
+                { lineHeight: "36px", fontWeight: "700" },
+              ],
+              "headline-lg": [
+                "24px",
+                { lineHeight: "32px", fontWeight: "600" },
+              ],
+              "title-md": ["16px", { lineHeight: "20px", fontWeight: "600" }],
+            },
+          },
+        },
+      };
+    </script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&amp;display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="bg-background font-body-md text-text-charcoal">
+    <aside
+      class="fixed left-0 top-0 h-full w-[240px] bg-white border-r border-gray-200 z-50 flex flex-col"
+    >
+      <div class="p-gutter flex flex-col gap-unit">
+        <div class="flex items-center gap-2">
+          <div
+            class="w-8 h-8 bg-idbi-green rounded flex items-center justify-center"
+          >
+            <span class="material-symbols-outlined text-white"
+              >account_balance</span
+            >
+          </div>
+          <span class="font-headline-md text-idbi-green">IDBI BANK</span>
+        </div>
+      </div>
+      <nav
+        class="flex-1 px-2 space-y-1"
+        data-active-classes="bg-mint-bg text-idbi-green border-l-4 border-idbi-green font-bold"
+      >
+        <a
+          class="flex items-center px-card-padding py-2 text-gray-600 hover:bg-gray-50 hover:text-gray-900 transition-all rounded-r-lg border-l-4 border-transparent"
+          data-path="dashboard"
+          href="#"
+          ><span class="material-symbols-outlined mr-3 text-idbi-green"
+            >dashboard</span
+          ><span class="font-title-sm">Dashboard</span></a
+        >
+        <div
+          class="py-2 px-card-padding text-label-xs text-gray-500 uppercase mt-2"
+        >
+          Knowledge Repository
+        </div>
+        <a
+          class="flex items-center px-card-padding py-2 text-gray-600 hover:bg-gray-50 hover:text-gray-900 transition-all rounded-r-lg border-l-4 border-transparent"
+          href="#"
+          ><span
+            class="material-symbols-outlined mr-3 text-gray-400 group-hover:text-gray-600"
+            >search</span
+          ><span class="font-body-md">Search Knowledge</span></a
+        ><a
+          class="flex items-center px-card-padding py-2 text-gray-600 hover:bg-gray-50 hover:text-gray-900 transition-all rounded-r-lg border-l-4 border-transparent"
+          href="#"
+          ><span
+            class="material-symbols-outlined mr-3 text-gray-400 group-hover:text-gray-600"
+            >quiz</span
+          ><span class="font-body-md">FAQs</span></a
+        ><a
+          class="flex items-center px-card-padding py-2 text-gray-600 hover:bg-gray-50 hover:text-gray-900 transition-all rounded-r-lg border-l-4 border-transparent"
+          href="#"
+          ><span
+            class="material-symbols-outlined mr-3 text-gray-400 group-hover:text-gray-600"
+            >campaign</span
+          ><span class="font-body-md">Advisories</span></a
+        ><a
+          class="flex items-center px-card-padding py-2 text-gray-600 hover:bg-gray-50 hover:text-gray-900 transition-all rounded-r-lg border-l-4 border-transparent"
+          href="#"
+          ><span
+            class="material-symbols-outlined mr-3 text-gray-400 group-hover:text-gray-600"
+            >description</span
+          ><span class="font-body-md">Circulars</span></a
+        ><a
+          class="flex items-center px-card-padding py-2 text-gray-600 hover:bg-gray-50 hover:text-gray-900 transition-all rounded-r-lg border-l-4 border-transparent"
+          href="#"
+          ><span
+            class="material-symbols-outlined mr-3 text-gray-400 group-hover:text-gray-600"
+            >article</span
+          ><span class="font-body-md">Clarifications</span></a
+        ><a
+          class="flex items-center px-card-padding py-2 text-gray-600 hover:bg-gray-50 hover:text-gray-900 transition-all rounded-r-lg border-l-4 border-transparent"
+          href="#"
+          ><span
+            class="material-symbols-outlined mr-3 text-gray-400 group-hover:text-gray-600"
+            >menu_book</span
+          ><span class="font-body-md">Guidance Notes</span></a
+        >
+        <a
+          class="flex items-center px-card-padding py-2 text-gray-600 hover:bg-gray-50 hover:text-gray-900 transition-all rounded-r-lg border-l-4 border-transparent"
+          href="#"
+          ><span
+            class="material-symbols-outlined mr-3 text-gray-400 group-hover:text-gray-600"
+            >menu_book</span
+          ><span class="font-body-md">Judicial Developments</span></a
+        >
+        <div
+          class="py-2 px-card-padding text-label-xs text-gray-500 uppercase mt-2"
+        >
+          Query Management
+        </div>
+        <a
+          class="flex items-center px-card-padding py-2 text-gray-600 hover:bg-gray-50 hover:text-gray-900 transition-all rounded-r-lg border-l-4 border-transparent"
+          href="#"
+          ><span class="material-symbols-outlined mr-3 text-gray-400"
+            >add_comment</span
+          ><span class="font-body-md">Raise New Query</span></a
+        ><a
+          aria-current="page"
+          class="flex items-center px-card-padding py-2 hover:bg-gray-50 transition-all rounded-r-lg border-l-4 bg-mint-bg text-idbi-green border-idbi-green font-bold"
+          href="#"
+          ><span class="material-symbols-outlined mr-3 text-idbi-green"
+            >list_alt</span
+          ><span class="font-body-md">My Queries</span></a
+        >
+        <div class="mt-auto border-t border-gray-200 pt-2">
+          <a
+            class="flex items-center px-card-padding py-2 text-gray-600 hover:bg-gray-50 hover:text-gray-900 transition-all rounded-r-lg border-l-4 border-transparent"
+            href="#"
+            ><span
+              class="material-symbols-outlined mr-3 text-gray-400 group-hover:text-gray-600"
+              >notifications</span
+            ><span class="font-body-md">Notifications</span></a
+          >
+        </div>
+      </nav>
+    </aside>
+    <div class="pl-[240px]">
+      <header
+        class="fixed top-0 left-[240px] right-0 h-16 bg-white z-40 flex items-center justify-between px-margin-page border-b border-gray-200"
+      >
+        <div class="flex items-center gap-4 flex-1"></div>
+        <div class="flex items-center gap-4 ml-auto">
+          <button
+            class="relative p-2 text-gray-600 hover:bg-gray-100 rounded-full transition-colors"
+          >
+            <span class="material-symbols-outlined">notifications</span
+            ><span
+              class="absolute top-1.5 right-1.5 w-2 h-2 bg-red-500 rounded-full"
+            ></span>
+          </button>
+          <div class="h-8 w-[1px] bg-gray-300"></div>
+          <div class="flex items-center gap-3">
+            <div class="text-right">
+              <p class="text-body-sm text-text-charcoal font-bold">
+                Amit Patil | Branch User
+              </p>
+              <p class="text-label-xs text-gray-500">
+                EIN: 10279 | Panvel Branch (00123)
+              </p>
+            </div>
+            <img
+              alt="Profile"
+              class="w-9 h-9 rounded-full object-cover border border-gray-300"
+              src="https://lh3.googleusercontent.com/aida/AEtjO1X7haZys8r5v3BOODU_Gy48a5mxgv5oA8Yp6U1lpuoQrFOiiXKST1OSoJys35lFwos7Zi5iSTxG2QOAcmR4RoWyha_Y5tCltc8FJvgRgzcFboFWzDWl2FfZ5mJNAvAPpi8Sxhi1xpDatLtiz043XTD0jFqSrsfkzmdfrX2ZQKn5cLPLmyHN1yZXTEC-_TwV63zN8AWt4PtnLyJYN-8mmxOOpunzHtkTv2huF8tQGLJNcyZ7I8oRJR_vZKHxWINfLX3bgdOwzlkd"
+            />
+          </div>
+        </div>
+      </header>
+      <main class="relative pt-16 min-h-screen">
+        <div class="flex flex-col w-full">
+          <!-- Header Area -->
+          <div class="px-gutter-desktop py-margin-desktop">
+            <h1 class="font-headline-xl text-headline-xl text-text-charcoal">
+              My Queries
+            </h1>
+            <p
+              class="font-body-md text-body-md text-text-charcoal-variant mt-stack-sm"
+            >
+              Track and manage the queries you have raised with the Corporate
+              Tax Cell.
+            </p>
+          </div>
+          <!-- Summary Cards -->
+          <div
+            class="px-gutter-desktop grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-desktop mb-margin-desktop"
+          >
+            <div
+              class="bg-white rounded-xl p-card-padding shadow-sm relative overflow-hidden group"
+            >
+              <div class="flex justify-between items-start">
+                <div class="flex flex-col">
+                  <span
+                    class="font-label-sm text-label-sm text-text-charcoal-variant uppercase tracking-wider"
+                    >Open</span
+                  >
+                  <span
+                    class="font-headline-xl text-headline-xl text-idbi-green mt-unit"
+                    >12</span
+                  >
+                </div>
+                <div
+                  class="w-10 h-10 rounded-full bg-idbi-green-container/10 flex items-center justify-center"
+                >
+                  <span class="material-symbols-outlined text-idbi-green"
+                    >fiber_new</span
+                  >
+                </div>
+              </div>
+              <div class="mt-stack-md flex items-center text-error">
+                <span class="material-symbols-outlined text-label-md mr-unit"
+                  >trending_up</span
+                >
+                <span class="font-label-md text-label-md"
+                  >+2 from last week</span
+                >
+              </div>
+              <div
+                class="absolute bottom-0 left-0 h-1 bg-idbi-green w-1/4 transition-all duration-300 group-hover:w-full"
+              ></div>
+            </div>
+            <div
+              class="bg-white rounded-xl p-card-padding shadow-sm relative overflow-hidden group"
+            >
+              <div class="flex justify-between items-start">
+                <div class="flex flex-col">
+                  <span
+                    class="font-label-sm text-label-sm text-text-charcoal-variant uppercase tracking-wider"
+                    >In Progress</span
+                  >
+                  <span
+                    class="font-headline-xl text-headline-xl text-[#FF8A00] mt-unit"
+                    >5</span
+                  >
+                </div>
+                <div
+                  class="w-10 h-10 rounded-full bg-secondary-container/10 flex items-center justify-center"
+                >
+                  <span class="material-symbols-outlined text-[#FF8A00]"
+                    >pending_actions</span
+                  >
+                </div>
+              </div>
+              <div
+                class="mt-stack-md flex items-center text-text-charcoal-variant"
+              >
+                <span class="material-symbols-outlined text-label-md mr-unit"
+                  >horizontal_rule</span
+                >
+                <span class="font-label-md text-label-md">No change</span>
+              </div>
+              <div
+                class="absolute bottom-0 left-0 h-1 bg-[#FF8A00] w-1/2 transition-all duration-300 group-hover:w-full"
+              ></div>
+            </div>
+            <div
+              class="bg-white rounded-xl p-card-padding shadow-sm relative overflow-hidden group"
+            >
+              <div class="flex justify-between items-start">
+                <div class="flex flex-col">
+                  <span
+                    class="font-label-sm text-label-sm text-text-charcoal-variant uppercase tracking-wider"
+                    >Resolved</span
+                  >
+                  <span
+                    class="font-headline-xl text-headline-xl text-idbi-green mt-unit"
+                    >28</span
+                  >
+                </div>
+                <div
+                  class="w-10 h-10 rounded-full bg-idbi-green-container/10 flex items-center justify-center"
+                >
+                  <span class="material-symbols-outlined text-idbi-green"
+                    >check_circle</span
+                  >
+                </div>
+              </div>
+              <div class="mt-stack-md flex items-center text-idbi-green">
+                <span class="material-symbols-outlined text-label-md mr-unit"
+                  >trending_up</span
+                >
+                <span class="font-label-md text-label-md"
+                  >+5 from last week</span
+                >
+              </div>
+              <div
+                class="absolute bottom-0 left-0 h-1 bg-idbi-green w-3/4 transition-all duration-300 group-hover:w-full"
+              ></div>
+            </div>
+            <div
+              class="bg-white rounded-xl p-card-padding shadow-sm relative overflow-hidden group"
+            >
+              <div class="flex justify-between items-start">
+                <div class="flex flex-col">
+                  <span
+                    class="font-label-sm text-label-sm text-text-charcoal-variant uppercase tracking-wider"
+                    >Closed</span
+                  >
+                  <span
+                    class="font-headline-xl text-headline-xl text-gray-400 mt-unit"
+                    >156</span
+                  >
+                </div>
+                <div
+                  class="w-10 h-10 rounded-full bg-white-container-high flex items-center justify-center"
+                >
+                  <span class="material-symbols-outlined text-gray-400"
+                    >inventory_2</span
+                  >
+                </div>
+              </div>
+              <div
+                class="mt-stack-md flex items-center text-text-charcoal-variant"
+              >
+                <span class="font-label-md text-label-md"
+                  >Total historical</span
+                >
+              </div>
+              <div
+                class="absolute bottom-0 left-0 h-1 bg-gray-400 w-full opacity-50"
+              ></div>
+            </div>
+          </div>
+          <!-- Main Content Area: Tabs, Filters, Table -->
+          <div class="px-gutter-desktop pb-margin-desktop flex flex-col flex-1">
+            <div
+              class="bg-white rounded-xl shadow-sm flex flex-col h-full overflow-hidden"
+            >
+              <!-- Tabs -->
+              <div
+                class="flex items-center px-card-padding pt-card-padding gap-stack-md border-b border-surface-container-high overflow-x-auto hide-scrollbar"
+              >
+                <button
+                  class="pb-stack-md font-label-md text-label-md text-idbi-green border-b-2 border-idbi-green whitespace-nowrap px-unit"
+                >
+                  All Queries
+                </button>
+                <button
+                  class="pb-stack-md font-label-md text-label-md text-text-charcoal-variant hover:text-text-charcoal whitespace-nowrap px-unit transition-colors"
+                >
+                  Open
+                </button>
+                <button
+                  class="pb-stack-md font-label-md text-label-md text-text-charcoal-variant hover:text-text-charcoal whitespace-nowrap px-unit transition-colors"
+                >
+                  In Progress
+                </button>
+                <button
+                  class="pb-stack-md font-label-md text-label-md text-text-charcoal-variant hover:text-text-charcoal whitespace-nowrap px-unit transition-colors"
+                >
+                  Resolved
+                </button>
+                <button
+                  class="pb-stack-md font-label-md text-label-md text-text-charcoal-variant hover:text-text-charcoal whitespace-nowrap px-unit transition-colors"
+                >
+                  Closed
+                </button>
+              </div>
+              <!-- Toolbar -->
+              <div
+                class="p-card-padding flex flex-col lg:flex-row items-start lg:items-center justify-between gap-stack-md bg-white-bright"
+              >
+                <div
+                  class="flex flex-wrap items-center gap-stack-md w-full lg:w-auto"
+                >
+                  <div class="relative min-w-[160px]">
+                    <select
+                      class="w-full appearance-none bg-white border border-gray-200 rounded-lg py-2 pl-4 pr-10 font-body-sm text-body-sm text-text-charcoal focus:outline-none focus:border-idbi-green focus:ring-1 focus:ring-idbi-green transition-colors cursor-pointer"
+                    >
+                      <option value="">All Tax Types</option>
+                      <option value="gst">GST</option>
+                      <option value="direct">Direct Tax</option>
+                      <option value="service">Service Tax</option>
+                      <option value="professional">Professional Tax</option>
+                    </select>
+                    <span
+                      class="material-symbols-outlined absolute right-3 top-1/2 -translate-y-1/2 text-text-charcoal-variant pointer-events-none text-body-md"
+                      >expand_more</span
+                    >
+                  </div>
+                  <div class="relative min-w-[140px]">
+                    <select
+                      class="w-full appearance-none bg-white border border-gray-200 rounded-lg py-2 pl-4 pr-10 font-body-sm text-body-sm text-text-charcoal focus:outline-none focus:border-idbi-green focus:ring-1 focus:ring-idbi-green transition-colors cursor-pointer"
+                    >
+                      <option value="">Priority</option>
+                      <option value="high">High</option>
+                      <option value="medium">Medium</option>
+                      <option value="low">Low</option>
+                    </select>
+                    <span
+                      class="material-symbols-outlined absolute right-3 top-1/2 -translate-y-1/2 text-text-charcoal-variant pointer-events-none text-body-md"
+                      >expand_more</span
+                    >
+                  </div>
+                  <div class="relative min-w-[200px]">
+                    <input
+                      class="w-full bg-white border border-gray-200 rounded-lg py-2 px-4 font-body-sm text-body-sm text-text-charcoal focus:outline-none focus:border-idbi-green focus:ring-1 focus:ring-idbi-green transition-colors cursor-pointer"
+                      type="date"
+                    />
+                  </div>
+                </div>
+                <div class="relative w-full lg:w-64">
+                  <span
+                    class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-text-charcoal-variant text-body-md"
+                    >search</span
+                  >
+                  <input
+                    class="w-full bg-white border border-gray-200 rounded-lg py-2 pl-10 pr-4 font-body-sm text-body-sm text-text-charcoal placeholder:text-text-charcoal-variant/70 focus:outline-none focus:border-idbi-green focus:ring-1 focus:ring-idbi-green transition-colors"
+                    placeholder="Search by Ticket No. or Subject..."
+                    type="text"
+                  />
+                </div>
+              </div>
+              <!-- Table -->
+              <div class="overflow-x-auto flex-1 relative">
+                <table class="w-full text-left border-collapse min-w-[1000px]">
+                  <thead class="sticky top-0 bg-white-container-low z-10">
+                    <tr>
+                      <th
+                        class="px-card-padding py-stack-md font-label-sm text-label-sm text-text-charcoal-variant uppercase tracking-wider"
+                      >
+                        Ticket
+                      </th>
+                      <th
+                        class="px-stack-md py-stack-md font-label-sm text-label-sm text-text-charcoal-variant uppercase tracking-wider w-1/4"
+                      >
+                        Subject
+                      </th>
+                      <th
+                        class="px-stack-md py-stack-md font-label-sm text-label-sm text-text-charcoal-variant uppercase tracking-wider"
+                      >
+                        Tax Type
+                      </th>
+                      <th
+                        class="px-stack-md py-stack-md font-label-sm text-label-sm text-text-charcoal-variant uppercase tracking-wider"
+                      >
+                        Priority
+                      </th>
+                      <th
+                        class="px-stack-md py-stack-md font-label-sm text-label-sm text-text-charcoal-variant uppercase tracking-wider"
+                      >
+                        Created
+                      </th>
+                      <th
+                        class="px-stack-md py-stack-md font-label-sm text-label-sm text-text-charcoal-variant uppercase tracking-wider"
+                      >
+                        Age
+                      </th>
+                      <th
+                        class="px-stack-md py-stack-md font-label-sm text-label-sm text-text-charcoal-variant uppercase tracking-wider"
+                      >
+                        Assigned To
+                      </th>
+                      <th
+                        class="px-stack-md py-stack-md font-label-sm text-label-sm text-text-charcoal-variant uppercase tracking-wider text-center"
+                      >
+                        Status
+                      </th>
+                      <th
+                        class="px-card-padding py-stack-md font-label-sm text-label-sm text-text-charcoal-variant uppercase tracking-wider text-right"
+                      >
+                        Action
+                      </th>
+                    </tr>
+                  </thead>
+                  <tbody
+                    class="bg-white font-body-sm text-body-sm text-text-charcoal"
+                    id="queriesTableBody"
+                  >
+                    <!-- Row 1 -->
+                    <tr
+                      class="hover:bg-white-bright transition-colors border-b border-surface-container-high group cursor-pointer"
+                    >
+                      <td
+                        class="px-card-padding py-stack-md font-label-md text-label-md text-idbi-green"
+                      >
+                        QRY-2024-0891
+                      </td>
+                      <td class="px-stack-md py-stack-md">
+                        <p
+                          class="truncate max-w-xs font-label-md text-label-md"
+                        >
+                          Clarification on Section 194Q TDS applicability
+                        </p>
+                        <p
+                          class="text-text-charcoal-variant text-label-sm font-label-sm truncate max-w-xs mt-1"
+                        >
+                          Need urgent confirmation for pending vendor payments.
+                        </p>
+                      </td>
+                      <td
+                        class="px-stack-md py-stack-md text-text-charcoal-variant"
+                      >
+                        Direct Tax
+                      </td>
+                      <td class="px-stack-md py-stack-md">
+                        <div class="flex items-center gap-unit text-error">
+                          <span class="material-symbols-outlined text-[16px]"
+                            >priority_high</span
+                          >
+                          <span class="font-label-sm text-label-sm">High</span>
+                        </div>
+                      </td>
+                      <td
+                        class="px-stack-md py-stack-md text-text-charcoal-variant"
+                      >
+                        Oct 24, 2024
+                      </td>
+                      <td
+                        class="px-stack-md py-stack-md font-label-md text-label-md"
+                      >
+                        2 Days
+                      </td>
+                      <td class="px-stack-md py-stack-md">
+                        <div class="flex items-center gap-stack-sm">
+                          <div
+                            class="w-6 h-6 rounded-full bg-tertiary-container flex items-center justify-center text-on-tertiary-container font-label-sm text-[10px]"
+                          >
+                            AP
+                          </div>
+                          <span class="truncate max-w-[120px]"
+                            >Arjun Patel</span
+                          >
+                        </div>
+                      </td>
+                      <td class="px-stack-md py-stack-md text-center">
+                        <span
+                          class="inline-flex items-center px-2 py-1 rounded-full bg-idbi-green-container/10 text-idbi-green font-label-sm text-[11px] uppercase tracking-wide border border-idbi-green/20"
+                          >Open</span
+                        >
+                      </td>
+                      <td class="px-card-padding py-stack-md text-right">
+                        <button
+                          class="p-2 text-text-charcoal-variant hover:text-idbi-green hover:bg-idbi-green-container/10 rounded-full transition-colors opacity-0 group-hover:opacity-100 focus:opacity-100"
+                        >
+                          <span class="material-symbols-outlined text-[20px]"
+                            >visibility</span
+                          >
+                        </button>
+                      </td>
+                    </tr>
+                    <!-- Row 2 -->
+                    <tr
+                      class="bg-white-container-low/30 hover:bg-white-bright transition-colors border-b border-surface-container-high group cursor-pointer"
+                    >
+                      <td
+                        class="px-card-padding py-stack-md font-label-md text-label-md text-idbi-green"
+                      >
+                        QRY-2024-0885
+                      </td>
+                      <td class="px-stack-md py-stack-md">
+                        <p
+                          class="truncate max-w-xs font-label-md text-label-md"
+                        >
+                          GST Input Tax Credit on promotional materials
+                        </p>
+                        <p
+                          class="text-text-charcoal-variant text-label-sm font-label-sm truncate max-w-xs mt-1"
+                        >
+                          Marketing branch inquiry regarding ITC eligibility.
+                        </p>
+                      </td>
+                      <td
+                        class="px-stack-md py-stack-md text-text-charcoal-variant"
+                      >
+                        Indirect Tax
+                      </td>
+                      <td class="px-stack-md py-stack-md">
+                        <div class="flex items-center gap-unit text-[#FF8A00]">
+                          <span class="material-symbols-outlined text-[16px]"
+                            >drag_handle</span
+                          >
+                          <span class="font-label-sm text-label-sm"
+                            >Medium</span
+                          >
+                        </div>
+                      </td>
+                      <td
+                        class="px-stack-md py-stack-md text-text-charcoal-variant"
+                      >
+                        Oct 21, 2024
+                      </td>
+                      <td
+                        class="px-stack-md py-stack-md font-label-md text-label-md"
+                      >
+                        5 Days
+                      </td>
+                      <td class="px-stack-md py-stack-md">
+                        <div class="flex items-center gap-stack-sm">
+                          <div
+                            class="w-6 h-6 rounded-full bg-secondary-container flex items-center justify-center text-on-secondary-container font-label-sm text-[10px]"
+                          >
+                            SM
+                          </div>
+                          <span class="truncate max-w-[120px]"
+                            >Sarah Mehta</span
+                          >
+                        </div>
+                      </td>
+                      <td class="px-stack-md py-stack-md text-center">
+                        <span
+                          class="inline-flex items-center px-2 py-1 rounded-full bg-[#FF8A00]/10 text-[#FF8A00] font-label-sm text-[11px] uppercase tracking-wide border border-[#FF8A00]/20"
+                          >In Progress</span
+                        >
+                      </td>
+                      <td class="px-card-padding py-stack-md text-right">
+                        <button
+                          class="p-2 text-text-charcoal-variant hover:text-idbi-green hover:bg-idbi-green-container/10 rounded-full transition-colors opacity-0 group-hover:opacity-100 focus:opacity-100"
+                        >
+                          <span class="material-symbols-outlined text-[20px]"
+                            >visibility</span
+                          >
+                        </button>
+                      </td>
+                    </tr>
+                    <!-- Row 3 -->
+                    <tr
+                      class="hover:bg-white-bright transition-colors border-b border-surface-container-high group cursor-pointer"
+                    >
+                      <td
+                        class="px-card-padding py-stack-md font-label-md text-label-md text-idbi-green"
+                      >
+                        QRY-2024-0850
+                      </td>
+                      <td class="px-stack-md py-stack-md">
+                        <p
+                          class="truncate max-w-xs font-label-md text-label-md"
+                        >
+                          FATCA reporting format update query
+                        </p>
+                        <p
+                          class="text-text-charcoal-variant text-label-sm font-label-sm truncate max-w-xs mt-1"
+                        >
+                          Clarification on fields 42a and 42b in new schema.
+                        </p>
+                      </td>
+                      <td
+                        class="px-stack-md py-stack-md text-text-charcoal-variant"
+                      >
+                        International
+                      </td>
+                      <td class="px-stack-md py-stack-md">
+                        <div class="flex items-center gap-unit text-error">
+                          <span class="material-symbols-outlined text-[16px]"
+                            >priority_high</span
+                          >
+                          <span class="font-label-sm text-label-sm">High</span>
+                        </div>
+                      </td>
+                      <td
+                        class="px-stack-md py-stack-md text-text-charcoal-variant"
+                      >
+                        Oct 15, 2024
+                      </td>
+                      <td
+                        class="px-stack-md py-stack-md font-label-md text-label-md"
+                      >
+                        11 Days
+                      </td>
+                      <td class="px-stack-md py-stack-md">
+                        <div class="flex items-center gap-stack-sm">
+                          <div
+                            class="w-6 h-6 rounded-full bg-idbi-green-container flex items-center justify-center text-white-container font-label-sm text-[10px]"
+                          >
+                            RK
+                          </div>
+                          <span class="truncate max-w-[120px]"
+                            >Rajiv Krishnan</span
+                          >
+                        </div>
+                      </td>
+                      <td class="px-stack-md py-stack-md text-center">
+                        <span
+                          class="inline-flex items-center px-2 py-1 rounded-full bg-idbi-green/10 text-idbi-green font-label-sm text-[11px] uppercase tracking-wide border border-idbi-green/20"
+                          >Resolved</span
+                        >
+                      </td>
+                      <td class="px-card-padding py-stack-md text-right">
+                        <button
+                          class="p-2 text-text-charcoal-variant hover:text-idbi-green hover:bg-idbi-green-container/10 rounded-full transition-colors opacity-0 group-hover:opacity-100 focus:opacity-100"
+                        >
+                          <span class="material-symbols-outlined text-[20px]"
+                            >visibility</span
+                          >
+                        </button>
+                      </td>
+                    </tr>
+                    <!-- Row 4 -->
+                    <tr
+                      class="bg-white-container-low/30 hover:bg-white-bright transition-colors border-b border-surface-container-high group cursor-pointer text-text-charcoal-variant"
+                    >
+                      <td
+                        class="px-card-padding py-stack-md font-label-md text-label-md"
+                      >
+                        QRY-2024-0722
+                      </td>
+                      <td class="px-stack-md py-stack-md">
+                        <p
+                          class="truncate max-w-xs font-label-md text-label-md"
+                        >
+                          TDS on foreign software subscriptions
+                        </p>
+                        <p
+                          class="text-label-sm font-label-sm truncate max-w-xs mt-1"
+                        >
+                          SaaS product categorization dispute.
+                        </p>
+                      </td>
+                      <td class="px-stack-md py-stack-md">International</td>
+                      <td class="px-stack-md py-stack-md">
+                        <div class="flex items-center gap-unit text-gray-400">
+                          <span class="material-symbols-outlined text-[16px]"
+                            >keyboard_double_arrow_down</span
+                          >
+                          <span class="font-label-sm text-label-sm">Low</span>
+                        </div>
+                      </td>
+                      <td class="px-stack-md py-stack-md">Sep 02, 2024</td>
+                      <td
+                        class="px-stack-md py-stack-md font-label-md text-label-md"
+                      >
+                        -
+                      </td>
+                      <td class="px-stack-md py-stack-md">
+                        <div class="flex items-center gap-stack-sm opacity-60">
+                          <div
+                            class="w-6 h-6 rounded-full bg-white-container-high flex items-center justify-center text-text-charcoal font-label-sm text-[10px]"
+                          >
+                            AP
+                          </div>
+                          <span class="truncate max-w-[120px]"
+                            >Arjun Patel</span
+                          >
+                        </div>
+                      </td>
+                      <td class="px-stack-md py-stack-md text-center">
+                        <span
+                          class="inline-flex items-center px-2 py-1 rounded-full bg-white-container-high text-text-charcoal-variant font-label-sm text-[11px] uppercase tracking-wide border border-gray-200/30"
+                          >Closed</span
+                        >
+                      </td>
+                      <td class="px-card-padding py-stack-md text-right">
+                        <button
+                          class="p-2 text-text-charcoal-variant hover:text-idbi-green hover:bg-idbi-green-container/10 rounded-full transition-colors opacity-0 group-hover:opacity-100 focus:opacity-100"
+                        >
+                          <span class="material-symbols-outlined text-[20px]"
+                            >visibility</span
+                          >
+                        </button>
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <!-- Pagination Footer -->
+              <div
+                class="p-card-padding border-t border-surface-container-high flex items-center justify-between bg-white-bright mt-auto"
+              >
+                <span
+                  class="font-body-sm text-body-sm text-text-charcoal-variant"
+                  >Showing 1-4 of 201 queries</span
+                >
+                <div class="flex items-center gap-stack-sm">
+                  <button
+                    class="p-1 rounded text-gray-400 hover:bg-white-container-low transition-colors disabled:opacity-50"
+                    disabled=""
+                  >
+                    <span class="material-symbols-outlined">chevron_left</span>
+                  </button>
+                  <div class="flex gap-unit">
+                    <button
+                      class="w-8 h-8 rounded bg-idbi-green text-white font-label-sm text-label-sm flex items-center justify-center"
+                    >
+                      1
+                    </button>
+                    <button
+                      class="w-8 h-8 rounded hover:bg-white-container-low text-text-charcoal font-label-sm text-label-sm flex items-center justify-center transition-colors"
+                    >
+                      2
+                    </button>
+                    <button
+                      class="w-8 h-8 rounded hover:bg-white-container-low text-text-charcoal font-label-sm text-label-sm flex items-center justify-center transition-colors"
+                    >
+                      3
+                    </button>
+                    <span
+                      class="w-8 h-8 flex items-center justify-center text-text-charcoal-variant"
+                      >...</span
+                    >
+                  </div>
+                  <button
+                    class="p-1 rounded text-text-charcoal hover:bg-white-container-low transition-colors"
+                  >
+                    <span class="material-symbols-outlined">chevron_right</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <script>
+          // Micro-interaction for row highlighting
+          document.addEventListener("DOMContentLoaded", () => {
+            const rows = document.querySelectorAll("#queriesTableBody tr");
+            rows.forEach((row) => {
+              row.addEventListener("click", (e) => {
+                if (!e.target.closest("button")) {
+                  // Simulate navigation or expansion
+                  row.classList.add("bg-idbi-green/5");
+                  setTimeout(
+                    () => row.classList.remove("bg-idbi-green/5"),
+                    300,
+                  );
+                }
+              });
+            });
+          });
+        </script>
+      </main>
+    </div>
+  </body>
+</html>

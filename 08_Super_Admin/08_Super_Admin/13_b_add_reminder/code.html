@@ -1,0 +1,307 @@
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={theme:{extend:{"colors":{"secondary-container":"#d7e5e2","on-surface":"#191c1d","idbi-deep":"#00836C","surface-tint":"#006b54","surface-container":"#eceeef","on-surface-variant":"#3d4944","on-background":"#191c1d","on-secondary-container":"#5a6765","outline-variant":"#bccac2","surface-container-lowest":"#ffffff","secondary":"#54615f","on-error":"#ffffff","surface-container-highest":"#e1e3e4","on-secondary":"#ffffff","on-tertiary-container":"#fffbff","tertiary-fixed-dim":"#ffb4a8","secondary-fixed":"#d7e5e2","on-primary-fixed":"#002117","on-tertiary-fixed-variant":"#7d2c21","inverse-on-surface":"#eff1f2","surface-container-low":"#f2f4f5","surface":"#f8fafb","outline":"#6d7a74","text-primary":"#222222","surface-variant":"#e1e3e4","primary-fixed":"#81f8d1","secondary-fixed-dim":"#bcc9c7","on-tertiary-fixed":"#410100","tertiary-fixed":"#ffdad4","surface-dim":"#d8dadb","tertiary":"#994034","surface-bright":"#f8fafb","on-tertiary":"#ffffff","on-primary":"#ffffff","background":"#f8fafb","on-primary-fixed-variant":"#00513e","primary-container":"#008468","white":"#FFFFFF","tertiary-container":"#b8584a","idbi-accent":"#F16522","surface-container-high":"#e6e8e9","inverse-primary":"#63dbb6","error-container":"#ffdad6","primary-fixed-dim":"#63dbb6","primary":"#006952","on-primary-container":"#f5fff8","on-secondary-fixed":"#121e1c","inverse-surface":"#2e3132","error":"#ba1a1a","on-secondary-fixed-variant":"#3d4947","on-error-container":"#93000a"},"borderRadius":{"DEFAULT":"0.125rem","lg":"0.25rem","xl":"0.5rem","full":"0.75rem"},"spacing":{"sidebar-indent":"12px","gutter":"16px","component-padding-y":"12px","container-margin":"24px","sidebar-width":"250px","component-padding-x":"16px"},"fontFamily":{"body-md":["Montserrat"],"body-lg":["Montserrat"],"display-lg":["Montserrat"],"display-lg-mobile":["Montserrat"],"headline-md":["Montserrat"],"label-md":["Montserrat"],"headline-sm":["Montserrat"]},"fontSize":{"body-md":["14px",{"lineHeight":"20px","fontWeight":"400"}],"body-lg":["16px",{"lineHeight":"24px","fontWeight":"400"}],"display-lg":["32px",{"lineHeight":"40px","letterSpacing":"-0.02em","fontWeight":"700"}],"display-lg-mobile":["26px",{"lineHeight":"32px","fontWeight":"700"}],"headline-md":["24px",{"lineHeight":"32px","fontWeight":"600"}],"label-md":["12px",{"lineHeight":"16px","letterSpacing":"0.05em","fontWeight":"600"}],"headline-sm":["20px",{"lineHeight":"28px","fontWeight":"600"}]}}}}</script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@100..900&display=swap" rel="stylesheet"/></head><body class="bg-surface font-body-md text-on-surface"><header class="fixed top-0 left-0 right-0 h-16 bg-white shadow-[0_1px_8px_rgba(0,0,0,0.04)] z-[60] flex items-center justify-between px-6"><div class="flex items-center gap-4"><div class="w-10 h-10 bg-idbi-deep rounded-lg flex items-center justify-center"><span class="material-symbols-outlined text-white text-[24px]">account_balance</span></div><div class="flex flex-col"><span class="font-headline-sm text-headline-sm text-idbi-deep leading-none">IDBI BANK</span><span class="font-label-md text-label-md text-on-surface-variant tracking-widest uppercase">Tax Application</span></div></div><div class="flex items-center gap-4"><button class="p-2 hover:bg-surface-container rounded-full text-on-surface-variant transition-colors"><span class="material-symbols-outlined">notifications</span></button><div class="h-8 w-[1px] bg-outline-variant"></div><div class="flex items-center gap-3"><div class="text-right"><p class="font-headline-sm text-[14px] text-on-surface leading-tight">Super Admin</p><p class="font-label-md text-[10px] text-on-surface-variant uppercase tracking-tighter">System Administration</p></div><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><aside class="fixed left-0 top-16 h-[calc(100vh-64px)] w-sidebar-width bg-surface-container-low overflow-y-auto z-50 py-4"><nav class="flex flex-col px-3 gap-1" data-active-classes="bg-secondary-container text-primary font-bold"><a class="flex items-center px-4 py-2.5 rounded-lg text-on-surface-variant hover:bg-surface-container-high transition-all gap-3" data-path="dashboard" href="#"><span class="material-symbols-outlined text-[20px]">dashboard</span><span class="font-body-md">Dashboard</span></a><div class="mt-4 mb-1 px-4 font-label-md text-on-surface-variant opacity-60 uppercase">User & Access Management</div><a class="flex items-center px-4 py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high pl-sidebar-indent transition-all" data-path="user-management" href="#">User Management</a><a class="flex items-center px-4 py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high pl-sidebar-indent transition-all" data-path="role-management" href="#">Role Management</a><a class="flex items-center px-4 py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high pl-sidebar-indent transition-all" data-path="role-permission-mapping" href="#">Role Permission Mapping</a><a class="flex items-center px-4 py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high pl-sidebar-indent transition-all" data-path="user-role-assignment" href="#">User Role Assignment</a><div class="mt-4 mb-1 px-4 font-label-md text-on-surface-variant opacity-60 uppercase">Master & Tax Configuration</div><a class="flex items-center px-4 py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high pl-sidebar-indent transition-all" data-path="master-configuration" href="#">Master Configuration</a><a class="flex items-center px-4 py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high pl-sidebar-indent transition-all" data-path="tax-type-configuration" href="#">Tax Type Configuration</a><div class="mt-4 mb-1 px-4 font-label-md text-on-surface-variant opacity-60 uppercase">Document & Repository</div><a class="flex items-center px-4 py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high pl-sidebar-indent transition-all" data-path="document-nomenclature" href="#">Document Type & Nomenclature</a><a class="flex items-center px-4 py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high pl-sidebar-indent transition-all" data-path="repository-folder-config" href="#">Repository Folder Configuration</a><a class="flex items-center px-4 py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high pl-sidebar-indent transition-all" data-path="document-requirements" href="#">Document Requirements</a><a class="flex items-center px-4 py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high pl-sidebar-indent transition-all" data-path="document-metadata" href="#">Document Metadata</a><div class="mt-4 mb-1 px-4 font-label-md text-on-surface-variant opacity-60 uppercase">Process & Communication</div><a class="flex items-center px-4 py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high pl-sidebar-indent transition-all" data-path="workflow-configuration" href="#">Workflow Configuration</a><a aria-current="page" class="flex items-center px-4 py-2 rounded-lg pl-sidebar-indent transition-all bg-secondary-container text-primary font-bold" data-path="notification-reminder-configuration" href="#">Notification & Reminder Configuration</a><div class="mt-4 mb-1 px-4 font-label-md text-on-surface-variant opacity-60 uppercase">Administration</div><a class="flex items-center px-4 py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high pl-sidebar-indent transition-all" data-path="configuration-audit" href="#">Configuration Audit</a><a class="flex items-center px-4 py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high pl-sidebar-indent transition-all" data-path="notifications-view" href="#">Notifications</a></nav></aside><div class="pl-sidebar-width pt-16"><main class="p-gutter min-h-[calc(100vh-64px)]"><div class="flex flex-col w-full h-full gap-gutter">
+<!-- Breadcrumbs & Header -->
+<div class="flex flex-col gap-2 mb-2">
+<div class="flex items-center gap-2 text-label-md text-on-surface-variant font-label-md uppercase tracking-widest">
+<span class="hover:text-primary cursor-pointer transition-colors">Process & Communication</span>
+<span class="material-symbols-outlined text-[16px]">chevron_right</span>
+<span class="hover:text-primary cursor-pointer transition-colors">Notification & Reminder Configuration</span>
+<span class="material-symbols-outlined text-[16px]">chevron_right</span>
+<span class="hover:text-primary cursor-pointer transition-colors">Configure Rule</span>
+<span class="material-symbols-outlined text-[16px]">chevron_right</span>
+<span class="text-on-surface font-bold">Add Reminder</span>
+</div>
+<div class="flex justify-between items-end">
+<div>
+<h1 class="text-display-lg-mobile font-display-lg-mobile text-on-surface mb-1">Add Reminder Configuration</h1>
+<p class="text-body-md font-body-md text-on-surface-variant">Configure timing, conditions, and messaging for a new reminder sequence.</p>
+</div>
+<div class="flex gap-3">
+<button class="px-6 py-2.5 rounded-lg border border-primary text-primary font-label-md uppercase tracking-wider hover:bg-surface-container transition-colors">Cancel</button>
+<button class="px-6 py-2.5 rounded-lg bg-surface-variant text-on-surface-variant font-label-md uppercase tracking-wider hover:bg-surface-container-high transition-colors">Save & Add Another</button>
+<button class="px-6 py-2.5 rounded-lg bg-primary text-on-primary font-label-md uppercase tracking-wider shadow-sm hover:bg-primary-container transition-colors flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]">save</span> Save Reminder
+         </button>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-12 gap-gutter">
+<!-- Left Column: Main Forms (8 cols) -->
+<div class="col-span-12 xl:col-span-8 flex flex-col gap-gutter">
+<!-- Parent Rule Context (Read-Only) -->
+<div class="bg-surface-container-lowest rounded-xl p-6 shadow-[0_2px_4px_rgba(0,0,0,0.04)] relative overflow-hidden group">
+<div class="absolute top-0 left-0 w-1 h-full bg-surface-variant group-hover:bg-primary transition-colors"></div>
+<div class="flex justify-between items-start mb-4">
+<div>
+<h2 class="text-headline-sm font-headline-sm text-on-surface">Rule Context</h2>
+<p class="text-body-md font-body-md text-on-surface-variant mt-1">This reminder belongs to the following parent rule configuration.</p>
+</div>
+<span class="px-3 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label-md uppercase tracking-wider text-[10px] flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">edit_document</span> Draft Mode
+            </span>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4 p-4 bg-surface rounded-lg">
+<div>
+<p class="text-[11px] font-label-md uppercase tracking-wider text-on-surface-variant mb-1">Rule Name</p>
+<p class="text-body-md font-body-md text-on-surface font-medium truncate" title="GST Monthly Collection Reminder">GST Monthly Collection...</p>
+</div>
+<div>
+<p class="text-[11px] font-label-md uppercase tracking-wider text-on-surface-variant mb-1">Rule Code</p>
+<p class="text-body-md font-body-md text-on-surface font-mono text-[13px]">GST_MNTH_COLL_REM</p>
+</div>
+<div>
+<p class="text-[11px] font-label-md uppercase tracking-wider text-on-surface-variant mb-1">Business Process</p>
+<div class="flex items-center gap-1.5 text-body-md font-body-md text-on-surface">
+<span class="material-symbols-outlined text-[16px] text-primary">folder_open</span>
+                  Document Collection
+               </div>
+</div>
+<div>
+<p class="text-[11px] font-label-md uppercase tracking-wider text-on-surface-variant mb-1">Trigger Type</p>
+<div class="flex items-center gap-1.5 text-body-md font-body-md text-on-surface">
+<span class="material-symbols-outlined text-[16px] text-idbi-accent">event</span>
+                  Due Date Based
+               </div>
+</div>
+</div>
+</div>
+<!-- Main Configuration Form -->
+<div class="bg-surface-container-lowest rounded-xl p-6 shadow-[0_2px_4px_rgba(0,0,0,0.04)]">
+<div class="flex items-center gap-3 mb-6 pb-4 border-b border-surface-variant">
+<div class="w-8 h-8 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center">
+<span class="material-symbols-outlined text-[18px]">settings</span>
+</div>
+<h2 class="text-headline-sm font-headline-sm text-on-surface">Reminder Definition</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<!-- Reminder Name -->
+<div class="col-span-1 md:col-span-2">
+<label class="block text-label-md font-label-md text-on-surface-variant uppercase tracking-wider mb-2">Reminder Name <span class="text-error">*</span></label>
+<div class="relative group">
+<input class="w-full bg-surface border border-outline-variant rounded-lg px-4 py-3 text-body-md font-body-md text-on-surface focus:outline-none focus:border-primary focus:ring-2 focus:ring-primary/20 transition-all" type="text" value="7 Day Due Reminder"/>
+</div>
+</div>
+<!-- Sequence -->
+<div>
+<label class="block text-label-md font-label-md text-on-surface-variant uppercase tracking-wider mb-2">Sequence Order <span class="text-error">*</span></label>
+<div class="relative">
+<select class="w-full bg-surface border border-outline-variant rounded-lg px-4 py-3 text-body-md font-body-md text-on-surface appearance-none focus:outline-none focus:border-primary focus:ring-2 focus:ring-primary/20 transition-all">
+<option>1 (First Reminder)</option>
+<option>2</option>
+<option>3</option>
+</select>
+<span class="material-symbols-outlined absolute right-4 top-1/2 -translate-y-1/2 text-on-surface-variant pointer-events-none">expand_more</span>
+</div>
+<p class="text-[11px] mt-1.5 text-on-surface-variant">Order in which this executes relative to others.</p>
+</div>
+<!-- Status -->
+<div>
+<label class="block text-label-md font-label-md text-on-surface-variant uppercase tracking-wider mb-2">Status</label>
+<div class="relative">
+<select class="w-full bg-surface border border-outline-variant rounded-lg px-4 py-3 text-body-md font-body-md text-on-surface appearance-none focus:outline-none focus:border-primary focus:ring-2 focus:ring-primary/20 transition-all">
+<option>Active</option>
+<option>Inactive</option>
+</select>
+<span class="material-symbols-outlined absolute right-4 top-1/2 -translate-y-1/2 text-on-surface-variant pointer-events-none">expand_more</span>
+</div>
+</div>
+<!-- Timing Divider -->
+<div class="col-span-1 md:col-span-2 mt-4">
+<h3 class="text-label-md font-label-md text-on-surface uppercase tracking-widest border-b border-surface-variant pb-2">Timing & Conditions</h3>
+</div>
+<!-- Timing Dropdown -->
+<div>
+<label class="block text-label-md font-label-md text-on-surface-variant uppercase tracking-wider mb-2">Timing <span class="text-error">*</span></label>
+<div class="relative">
+<select class="w-full bg-surface border border-outline-variant rounded-lg px-4 py-3 text-body-md font-body-md text-on-surface appearance-none focus:outline-none focus:border-primary focus:ring-2 focus:ring-primary/20 transition-all">
+<option>Before Due Date</option>
+<option>On Due Date</option>
+<option>After Due Date (Overdue)</option>
+</select>
+<span class="material-symbols-outlined absolute right-4 top-1/2 -translate-y-1/2 text-on-surface-variant pointer-events-none">expand_more</span>
+</div>
+</div>
+<!-- Offset Input -->
+<div>
+<label class="block text-label-md font-label-md text-on-surface-variant uppercase tracking-wider mb-2">Offset <span class="text-error">*</span></label>
+<div class="flex">
+<input class="w-2/3 bg-surface border border-outline-variant rounded-l-lg px-4 py-3 text-body-md font-body-md text-on-surface focus:outline-none focus:border-primary focus:ring-2 focus:ring-primary/20 transition-all border-r-0" min="1" type="number" value="7"/>
+<select class="w-1/3 bg-surface border border-outline-variant rounded-r-lg px-2 py-3 text-body-md font-body-md text-on-surface appearance-none focus:outline-none focus:border-primary focus:ring-2 focus:ring-primary/20 transition-all bg-surface-container-low text-center">
+<option>Days</option>
+<option>Weeks</option>
+<option>Months</option>
+</select>
+</div>
+</div>
+<!-- Condition Dropdown -->
+<div>
+<label class="block text-label-md font-label-md text-on-surface-variant uppercase tracking-wider mb-2">Condition <span class="text-error">*</span></label>
+<div class="relative">
+<select class="w-full bg-surface border border-outline-variant rounded-lg px-4 py-3 text-body-md font-body-md text-on-surface appearance-none focus:outline-none focus:border-primary focus:ring-2 focus:ring-primary/20 transition-all">
+<option>Collection Pending</option>
+<option>Collection Submitted (Not Approved)</option>
+<option>Always</option>
+</select>
+<span class="material-symbols-outlined absolute right-4 top-1/2 -translate-y-1/2 text-on-surface-variant pointer-events-none">expand_more</span>
+</div>
+</div>
+<!-- Channel Dropdown -->
+<div>
+<label class="block text-label-md font-label-md text-on-surface-variant uppercase tracking-wider mb-2">Channel <span class="text-error">*</span></label>
+<div class="relative">
+<select class="w-full bg-surface border border-outline-variant rounded-lg px-4 py-3 text-body-md font-body-md text-on-surface appearance-none focus:outline-none focus:border-primary focus:ring-2 focus:ring-primary/20 transition-all">
+<option>Email + Portal Notification</option>
+<option>Email Only</option>
+<option>Portal Notification Only</option>
+<option>SMS + Email + Portal</option>
+</select>
+<span class="material-symbols-outlined absolute right-4 top-1/2 -translate-y-1/2 text-on-surface-variant pointer-events-none">expand_more</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Stop Condition & Escalation -->
+<div class="bg-surface-container-lowest rounded-xl p-6 shadow-[0_2px_4px_rgba(0,0,0,0.04)]">
+<div class="flex items-center gap-3 mb-4">
+<div class="w-8 h-8 rounded-full bg-secondary-container text-on-secondary-container flex items-center justify-center">
+<span class="material-symbols-outlined text-[18px]">rule</span>
+</div>
+<h2 class="text-headline-sm font-headline-sm text-on-surface">Stop Conditions & Escalation</h2>
+</div>
+<div class="flex flex-col gap-4">
+<div class="flex items-start gap-4 p-4 rounded-lg bg-surface border border-surface-variant">
+<div class="mt-1">
+<!-- Custom Toggle Switch (ON) -->
+<div class="relative inline-flex h-5 w-9 cursor-pointer items-center rounded-full bg-primary transition-colors focus:outline-none">
+<span class="inline-block h-4 w-4 translate-x-4 rounded-full bg-white transition-transform"></span>
+</div>
+</div>
+<div>
+<h4 class="text-body-md font-headline-sm text-on-surface mb-1">Stop reminder when required action is completed</h4>
+<p class="text-[13px] text-on-surface-variant font-body-md leading-relaxed">
+                     If enabled, the system continuously evaluates the condition prior to sending. 
+                     <span class="inline-block px-2 py-0.5 bg-surface-container rounded text-on-surface font-mono text-[11px] mt-1 border border-outline-variant/30">
+                        Logic: IF Action.CompletedDate < Reminder.ScheduledDate THEN Skip()
+                     </span>
+</p>
+</div>
+</div>
+<div class="flex items-start gap-4 p-4 rounded-lg bg-surface border border-surface-variant">
+<div class="mt-1">
+<!-- Custom Toggle Switch (OFF) -->
+<div class="relative inline-flex h-5 w-9 cursor-pointer items-center rounded-full bg-surface-variant transition-colors focus:outline-none">
+<span class="inline-block h-4 w-4 translate-x-1 rounded-full bg-white transition-transform shadow-sm"></span>
+</div>
+</div>
+<div>
+<h4 class="text-body-md font-headline-sm text-on-surface mb-1 text-opacity-70">Trigger Escalation with this reminder</h4>
+<p class="text-[13px] text-on-surface-variant font-body-md leading-relaxed">
+                     Notify reporting managers or higher authorities when this specific reminder is triggered.
+                  </p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Right Column: Previews & Validation (4 cols) -->
+<div class="col-span-12 xl:col-span-4 flex flex-col gap-gutter">
+<!-- Runtime Preview Card -->
+<div class="bg-surface-container-lowest rounded-xl p-6 shadow-[0_2px_4px_rgba(0,0,0,0.04)] border border-primary/20 bg-gradient-to-br from-white to-primary/5">
+<div class="flex items-center justify-between mb-4">
+<h2 class="text-label-md font-label-md text-primary uppercase tracking-widest flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px]">visibility</span> Runtime Preview
+            </h2>
+<span class="text-[10px] text-on-surface-variant uppercase tracking-wider bg-surface px-2 py-1 rounded">Illustrative</span>
+</div>
+<div class="bg-white rounded-lg p-4 border border-surface-variant shadow-sm mb-4">
+<div class="flex justify-between items-center mb-2">
+<span class="text-[11px] font-label-md text-on-surface-variant uppercase tracking-wider">Scenario Context</span>
+<span class="material-symbols-outlined text-outline text-[16px]">info</span>
+</div>
+<p class="text-[13px] font-body-md text-on-surface leading-tight mb-2">
+<strong>Collection:</strong> GST Monthly Return Data<br/>
+<strong>Due Date:</strong> 10 September 2026
+            </p>
+</div>
+<!-- Visual Flow Diagram -->
+<div class="relative py-2 pl-4 border-l-2 border-surface-variant ml-2 space-y-6">
+<!-- Step 1: Base Trigger -->
+<div class="relative">
+<div class="absolute -left-[25px] top-1 w-[14px] h-[14px] rounded-full bg-surface-variant border-2 border-white"></div>
+<p class="text-[11px] font-label-md uppercase tracking-wider text-on-surface-variant">Base Reference</p>
+<p class="text-body-md font-headline-sm text-on-surface">10 Sep 2026</p>
+</div>
+<!-- Step 2: Offset -->
+<div class="relative">
+<div class="absolute -left-[25px] top-1 w-[14px] h-[14px] rounded-full bg-secondary-container border-2 border-white"></div>
+<div class="bg-secondary-container/50 px-3 py-2 rounded-lg inline-block border border-outline-variant/30">
+<p class="text-[11px] font-label-md text-on-secondary-container uppercase tracking-wider flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">calculate</span> Evaluates Offset
+                  </p>
+<p class="text-body-md font-body-md text-on-surface mt-0.5">Subtract 7 Days</p>
+</div>
+</div>
+<!-- Step 3: Resolution -->
+<div class="relative">
+<div class="absolute -left-[25px] top-1 w-[14px] h-[14px] rounded-full bg-primary border-2 border-white shadow-[0_0_0_2px_rgba(0,105,82,0.2)]"></div>
+<p class="text-[11px] font-label-md uppercase tracking-wider text-primary">Scheduled Reminder Date</p>
+<p class="text-[18px] font-headline-md text-on-surface mb-1">03 Sep 2026</p>
+<div class="bg-surface rounded p-2 text-[11px] text-on-surface-variant font-body-md mt-2 flex items-start gap-1.5 border border-surface-variant">
+<span class="material-symbols-outlined text-[14px] text-outline mt-0.5">help</span>
+                  If action pending on 03 Sep, reminder executes via Email + Portal.
+               </div>
+</div>
+</div>
+</div>
+<!-- Message Configuration Summary -->
+<div class="bg-surface-container-lowest rounded-xl p-6 shadow-[0_2px_4px_rgba(0,0,0,0.04)]">
+<div class="flex items-center justify-between mb-4">
+<h2 class="text-headline-sm font-headline-sm text-on-surface">Message Payload</h2>
+<button class="text-primary hover:text-primary-container p-1 rounded-full hover:bg-surface transition-colors">
+<span class="material-symbols-outlined text-[20px]">edit</span>
+</button>
+</div>
+<div class="bg-surface border border-surface-variant rounded-lg p-4">
+<p class="text-[11px] font-label-md uppercase tracking-wider text-on-surface-variant mb-1">Email Template Selected</p>
+<p class="text-body-md font-headline-sm text-on-surface mb-3 flex items-center gap-2">
+<span class="material-symbols-outlined text-outline text-[16px]">drafts</span>
+               GST Collection Due Reminder
+            </p>
+<div class="border-t border-surface-variant pt-3 mt-3">
+<p class="text-[11px] font-label-md uppercase tracking-wider text-on-surface-variant mb-1">Subject Line Preview</p>
+<p class="text-[13px] font-body-md text-on-surface mb-3 truncate">Action Required: {CollectionName} due in {OffsetValue} {OffsetUnit}</p>
+<div class="bg-white border border-outline-variant/30 rounded p-3 mt-2 flex flex-col items-center justify-center">
+<div class="w-full h-2 bg-surface-variant rounded mb-1.5 opacity-50"></div>
+<div class="w-3/4 h-2 bg-surface-variant rounded mb-3 opacity-50 mr-auto"></div>
+<button class="bg-primary text-white text-[11px] px-3 py-1.5 rounded uppercase font-label-md tracking-wider opacity-90 cursor-default w-full">Open Collection Request</button>
+<p class="text-[9px] text-center text-on-surface-variant mt-1">Represents {PortalLink} placeholder</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Configuration Validation Checklist -->
+<div class="bg-surface-container-lowest rounded-xl p-6 shadow-[0_2px_4px_rgba(0,0,0,0.04)]">
+<h2 class="text-headline-sm font-headline-sm text-on-surface mb-4">Readiness Check</h2>
+<ul class="space-y-3">
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[18px]">check_circle</span>
+<span class="text-[13px] font-body-md text-on-surface">Reminder name provided</span>
+</li>
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[18px]">check_circle</span>
+<span class="text-[13px] font-body-md text-on-surface">Timing parameters configured</span>
+</li>
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[18px]">check_circle</span>
+<span class="text-[13px] font-body-md text-on-surface">Valid message template selected</span>
+</li>
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[18px]">check_circle</span>
+<span class="text-[13px] font-body-md text-on-surface">No sequence conflicts detected</span>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</div></main></div></body></html>

@@ -1,0 +1,476 @@
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script><script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+                "secondary-fixed-dim": "#bcc9c7",
+                "on-surface": "#191c1d",
+                "tertiary-container": "#b8584a",
+                "inverse-primary": "#63dbb6",
+                "surface-bright": "#f8fafb",
+                "primary-fixed-dim": "#63dbb6",
+                "error": "#ba1a1a",
+                "on-primary-container": "#f5fff8",
+                "surface-tint": "#006b54",
+                "background": "#f8fafb",
+                "on-primary-fixed": "#002117",
+                "secondary-fixed": "#d7e5e2",
+                "white": "#FFFFFF",
+                "on-error-container": "#93000a",
+                "primary": "#006952",
+                "on-tertiary-container": "#fffbff",
+                "on-primary": "#ffffff",
+                "error-container": "#ffdad6",
+                "outline": "#6d7a74",
+                "surface": "#f8fafb",
+                "idbi-deep": "#00836C",
+                "tertiary": "#994034",
+                "surface-container-high": "#e6e8e9",
+                "inverse-on-surface": "#eff1f2",
+                "secondary-container": "#d7e5e2",
+                "on-secondary-fixed-variant": "#3d4947",
+                "tertiary-fixed": "#ffdad4",
+                "surface-container-highest": "#e1e3e4",
+                "inverse-surface": "#2e3132",
+                "on-tertiary": "#ffffff",
+                "on-error": "#ffffff",
+                "primary-container": "#008468",
+                "surface-dim": "#d8dadb",
+                "surface-container-low": "#f2f4f5",
+                "idbi-accent": "#F16522",
+                "on-secondary-container": "#5a6765",
+                "on-surface-variant": "#3d4944",
+                "surface-container": "#eceeef",
+                "secondary": "#54615f",
+                "outline-variant": "#bccac2",
+                "on-tertiary-fixed-variant": "#7d2c21",
+                "on-secondary": "#ffffff",
+                "on-tertiary-fixed": "#410100",
+                "surface-container-lowest": "#ffffff",
+                "tertiary-fixed-dim": "#ffb4a8",
+                "on-primary-fixed-variant": "#00513e",
+                "on-secondary-fixed": "#121e1c",
+                "text-primary": "#222222",
+                "on-background": "#191c1d",
+                "surface-variant": "#e1e3e4",
+                "primary-fixed": "#81f8d1"
+        },
+        "borderRadius": {
+                "DEFAULT": "0.125rem",
+                "lg": "0.25rem",
+                "xl": "0.5rem",
+                "full": "0.75rem"
+        },
+        "spacing": {
+                "container-margin": "24px",
+                "sidebar-indent": "12px",
+                "gutter": "16px",
+                "component-padding-y": "12px",
+                "component-padding-x": "16px",
+                "sidebar-width": "250px"
+        },
+        "fontFamily": {
+                "display-lg-mobile": [
+                        "Montserrat"
+                ],
+                "body-md": [
+                        "Montserrat"
+                ],
+                "headline-sm": [
+                        "Montserrat"
+                ],
+                "body-lg": [
+                        "Montserrat"
+                ],
+                "headline-md": [
+                        "Montserrat"
+                ],
+                "label-md": [
+                        "Montserrat"
+                ],
+                "display-lg": [
+                        "Montserrat"
+                ]
+        },
+        "fontSize": {
+                "display-lg-mobile": [
+                        "26px",
+                        {
+                                "lineHeight": "32px",
+                                "fontWeight": "700"
+                        }
+                ],
+                "body-md": [
+                        "14px",
+                        {
+                                "lineHeight": "20px",
+                                "fontWeight": "400"
+                        }
+                ],
+                "headline-sm": [
+                        "20px",
+                        {
+                                "lineHeight": "28px",
+                                "fontWeight": "600"
+                        }
+                ],
+                "body-lg": [
+                        "16px",
+                        {
+                                "lineHeight": "24px",
+                                "fontWeight": "400"
+                        }
+                ],
+                "headline-md": [
+                        "24px",
+                        {
+                                "lineHeight": "32px",
+                                "fontWeight": "600"
+                        }
+                ],
+                "label-md": [
+                        "12px",
+                        {
+                                "lineHeight": "16px",
+                                "letterSpacing": "0.05em",
+                                "fontWeight": "600"
+                        }
+                ],
+                "display-lg": [
+                        "32px",
+                        {
+                                "lineHeight": "40px",
+                                "letterSpacing": "-0.02em",
+                                "fontWeight": "700"
+                        }
+                ]
+        }
+},
+    },
+  }
+</script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@100..900&amp;display=swap" rel="stylesheet"/></head><body class="bg-surface font-body-md text-on-surface"><header class="fixed top-0 left-0 right-0 h-16 bg-white shadow-[0_1px_8px_rgba(0,0,0,0.04)] z-[60] flex items-center justify-between px-6"><div class="flex items-center gap-4"><div class="w-10 h-10 bg-idbi-deep rounded-lg flex items-center justify-center"><span class="material-symbols-outlined text-white text-[24px]">account_balance</span></div><div class="flex flex-col"><span class="font-headline-sm text-headline-sm text-idbi-deep leading-none">IDBI BANK</span><span class="font-label-md text-label-md text-on-surface-variant tracking-widest uppercase">Tax Application</span></div></div><div class="flex items-center gap-4"><button class="p-2 hover:bg-surface-container rounded-full text-on-surface-variant transition-colors"><span class="material-symbols-outlined">notifications</span></button><div class="h-8 w-[1px] bg-outline-variant"></div><div class="flex items-center gap-3"><div class="text-right"><p class="font-headline-sm text-[14px] text-on-surface leading-tight">Super Admin</p><p class="font-label-md text-[10px] text-on-surface-variant uppercase tracking-tighter">System Administration</p></div><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><aside class="fixed left-0 top-16 h-[calc(100vh-64px)] w-sidebar-width bg-surface-container-low overflow-y-auto z-50 py-4"><nav class="flex flex-col px-3 gap-1" data-active-classes="bg-secondary-container text-primary font-bold"><a class="flex items-center px-4 py-2.5 rounded-lg text-on-surface-variant hover:bg-surface-container-high transition-all gap-3" data-path="dashboard" href="#"><span class="material-symbols-outlined text-[20px]">dashboard</span><span class="font-body-md">Dashboard</span></a><div class="mt-4 mb-1 px-4 font-label-md text-on-surface-variant opacity-60 uppercase">User &amp; Access Management</div><a class="flex items-center px-4 py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high pl-sidebar-indent transition-all" data-path="user-management" href="#">User Management</a><a class="flex items-center px-4 py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high pl-sidebar-indent transition-all" data-path="role-management" href="#">Role Management</a><a class="flex items-center px-4 py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high pl-sidebar-indent transition-all" data-path="role-permission-mapping" href="#">Role Permission Mapping</a><a class="flex items-center px-4 py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high pl-sidebar-indent transition-all" data-path="user-role-assignment" href="#">User Role Assignment</a><div class="mt-4 mb-1 px-4 font-label-md text-on-surface-variant opacity-60 uppercase">Master &amp; Tax Configuration</div><a class="flex items-center px-4 py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high pl-sidebar-indent transition-all" data-path="master-configuration" href="#">Master Configuration</a><a class="flex items-center px-4 py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high pl-sidebar-indent transition-all" data-path="tax-type-configuration" href="#">Tax Type Configuration</a><div class="mt-4 mb-1 px-4 font-label-md text-on-surface-variant opacity-60 uppercase">Document &amp; Repository</div><a class="flex items-center px-4 py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high pl-sidebar-indent transition-all" data-path="document-nomenclature" href="#">Document Type &amp; Nomenclature</a><a class="flex items-center px-4 py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high pl-sidebar-indent transition-all" data-path="repository-folder-config" href="#">Repository Folder Configuration</a><a class="flex items-center px-4 py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high pl-sidebar-indent transition-all" data-path="document-requirements" href="#">Document Requirements</a><a class="flex items-center px-4 py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high pl-sidebar-indent transition-all" data-path="document-metadata" href="#">Document Metadata</a><div class="mt-4 mb-1 px-4 font-label-md text-on-surface-variant opacity-60 uppercase">Process &amp; Communication</div><a class="flex items-center px-4 py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high pl-sidebar-indent transition-all" data-path="workflow-configuration" href="#">Workflow Configuration</a><a aria-current="page" class="flex items-center px-4 py-2 rounded-lg pl-sidebar-indent transition-all bg-secondary-container text-primary font-bold" data-path="notification-reminder-configuration" href="#">Notification &amp; Reminder Configuration</a><div class="mt-4 mb-1 px-4 font-label-md text-on-surface-variant opacity-60 uppercase">Administration</div><a class="flex items-center px-4 py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high pl-sidebar-indent transition-all" data-path="configuration-audit" href="#">Configuration Audit</a><a class="flex items-center px-4 py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high pl-sidebar-indent transition-all" data-path="notifications-view" href="#">Notifications</a></nav></aside><div class="pl-sidebar-width pt-16"><main class="p-8 min-h-[calc(100vh-64px)]"><div class="flex flex-col w-full gap-6">
+<!-- Header -->
+<div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-4 pt-4">
+<div>
+<h1 class="font-display-lg text-display-lg text-on-surface">Notification &amp; Reminder Configuration</h1>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">Configure reusable notification, reminder, escalation and communication rules.</p>
+</div>
+<button class="bg-primary text-on-primary font-label-md text-label-md px-6 py-3 rounded-full flex items-center gap-2 hover:bg-primary-container transition-colors shadow-md hover:shadow-lg">
+<span class="material-symbols-outlined text-[18px]">add</span>
+      Configure Rule
+    </button>
+</div>
+<!-- Summary Cards -->
+<div class="grid grid-cols-1 md:grid-cols-5 gap-4">
+<div class="bg-surface-container-lowest p-6 rounded-xl shadow-sm flex flex-col gap-2 relative overflow-hidden group">
+<div class="absolute -right-4 -top-4 w-16 h-16 bg-primary/10 rounded-full blur-xl group-hover:scale-150 transition-transform duration-500"></div>
+<span class="font-label-md text-label-md text-on-surface-variant uppercase">Active Rules</span>
+<span class="font-display-lg text-display-lg text-primary">12</span>
+</div>
+<div class="bg-surface-container-lowest p-6 rounded-xl shadow-sm flex flex-col gap-2 relative overflow-hidden group">
+<div class="absolute -right-4 -top-4 w-16 h-16 bg-secondary/10 rounded-full blur-xl group-hover:scale-150 transition-transform duration-500"></div>
+<span class="font-label-md text-label-md text-on-surface-variant uppercase">Reminder Rules</span>
+<span class="font-display-lg text-display-lg text-on-surface">6</span>
+</div>
+<div class="bg-surface-container-lowest p-6 rounded-xl shadow-sm flex flex-col gap-2 relative overflow-hidden group">
+<div class="absolute -right-4 -top-4 w-16 h-16 bg-tertiary/10 rounded-full blur-xl group-hover:scale-150 transition-transform duration-500"></div>
+<span class="font-label-md text-label-md text-on-surface-variant uppercase">Escalation Rules</span>
+<span class="font-display-lg text-display-lg text-on-surface">3</span>
+</div>
+<div class="bg-surface-container-lowest p-6 rounded-xl shadow-sm flex flex-col gap-2 relative overflow-hidden group">
+<div class="absolute -right-4 -top-4 w-16 h-16 bg-secondary-fixed/50 rounded-full blur-xl group-hover:scale-150 transition-transform duration-500"></div>
+<span class="font-label-md text-label-md text-on-surface-variant uppercase">Email Templates</span>
+<span class="font-display-lg text-display-lg text-on-surface">8</span>
+</div>
+<div class="bg-error-container p-6 rounded-xl shadow-sm flex flex-col gap-2 relative overflow-hidden group">
+<div class="absolute -right-4 -top-4 w-16 h-16 bg-error/20 rounded-full blur-xl group-hover:scale-150 transition-transform duration-500"></div>
+<span class="font-label-md text-label-md text-on-error-container uppercase">Configuration Issues</span>
+<span class="font-display-lg text-display-lg text-error">1</span>
+</div>
+</div>
+<!-- Tabs & Content Area -->
+<div class="bg-surface-container-lowest rounded-xl shadow-sm overflow-hidden flex flex-col w-full min-h-0">
+<!-- Tabs Header -->
+<div class="flex flex-row border-b border-outline-variant/30 px-2 overflow-x-auto">
+<button class="px-6 py-4 font-headline-sm text-[16px] text-primary relative whitespace-nowrap">
+        Rules
+        <div class="absolute bottom-0 left-0 right-0 h-0.5 bg-primary rounded-t-full"></div>
+</button>
+<button class="px-6 py-4 font-headline-sm text-[16px] text-on-surface-variant hover:text-on-surface transition-colors whitespace-nowrap">
+        Email Templates
+      </button>
+<button class="px-6 py-4 font-headline-sm text-[16px] text-on-surface-variant hover:text-on-surface transition-colors whitespace-nowrap flex items-center gap-2">
+        Configuration Issues
+        <span class="bg-error text-on-error font-label-md text-[10px] px-2 py-0.5 rounded-full">1</span>
+</button>
+</div>
+<!-- Search & Filters -->
+<div class="p-6 bg-surface-container-low/50 border-b border-outline-variant/30 flex flex-col xl:flex-row gap-4 items-start xl:items-center justify-between">
+<div class="relative w-full xl:w-96 group">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-on-surface-variant group-focus-within:text-primary transition-colors">search</span>
+<input class="w-full bg-surface-container-lowest text-on-surface font-body-md pl-12 pr-4 py-3 rounded-lg border border-outline-variant/50 focus:border-primary focus:ring-2 focus:ring-primary/20 transition-all outline-none" placeholder="Search notification and reminder rules..." type="text"/>
+</div>
+<div class="flex flex-wrap items-center gap-3 w-full xl:w-auto">
+<div class="flex items-center gap-2 bg-surface-container-lowest border border-outline-variant/50 rounded-lg px-3 py-2 cursor-pointer hover:border-outline transition-colors">
+<span class="font-label-md text-label-md text-on-surface-variant">Business Process</span>
+<span class="material-symbols-outlined text-[16px] text-on-surface-variant">expand_more</span>
+</div>
+<div class="flex items-center gap-2 bg-surface-container-lowest border border-outline-variant/50 rounded-lg px-3 py-2 cursor-pointer hover:border-outline transition-colors">
+<span class="font-label-md text-label-md text-on-surface-variant">Event Type</span>
+<span class="material-symbols-outlined text-[16px] text-on-surface-variant">expand_more</span>
+</div>
+<div class="flex items-center gap-2 bg-surface-container-lowest border border-outline-variant/50 rounded-lg px-3 py-2 cursor-pointer hover:border-outline transition-colors">
+<span class="font-label-md text-label-md text-on-surface-variant">Channel</span>
+<span class="material-symbols-outlined text-[16px] text-on-surface-variant">expand_more</span>
+</div>
+<div class="flex items-center gap-2 bg-surface-container-lowest border border-outline-variant/50 rounded-lg px-3 py-2 cursor-pointer hover:border-outline transition-colors">
+<span class="font-label-md text-label-md text-on-surface-variant">Status</span>
+<span class="material-symbols-outlined text-[16px] text-on-surface-variant">expand_more</span>
+</div>
+<button class="flex items-center gap-1 text-primary font-label-md hover:text-primary-container transition-colors ml-auto xl:ml-2">
+<span class="material-symbols-outlined text-[18px]">filter_list</span>
+          More Filters
+        </button>
+</div>
+</div>
+<!-- Table & Sidebar Grid -->
+<div class="flex flex-col lg:flex-row items-start w-full gap-0 overflow-hidden min-h-[500px]">
+<div class="overflow-x-auto w-full lg:w-3/4 border-r border-outline-variant/30 flex-shrink-0">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-surface-container-lowest border-b border-outline-variant/30">
+<th class="p-4 font-label-md text-label-md text-on-surface-variant uppercase tracking-wider whitespace-nowrap">Rule Details</th>
+<th class="p-4 font-label-md text-label-md text-on-surface-variant uppercase tracking-wider whitespace-nowrap">Business Process</th>
+<th class="p-4 font-label-md text-label-md text-on-surface-variant uppercase tracking-wider whitespace-nowrap">Trigger / Event</th>
+<th class="p-4 font-label-md text-label-md text-on-surface-variant uppercase tracking-wider whitespace-nowrap">Channel</th>
+<th class="p-4 font-label-md text-label-md text-on-surface-variant uppercase tracking-wider whitespace-nowrap">Schedule / Esc.</th>
+<th class="p-4 font-label-md text-label-md text-on-surface-variant uppercase tracking-wider whitespace-nowrap">Status</th>
+<th class="p-4 font-label-md text-label-md text-on-surface-variant uppercase tracking-wider whitespace-nowrap text-right">Actions</th>
+</tr>
+</thead>
+<tbody class="font-body-md text-on-surface">
+<!-- Row 1 -->
+<tr class="border-b border-outline-variant/20 hover:bg-surface-container-lowest/50 transition-colors group cursor-pointer">
+<td class="p-4">
+<div class="flex flex-col">
+<span class="font-headline-sm text-[14px] font-semibold text-on-surface">GST Collection Request Notification</span>
+<span class="font-label-md text-[11px] text-on-surface-variant font-mono mt-0.5">GST_COLLECTION_REQ</span>
+</div>
+</td>
+<td class="p-4">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-secondary-container/50 text-on-secondary-container font-label-md text-[11px]">
+<span class="material-symbols-outlined text-[14px]">folder</span>
+                GST Phase-I
+              </span>
+</td>
+<td class="p-4 text-body-md">Request Issued</td>
+<td class="p-4">
+<div class="flex gap-2">
+<span class="w-6 h-6 rounded-full bg-surface-variant flex items-center justify-center tooltip" title="Email">
+<span class="material-symbols-outlined text-[14px] text-on-surface-variant">mail</span>
+</span>
+<span class="w-6 h-6 rounded-full bg-surface-variant flex items-center justify-center tooltip" title="Portal">
+<span class="material-symbols-outlined text-[14px] text-on-surface-variant">web</span>
+</span>
+</div>
+</td>
+<td class="p-4">
+<div class="flex flex-col gap-1">
+<span class="text-[13px]">Immediate</span>
+<span class="font-label-md text-[10px] text-on-surface-variant uppercase">No Escalation</span>
+</div>
+</td>
+<td class="p-4">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-primary/10 text-primary font-label-md text-[11px]">
+<span class="w-1.5 h-1.5 rounded-full bg-primary"></span>
+                Active
+              </span>
+</td>
+<td class="p-4 text-right opacity-0 group-hover:opacity-100 transition-opacity">
+<div class="flex items-center justify-end gap-2">
+<button class="w-8 h-8 rounded-full hover:bg-surface-container flex items-center justify-center text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-[18px]">edit</span>
+</button>
+<button class="w-8 h-8 rounded-full hover:bg-surface-container flex items-center justify-center text-on-surface-variant transition-colors">
+<span class="material-symbols-outlined text-[18px]">more_vert</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 2 -->
+<tr class="border-b border-outline-variant/20 hover:bg-surface-container-lowest/50 transition-colors group cursor-pointer">
+<td class="p-4">
+<div class="flex flex-col">
+<span class="font-headline-sm text-[14px] font-semibold text-on-surface">GST Collection — 7 Day Due Reminder</span>
+<span class="font-label-md text-[11px] text-on-surface-variant font-mono mt-0.5">GST_COLL_REM_7D</span>
+</div>
+</td>
+<td class="p-4">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-secondary-container/50 text-on-secondary-container font-label-md text-[11px]">
+<span class="material-symbols-outlined text-[14px]">folder</span>
+                GST Phase-I
+              </span>
+</td>
+<td class="p-4 text-body-md flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px] text-idbi-accent">timer</span>
+              7 Days Before Due
+            </td>
+<td class="p-4">
+<div class="flex gap-2">
+<span class="w-6 h-6 rounded-full bg-surface-variant flex items-center justify-center">
+<span class="material-symbols-outlined text-[14px] text-on-surface-variant">mail</span>
+</span>
+<span class="w-6 h-6 rounded-full bg-surface-variant flex items-center justify-center">
+<span class="material-symbols-outlined text-[14px] text-on-surface-variant">web</span>
+</span>
+</div>
+</td>
+<td class="p-4">
+<div class="flex flex-col gap-1">
+<span class="text-[13px]">Collection Pending</span>
+<span class="font-label-md text-[10px] text-on-surface-variant uppercase">No Escalation</span>
+</div>
+</td>
+<td class="p-4">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-primary/10 text-primary font-label-md text-[11px]">
+<span class="w-1.5 h-1.5 rounded-full bg-primary"></span>
+                Active
+              </span>
+</td>
+<td class="p-4 text-right opacity-0 group-hover:opacity-100 transition-opacity">
+<div class="flex items-center justify-end gap-2">
+<button class="w-8 h-8 rounded-full hover:bg-surface-container flex items-center justify-center text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-[18px]">edit</span>
+</button>
+<button class="w-8 h-8 rounded-full hover:bg-surface-container flex items-center justify-center text-on-surface-variant transition-colors">
+<span class="material-symbols-outlined text-[18px]">more_vert</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 3 -->
+<tr class="border-b border-outline-variant/20 hover:bg-surface-container-lowest/50 transition-colors group cursor-pointer bg-error-container/10">
+<td class="p-4">
+<div class="flex flex-col">
+<span class="font-headline-sm text-[14px] font-semibold text-error">GST Collection Overdue Reminder</span>
+<span class="font-label-md text-[11px] text-error/70 font-mono mt-0.5">GST_COLL_OVERDUE</span>
+</div>
+</td>
+<td class="p-4">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-secondary-container/50 text-on-secondary-container font-label-md text-[11px]">
+<span class="material-symbols-outlined text-[14px]">folder</span>
+                GST Phase-I
+              </span>
+</td>
+<td class="p-4 text-body-md font-semibold text-error flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px]">warning</span>
+              1 Day After Due
+            </td>
+<td class="p-4">
+<div class="flex gap-2">
+<span class="w-6 h-6 rounded-full bg-surface-variant flex items-center justify-center">
+<span class="material-symbols-outlined text-[14px] text-on-surface-variant">mail</span>
+</span>
+<span class="w-6 h-6 rounded-full bg-surface-variant flex items-center justify-center">
+<span class="material-symbols-outlined text-[14px] text-on-surface-variant">web</span>
+</span>
+</div>
+</td>
+<td class="p-4">
+<div class="flex flex-col gap-1">
+<span class="text-[13px] font-semibold">Recurring (T+1...)</span>
+<span class="font-label-md text-[10px] text-error uppercase flex items-center gap-1">
+<span class="material-symbols-outlined text-[12px]">priority_high</span> Esc. Yes
+                </span>
+</div>
+</td>
+<td class="p-4">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-primary/10 text-primary font-label-md text-[11px]">
+<span class="w-1.5 h-1.5 rounded-full bg-primary"></span>
+                Active
+              </span>
+</td>
+<td class="p-4 text-right opacity-0 group-hover:opacity-100 transition-opacity">
+<div class="flex items-center justify-end gap-2">
+<button class="w-8 h-8 rounded-full hover:bg-surface-container flex items-center justify-center text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-[18px]">edit</span>
+</button>
+<button class="w-8 h-8 rounded-full hover:bg-surface-container flex items-center justify-center text-on-surface-variant transition-colors">
+<span class="material-symbols-outlined text-[18px]">more_vert</span>
+</button>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+<!-- Pagination Footer -->
+<div class="p-4 border-t border-outline-variant/30 flex items-center justify-between text-on-surface-variant">
+<span class="font-body-md text-[13px]">Showing 1-8 of 12 rules</span>
+<div class="flex gap-1">
+<button class="w-8 h-8 rounded-lg flex items-center justify-center hover:bg-surface-container transition-colors disabled:opacity-50" disabled="">
+<span class="material-symbols-outlined text-[18px]">chevron_left</span>
+</button>
+<button class="w-8 h-8 rounded-lg flex items-center justify-center bg-primary/10 text-primary font-label-md">1</button>
+<button class="w-8 h-8 rounded-lg flex items-center justify-center hover:bg-surface-container transition-colors font-label-md">2</button>
+<button class="w-8 h-8 rounded-lg flex items-center justify-center hover:bg-surface-container transition-colors font-label-md">3</button>
+<button class="w-8 h-8 rounded-lg flex items-center justify-center hover:bg-surface-container transition-colors">
+<span class="material-symbols-outlined text-[18px]">chevron_right</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Informational Panel -->
+<div class="w-full lg:w-1/4 p-6 bg-surface-container-lowest flex flex-col gap-6">
+<div>
+<h3 class="font-headline-sm text-[16px] text-on-surface mb-4 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[20px]">info</span>
+                Example Business Scenario
+              </h3>
+<div class="bg-surface-container-low rounded-lg border border-outline-variant/30 p-4 shadow-sm">
+<div class="flex flex-col gap-3">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px] text-on-surface-variant">account_balance</span>
+<span class="font-headline-sm text-[14px] text-on-surface">Treasury Department</span>
+</div>
+<div class="flex flex-col gap-1">
+<span class="font-label-md text-[11px] text-on-surface-variant uppercase tracking-wider">GST Collection Due</span>
+<span class="font-body-md text-[13px] text-on-surface font-semibold text-idbi-accent">10 Sep 2026</span>
+</div>
+<div class="mt-2 border-l-2 border-outline-variant/50 ml-2 pl-4 py-1 flex flex-col gap-3">
+<div class="relative">
+<div class="absolute -left-[21px] top-1 w-2.5 h-2.5 rounded-full bg-outline-variant"></div>
+<span class="font-label-md text-[11px] text-on-surface-variant">03 Sep</span>
+<p class="font-body-md text-[12px] text-on-surface">7 Day Due Reminder</p>
+</div>
+<div class="relative">
+<div class="absolute -left-[21px] top-1 w-2.5 h-2.5 rounded-full bg-outline-variant"></div>
+<span class="font-label-md text-[11px] text-on-surface-variant">07 Sep</span>
+<p class="font-body-md text-[12px] text-on-surface">3 Day Due Reminder</p>
+</div>
+<div class="relative">
+<div class="absolute -left-[21px] top-1 w-2.5 h-2.5 rounded-full bg-outline-variant"></div>
+<span class="font-label-md text-[11px] text-on-surface-variant">10 Sep</span>
+<p class="font-body-md text-[12px] text-on-surface">Due Date Reminder</p>
+</div>
+<div class="relative">
+<div class="absolute -left-[21px] top-1 w-2.5 h-2.5 rounded-full bg-error"></div>
+<span class="font-label-md text-[11px] text-error">11 Sep</span>
+<p class="font-body-md text-[12px] text-error font-semibold">Overdue Reminder &amp; Escalation</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div>
+<h4 class="font-label-md text-[12px] text-on-surface-variant uppercase mb-2">Automatic Stop Condition</h4>
+<p class="font-body-md text-[13px] text-on-surface">
+                If the document is submitted on <strong>08 Sep</strong>, the "Due Date Reminder" (10 Sep) and "Overdue Reminder" (11 Sep) are automatically cancelled.
+              </p>
+</div>
+</div>
+</div>
+</div>
+</div></main></div></body></html>

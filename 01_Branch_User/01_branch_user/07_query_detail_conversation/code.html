@@ -1,0 +1,742 @@
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <style>
+      @layer base {
+        html,
+        body {
+          margin: 0;
+          padding: 0;
+        }
+        body {
+          overscroll-behavior: none;
+        }
+        main > :first-child {
+          margin-top: 0 !important;
+        }
+        main > :last-child {
+          margin-bottom: 0 !important;
+        }
+      }
+      ::-webkit-scrollbar {
+        display: none;
+      }
+    </style>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "idbi-deep": "#00836C",
+              "tertiary-fixed": "#ffdad4",
+              "error-container": "#ffdad6",
+              "on-tertiary-fixed": "#410100",
+              tertiary: "#994034",
+              "outline-variant": "#bccac2",
+              "on-error": "#ffffff",
+              "secondary-container": "#d7e5e2",
+              "inverse-primary": "#63dbb6",
+              "surface-container-highest": "#e1e3e4",
+              "on-primary-fixed-variant": "#00513e",
+              "on-surface-variant": "#3d4944",
+              "on-primary-fixed": "#002117",
+              "secondary-fixed": "#d7e5e2",
+              "text-primary": "#222222",
+              "on-tertiary": "#ffffff",
+              "tertiary-fixed-dim": "#ffb4a8",
+              "primary-container": "#008468",
+              "on-tertiary-container": "#fffbff",
+              "surface-variant": "#e1e3e4",
+              "on-error-container": "#93000a",
+              "idbi-accent": "#F16522",
+              primary: "#006952",
+              error: "#ba1a1a",
+              "surface-container-high": "#e6e8e9",
+              "primary-fixed": "#81f8d1",
+              "surface-tint": "#006b54",
+              "secondary-fixed-dim": "#bcc9c7",
+              "surface-bright": "#f8fafb",
+              "surface-container": "#eceeef",
+              background: "#f8fafb",
+              "on-secondary-container": "#5a6765",
+              secondary: "#54615f",
+              "on-background": "#191c1d",
+              "on-secondary-fixed-variant": "#3d4947",
+              "on-secondary": "#ffffff",
+              "surface-dim": "#d8dadb",
+              "surface-container-low": "#f2f4f5",
+              "surface-container-lowest": "#ffffff",
+              white: "#FFFFFF",
+              "on-secondary-fixed": "#121e1c",
+              "on-primary": "#ffffff",
+              "tertiary-container": "#b8584a",
+              "on-primary-container": "#f5fff8",
+              "on-tertiary-fixed-variant": "#7d2c21",
+              "inverse-on-surface": "#eff1f2",
+              "on-surface": "#191c1d",
+              "primary-fixed-dim": "#63dbb6",
+              "inverse-surface": "#2e3132",
+              surface: "#f8fafb",
+              outline: "#6d7a74",
+            },
+            borderRadius: {
+              DEFAULT: "0.125rem",
+              lg: "0.25rem",
+              xl: "0.5rem",
+              full: "0.75rem",
+            },
+            spacing: {
+              "component-padding-x": "16px",
+              "sidebar-indent": "12px",
+              gutter: "16px",
+              "component-padding-y": "12px",
+              "container-margin": "24px",
+              "sidebar-width": "260px",
+            },
+            fontFamily: {
+              "display-lg-mobile": ["Montserrat"],
+              "body-lg": ["Montserrat"],
+              "headline-sm": ["Montserrat"],
+              "label-md": ["Montserrat"],
+              "headline-md": ["Montserrat"],
+              "display-lg": ["Montserrat"],
+              "body-md": ["Montserrat"],
+            },
+            fontSize: {
+              "display-lg-mobile": [
+                "26px",
+                { lineHeight: "32px", fontWeight: "700" },
+              ],
+              "body-lg": ["16px", { lineHeight: "24px", fontWeight: "400" }],
+              "headline-sm": [
+                "20px",
+                { lineHeight: "28px", fontWeight: "600" },
+              ],
+              "label-md": [
+                "12px",
+                {
+                  lineHeight: "16px",
+                  letterSpacing: "0.05em",
+                  fontWeight: "600",
+                },
+              ],
+              "headline-md": [
+                "24px",
+                { lineHeight: "32px", fontWeight: "600" },
+              ],
+              "display-lg": [
+                "32px",
+                {
+                  lineHeight: "40px",
+                  letterSpacing: "-0.02em",
+                  fontWeight: "700",
+                },
+              ],
+              "body-md": ["14px", { lineHeight: "20px", fontWeight: "400" }],
+            },
+          },
+        },
+      };
+    </script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="bg-background font-body-md text-on-surface">
+    <aside
+      class="fixed left-0 top-0 h-full w-sidebar-width bg-white shadow-[2px_0_8px_rgba(0,0,0,0.02)] z-50 flex flex-col"
+    >
+      <div class="h-16 flex items-center px-6 mb-4">
+        <div class="flex items-center gap-2">
+          <div
+            class="w-10 h-10 bg-idbi-deep flex items-center justify-center rounded-lg"
+          >
+            <span class="text-white font-bold text-xl">IDBI</span>
+          </div>
+          <span class="font-headline-sm text-idbi-deep">Bank</span>
+        </div>
+      </div>
+      <nav
+        class="flex-1 overflow-y-auto"
+        data-active-classes="bg-secondary-container/40 text-primary border-l-4 border-primary"
+      >
+        <a
+          class="flex items-center px-6 py-3 text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all"
+          data-path="dashboard"
+          href="#"
+          ><span class="material-symbols-outlined mr-3 text-[20px]"
+            >dashboard</span
+          ><span class="font-body-md">Dashboard</span></a
+        >
+        <div
+          class="px-6 pt-6 pb-2 text-[10px] font-bold text-on-surface-variant/60 uppercase tracking-widest"
+        >
+          Knowledge Repository
+        </div>
+        <a
+          class="flex items-center px-6 py-2.5 pl-sidebar-indent text-on-surface-variant hover:text-on-surface"
+          data-path="search-knowledge"
+          href="#"
+          ><span class="material-symbols-outlined mr-3 text-[20px]">search</span
+          >Search Knowledge</a
+        ><a
+          class="flex items-center px-6 py-2.5 pl-sidebar-indent text-on-surface-variant hover:text-on-surface"
+          data-path="faqs"
+          href="#"
+          ><span class="material-symbols-outlined mr-3 text-[20px]">quiz</span
+          >FAQs</a
+        ><a
+          class="flex items-center px-6 py-2.5 pl-sidebar-indent text-on-surface-variant hover:text-on-surface"
+          data-path="advisories"
+          href="#"
+          ><span class="material-symbols-outlined mr-3 text-[20px]"
+            >description</span
+          >Advisories</a
+        ><a
+          class="flex items-center px-6 py-2.5 pl-sidebar-indent text-on-surface-variant hover:text-on-surface"
+          data-path="circulars"
+          href="#"
+          ><span class="material-symbols-outlined mr-3 text-[20px]"
+            >assignment</span
+          >Circulars</a
+        ><a
+          class="flex items-center px-6 py-2.5 pl-sidebar-indent text-on-surface-variant hover:text-on-surface"
+          data-path="clarifications"
+          href="#"
+          ><span class="material-symbols-outlined mr-3 text-[20px]">info</span
+          >Clarifications</a
+        ><a
+          class="flex items-center px-6 py-2.5 pl-sidebar-indent text-on-surface-variant hover:text-on-surface"
+          data-path="guidance-notes"
+          href="#"
+          ><span class="material-symbols-outlined mr-3 text-[20px]"
+            >menu_book</span
+          >Guidance Notes</a
+        >
+        <a
+          class="flex items-center px-card-padding py-2 text-gray-600 hover:bg-gray-50 hover:text-gray-900 transition-all rounded-r-lg border-l-4 border-transparent"
+          href="#"
+          ><span
+            class="material-symbols-outlined mr-3 text-gray-400 group-hover:text-gray-600"
+            >menu_book</span
+          ><span class="font-body-md">Judicial Developments</span></a
+        >
+        <div
+          class="px-6 pt-6 pb-2 text-[10px] font-bold text-on-surface-variant/60 uppercase tracking-widest"
+        >
+          Query Management
+        </div>
+        <a
+          class="flex items-center px-6 py-2.5 pl-sidebar-indent text-on-surface-variant hover:text-on-surface"
+          data-path="raise-new-query"
+          href="#"
+          ><span class="material-symbols-outlined mr-3 text-[20px]"
+            >add_box</span
+          >Raise New Query</a
+        ><a
+          aria-current="page"
+          class="flex items-center px-6 py-2.5 pl-sidebar-indent font-bold bg-secondary-container/40 text-primary border-l-4 border-primary"
+          data-path="my-queries"
+          href="#"
+          ><span class="material-symbols-outlined mr-3 text-[20px]"
+            >list_alt</span
+          >My Queries</a
+        >
+        <div class="mt-auto border-t border-outline-variant/30 pt-4 mb-6">
+          <a
+            class="flex items-center px-6 py-3 text-on-surface-variant hover:text-on-surface"
+            data-path="notifications"
+            href="#"
+            ><span class="material-symbols-outlined mr-3 text-[20px]"
+              >notifications</span
+            >Notifications</a
+          >
+        </div>
+      </nav>
+    </aside>
+    <div class="pl-sidebar-width">
+      <header
+        class="fixed top-0 left-sidebar-width right-0 h-16 bg-white shadow-[0_1px_4px_rgba(0,0,0,0.05)] z-40 flex items-center justify-end px-container-margin gap-6"
+      >
+        <div class="flex items-center gap-2">
+          <span
+            class="material-symbols-outlined text-on-surface-variant cursor-pointer"
+            >notifications</span
+          >
+          <div class="w-px h-6 bg-outline-variant mx-2"></div>
+        </div>
+        <div class="flex flex-col items-end">
+          <span class="text-body-md font-bold text-idbi-deep"
+            >Amit Patil | Branch User</span
+          ><span class="text-label-md text-on-surface-variant"
+            >EIN: 10279 | Panvel Branch (00123)</span
+          >
+        </div>
+        <div
+          class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"
+        >
+          <span class="material-symbols-outlined text-on-primary text-[18px]"
+            >person</span
+          >
+        </div>
+      </header>
+      <main class="relative pt-16 bg-background min-h-screen">
+        <div class="flex flex-col w-full p-container-margin">
+          <!-- Header Section -->
+          <div class="flex flex-col w-full mb-8">
+            <a
+              class="flex items-center text-primary font-label-md text-label-md mb-6 hover:opacity-80 transition-opacity w-max"
+              href="#"
+            >
+              <span class="material-symbols-outlined text-[16px] mr-2"
+                >arrow_back</span
+              >
+              BACK TO MY QUERIES
+            </a>
+            <div
+              class="flex flex-col md:flex-row md:items-start justify-between gap-4"
+            >
+              <div class="flex flex-col">
+                <div class="flex items-center gap-3 mb-2 flex-wrap">
+                  <span
+                    class="font-label-md text-label-md px-3 py-1 bg-surface-container text-on-surface-variant rounded-full tracking-wider"
+                  >
+                    QRY-2026-001245
+                  </span>
+                  <span
+                    class="font-label-md text-label-md px-3 py-1 bg-idbi-accent/15 text-[#cc5016] rounded-full flex items-center gap-1.5"
+                  >
+                    <span class="w-1.5 h-1.5 rounded-full bg-[#cc5016]"></span>
+                    IN PROGRESS
+                  </span>
+                  <span
+                    class="font-label-md text-label-md px-3 py-1 bg-error-container text-on-error-container rounded-full flex items-center gap-1.5"
+                  >
+                    <span class="w-1.5 h-1.5 rounded-full bg-error"></span>
+                    HIGH PRIORITY
+                  </span>
+                </div>
+                <h1 class="font-display-lg text-display-lg text-idbi-deep mt-2">
+                  Input Tax Credit Reversal
+                </h1>
+              </div>
+            </div>
+          </div>
+          <!-- Main Layout: 70/30 Split -->
+          <div class="grid grid-cols-1 xl:grid-cols-12 gap-8 items-start">
+            <!-- Left Column: Conversation Timeline -->
+            <div class="xl:col-span-8 flex flex-col gap-6">
+              <!-- Message 1: Amit Patil -->
+              <div class="flex flex-col gap-2 relative">
+                <div class="flex items-center gap-3 ml-2">
+                  <div
+                    class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shadow-sm"
+                  >
+                    <span class="font-label-md text-label-md text-on-primary"
+                      >AP</span
+                    >
+                  </div>
+                  <span class="font-headline-sm text-[16px] text-on-surface"
+                    >Amit Patil</span
+                  >
+                  <span
+                    class="font-body-md text-[12px] text-on-surface-variant ml-auto"
+                    >12 Oct 2026, 09:30 AM</span
+                  >
+                </div>
+                <div
+                  class="ml-11 bg-white p-6 rounded-xl rounded-tl-none shadow-sm flex flex-col gap-4"
+                >
+                  <p class="font-body-md text-body-md text-on-surface">
+                    We need clarification regarding the ITC reversal required
+                    under Rule 42 of the CGST Rules. Specifically, the
+                    apportionment of credit for the newly acquired capital goods
+                    at the Panvel branch seems to conflict with the recent
+                    advisory.
+                    <br /><br />
+                    I have attached our preliminary calculation sheet for your
+                    review. Please confirm if the exempt supplies ratio applied
+                    here is correct.
+                  </p>
+                  <!-- Attachment -->
+                  <div
+                    class="flex items-center bg-surface-container-low p-3 rounded-lg w-max gap-4 hover:shadow-sm transition-shadow cursor-pointer"
+                  >
+                    <div
+                      class="w-10 h-10 rounded bg-error/10 flex items-center justify-center text-error"
+                    >
+                      <span class="material-symbols-outlined"
+                        >picture_as_pdf</span
+                      >
+                    </div>
+                    <div class="flex flex-col pr-8">
+                      <span class="font-label-md text-label-md text-on-surface"
+                        >preliminary_itc_calc.pdf</span
+                      >
+                      <span
+                        class="font-body-md text-[12px] text-on-surface-variant"
+                        >1.2 MB</span
+                      >
+                    </div>
+                    <span
+                      class="material-symbols-outlined text-on-surface-variant hover:text-primary transition-colors ml-4"
+                      >download</span
+                    >
+                  </div>
+                  <!-- Reference Image Preview -->
+                  <div
+                    class="mt-2 w-48 h-32 rounded-lg bg-cover bg-center shadow-sm cursor-zoom-in"
+                    style="
+                      background-image: url(&quot;https://lh3.googleusercontent.com/aida-public/AB6AXuBN7jLHP327LfkWX6CuPp8OSQjkV6HeT8pApcAyKVZLG-NNoQ3XLVZajATahf51ilwkDObltkcP0Kd4xGIvBoQsuSyFIsCSHnc6fbmflHXhF2ufS0nfOPfT03eisGj-b6dpF63GGG-REPoGiQLqmi5sd85N-sdBDRQUuASCO_lrB7pCJ4SqV1gZNit91EXdw-kJD_nGABE3T0VcFkdGy_OSAhIVXBqyquv-t4VYA0cw5TE5X-hRGn1dTzgu2iR3FsVWdoU&quot;);
+                    "
+                    title="View attached screenshot"
+                  ></div>
+                </div>
+              </div>
+              <!-- Message 2: Corporate Tax Cell -->
+              <div class="flex flex-col gap-2 relative mt-4">
+                <div class="flex items-center gap-3 ml-2">
+                  <div
+                    class="w-8 h-8 rounded-full bg-secondary flex items-center justify-center shadow-sm"
+                  >
+                    <span
+                      class="material-symbols-outlined text-[16px] text-on-secondary"
+                      >account_balance</span
+                    >
+                  </div>
+                  <span class="font-headline-sm text-[16px] text-on-surface"
+                    >Corporate Tax Cell</span
+                  >
+                  <span
+                    class="font-body-md text-[12px] text-on-surface-variant ml-auto"
+                    >12 Oct 2026, 02:15 PM</span
+                  >
+                </div>
+                <div
+                  class="ml-11 bg-[#e6f4f1] p-6 rounded-xl rounded-tl-none shadow-sm flex flex-col gap-4"
+                >
+                  <p class="font-body-md text-body-md text-on-surface">
+                    Hi Amit,
+                    <br /><br />
+                    We have reviewed the preliminary calculation. The formula
+                    applied for capital goods is mostly correct, but the
+                    turnover of exempt supplies should exclude the interest
+                    income as per the recent clarification issued via Circular
+                    34/2026.
+                    <br /><br />
+                    Please recalculate the 'E/F' ratio by excluding the interest
+                    portion and submit the revised sheet. Ensure you reference
+                    the correct turnover period (preceding tax period).
+                  </p>
+                </div>
+              </div>
+              <!-- Message 3: Amit Patil -->
+              <div class="flex flex-col gap-2 relative mt-4">
+                <div class="flex items-center gap-3 ml-2">
+                  <div
+                    class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shadow-sm"
+                  >
+                    <span class="font-label-md text-label-md text-on-primary"
+                      >AP</span
+                    >
+                  </div>
+                  <span class="font-headline-sm text-[16px] text-on-surface"
+                    >Amit Patil</span
+                  >
+                  <span
+                    class="font-body-md text-[12px] text-on-surface-variant ml-auto"
+                    >13 Oct 2026, 11:00 AM</span
+                  >
+                </div>
+                <div
+                  class="ml-11 bg-white p-6 rounded-xl rounded-tl-none shadow-sm flex flex-col gap-4"
+                >
+                  <p class="font-body-md text-body-md text-on-surface">
+                    Understood. I have revised the calculation by removing the
+                    interest income from the exempt turnover pool. The updated
+                    ratio now stands at 12.4%.
+                    <br /><br />
+                    Please find the revised calculation attached. Awaiting final
+                    approval so we can proceed with the GSTR-3B filing.
+                  </p>
+                  <!-- Attachment -->
+                  <div
+                    class="flex items-center bg-surface-container-low p-3 rounded-lg w-max gap-4 hover:shadow-sm transition-shadow cursor-pointer"
+                  >
+                    <div
+                      class="w-10 h-10 rounded bg-error/10 flex items-center justify-center text-error"
+                    >
+                      <span class="material-symbols-outlined"
+                        >picture_as_pdf</span
+                      >
+                    </div>
+                    <div class="flex flex-col pr-8">
+                      <span class="font-label-md text-label-md text-on-surface"
+                        >revised_itc_calc_v2.pdf</span
+                      >
+                      <span
+                        class="font-body-md text-[12px] text-on-surface-variant"
+                        >1.4 MB</span
+                      >
+                    </div>
+                    <span
+                      class="material-symbols-outlined text-on-surface-variant hover:text-primary transition-colors ml-4"
+                      >download</span
+                    >
+                  </div>
+                </div>
+              </div>
+              <!-- Reply Composer -->
+              <div
+                class="mt-8 ml-11 flex flex-col bg-white rounded-xl shadow-sm overflow-hidden"
+              >
+                <div class="p-4 bg-surface-container-lowest">
+                  <textarea
+                    class="w-full h-24 bg-transparent outline-none resize-none font-body-md text-body-md text-on-surface placeholder:text-on-surface-variant/60"
+                    placeholder="Type your reply here..."
+                  ></textarea>
+                </div>
+                <div
+                  class="p-3 bg-surface-container-low flex items-center justify-between"
+                >
+                  <button
+                    class="flex items-center gap-2 px-3 py-2 text-primary hover:bg-primary-container/10 rounded-lg transition-colors font-label-md text-label-md"
+                  >
+                    <span class="material-symbols-outlined text-[20px]"
+                      >attach_file</span
+                    >
+                    ATTACH DOCUMENT
+                  </button>
+                  <button
+                    class="flex items-center gap-2 px-6 py-2.5 bg-primary text-on-primary rounded-lg shadow-sm hover:opacity-90 transition-opacity font-label-md text-label-md tracking-wider"
+                  >
+                    SEND REPLY
+                    <span class="material-symbols-outlined text-[18px]"
+                      >send</span
+                    >
+                  </button>
+                </div>
+              </div>
+            </div>
+            <!-- Right Column: Context & Metadata -->
+            <div class="xl:col-span-4 flex flex-col gap-6">
+              <!-- Query Details Card -->
+              <div class="bg-white rounded-xl shadow-sm p-6 flex flex-col">
+                <h3
+                  class="font-headline-sm text-[16px] text-idbi-deep mb-4 flex items-center gap-2"
+                >
+                  <span class="material-symbols-outlined text-[20px]"
+                    >info</span
+                  >
+                  Query Details
+                </h3>
+                <div class="grid grid-cols-2 gap-y-4 gap-x-2">
+                  <div class="flex flex-col">
+                    <span
+                      class="font-label-md text-[10px] text-on-surface-variant uppercase tracking-wider"
+                      >Branch</span
+                    >
+                    <span
+                      class="font-body-md text-[14px] text-on-surface font-medium mt-1"
+                      >Panvel (00123)</span
+                    >
+                  </div>
+                  <div class="flex flex-col">
+                    <span
+                      class="font-label-md text-[10px] text-on-surface-variant uppercase tracking-wider"
+                      >Tax Type</span
+                    >
+                    <span
+                      class="font-body-md text-[14px] text-on-surface font-medium mt-1"
+                      >GST</span
+                    >
+                  </div>
+                  <div class="flex flex-col">
+                    <span
+                      class="font-label-md text-[10px] text-on-surface-variant uppercase tracking-wider"
+                      >Category</span
+                    >
+                    <span
+                      class="font-body-md text-[14px] text-on-surface font-medium mt-1"
+                      >ITC Reversal</span
+                    >
+                  </div>
+                  <div class="flex flex-col">
+                    <span
+                      class="font-label-md text-[10px] text-on-surface-variant uppercase tracking-wider"
+                      >Created</span
+                    >
+                    <span
+                      class="font-body-md text-[14px] text-on-surface font-medium mt-1"
+                      >12 Oct 2026</span
+                    >
+                  </div>
+                  <div class="flex flex-col">
+                    <span
+                      class="font-label-md text-[10px] text-on-surface-variant uppercase tracking-wider"
+                      >Status</span
+                    >
+                    <span
+                      class="font-body-md text-[14px] text-[#cc5016] font-medium mt-1"
+                      >In Progress</span
+                    >
+                  </div>
+                  <div class="flex flex-col">
+                    <span
+                      class="font-label-md text-[10px] text-on-surface-variant uppercase tracking-wider"
+                      >Priority</span
+                    >
+                    <span
+                      class="font-body-md text-[14px] text-error font-medium mt-1"
+                      >High</span
+                    >
+                  </div>
+                </div>
+              </div>
+              <!-- All Attachments Card -->
+              <div class="bg-white rounded-xl shadow-sm p-6 flex flex-col">
+                <h3
+                  class="font-headline-sm text-[16px] text-idbi-deep mb-4 flex items-center gap-2"
+                >
+                  <span class="material-symbols-outlined text-[20px]"
+                    >attachment</span
+                  >
+                  All Attachments (3)
+                </h3>
+                <div class="flex flex-col gap-3">
+                  <div
+                    class="flex items-center justify-between p-2 hover:bg-surface-container rounded-lg transition-colors group cursor-pointer"
+                  >
+                    <div class="flex items-center gap-3">
+                      <span
+                        class="material-symbols-outlined text-error text-[20px]"
+                        >picture_as_pdf</span
+                      >
+                      <span
+                        class="font-body-md text-[13px] text-on-surface truncate w-40"
+                        >revised_itc_calc_v2.pdf</span
+                      >
+                    </div>
+                    <span
+                      class="material-symbols-outlined text-[18px] text-on-surface-variant group-hover:text-primary"
+                      >download</span
+                    >
+                  </div>
+                  <div
+                    class="flex items-center justify-between p-2 hover:bg-surface-container rounded-lg transition-colors group cursor-pointer"
+                  >
+                    <div class="flex items-center gap-3">
+                      <span
+                        class="material-symbols-outlined text-error text-[20px]"
+                        >picture_as_pdf</span
+                      >
+                      <span
+                        class="font-body-md text-[13px] text-on-surface truncate w-40"
+                        >preliminary_itc_calc.pdf</span
+                      >
+                    </div>
+                    <span
+                      class="material-symbols-outlined text-[18px] text-on-surface-variant group-hover:text-primary"
+                      >download</span
+                    >
+                  </div>
+                  <div
+                    class="flex items-center justify-between p-2 hover:bg-surface-container rounded-lg transition-colors group cursor-pointer"
+                  >
+                    <div class="flex items-center gap-3">
+                      <span
+                        class="material-symbols-outlined text-primary text-[20px]"
+                        >image</span
+                      >
+                      <span
+                        class="font-body-md text-[13px] text-on-surface truncate w-40"
+                        >system_error_screenshot.png</span
+                      >
+                    </div>
+                    <span
+                      class="material-symbols-outlined text-[18px] text-on-surface-variant group-hover:text-primary"
+                      >download</span
+                    >
+                  </div>
+                </div>
+              </div>
+              <!-- Status History Card -->
+              <div class="bg-white rounded-xl shadow-sm p-6 flex flex-col">
+                <h3
+                  class="font-headline-sm text-[16px] text-idbi-deep mb-4 flex items-center gap-2"
+                >
+                  <span class="material-symbols-outlined text-[20px]"
+                    >history</span
+                  >
+                  Status History
+                </h3>
+                <div class="flex flex-col relative pl-3 mt-2">
+                  <div
+                    class="absolute left-[15px] top-2 bottom-2 w-px bg-outline-variant/40"
+                  ></div>
+                  <div class="flex items-start gap-4 relative mb-6">
+                    <div
+                      class="w-2.5 h-2.5 rounded-full bg-idbi-accent mt-1.5 ring-4 ring-white z-10"
+                    ></div>
+                    <div class="flex flex-col">
+                      <span
+                        class="font-body-md text-[14px] text-on-surface font-medium"
+                        >Status changed to In Progress</span
+                      >
+                      <span
+                        class="font-label-md text-[11px] text-on-surface-variant mt-0.5"
+                        >12 Oct 2026, 01:10 PM</span
+                      >
+                    </div>
+                  </div>
+                  <div class="flex items-start gap-4 relative mb-6">
+                    <div
+                      class="w-2.5 h-2.5 rounded-full bg-primary mt-1.5 ring-4 ring-white z-10"
+                    ></div>
+                    <div class="flex flex-col">
+                      <span
+                        class="font-body-md text-[14px] text-on-surface font-medium"
+                        >Assigned to Corporate Tax Cell</span
+                      >
+                      <span
+                        class="font-label-md text-[11px] text-on-surface-variant mt-0.5"
+                        >12 Oct 2026, 10:45 AM</span
+                      >
+                    </div>
+                  </div>
+                  <div class="flex items-start gap-4 relative">
+                    <div
+                      class="w-2.5 h-2.5 rounded-full bg-outline-variant mt-1.5 ring-4 ring-white z-10"
+                    ></div>
+                    <div class="flex flex-col">
+                      <span
+                        class="font-body-md text-[14px] text-on-surface font-medium"
+                        >Query Created</span
+                      >
+                      <span
+                        class="font-label-md text-[11px] text-on-surface-variant mt-0.5"
+                        >12 Oct 2026, 09:30 AM</span
+                      >
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+  </body>
+</html>

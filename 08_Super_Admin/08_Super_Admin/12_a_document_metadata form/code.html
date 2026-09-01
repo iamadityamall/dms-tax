@@ -1,0 +1,280 @@
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"primary-fixed":"#81f8d1","error-container":"#ffdad6","error":"#ba1a1a","tertiary-fixed":"#ffdad4","secondary-fixed":"#d7e5e2","tertiary-container":"#b8584a","background":"#f8fafb","surface-container-low":"#f2f4f5","surface-container-high":"#e6e8e9","surface-container":"#eceeef","surface-container-lowest":"#ffffff","surface-variant":"#e1e3e4","surface-tint":"#006b54","secondary-container":"#d7e5e2","on-secondary-fixed":"#121e1c","on-tertiary-fixed-variant":"#7d2c21","primary-container":"#008468","idbi-deep":"#00836C","outline":"#6d7a74","on-primary-fixed":"#002117","primary-fixed-dim":"#63dbb6","outline-variant":"#bccac2","surface-bright":"#f8fafb","on-primary-container":"#f5fff8","on-primary-fixed-variant":"#00513e","on-secondary":"#ffffff","on-error-container":"#93000a","surface-container-highest":"#e1e3e4","on-secondary-fixed-variant":"#3d4947","on-tertiary-fixed":"#410100","tertiary":"#994034","text-primary":"#222222","on-tertiary":"#ffffff","on-tertiary-container":"#fffbff","idbi-accent":"#F16522","on-surface-variant":"#3d4944","inverse-surface":"#2e3132","secondary":"#54615f","on-secondary-container":"#5a6765","on-surface":"#191c1d","surface-dim":"#d8dadb","on-error":"#ffffff","surface":"#f8fafb","inverse-primary":"#63dbb6","tertiary-fixed-dim":"#ffb4a8","inverse-on-surface":"#eff1f2","primary":"#006952","on-background":"#191c1d","on-primary":"#ffffff","white":"#FFFFFF","secondary-fixed-dim":"#bcc9c7"},"borderRadius":{"DEFAULT":"0.125rem","lg":"0.25rem","xl":"0.5rem","full":"0.75rem"},"spacing":{"component-padding-x":"16px","sidebar-width":"260px","container-margin":"24px","gutter":"16px","component-padding-y":"12px","sidebar-indent":"12px"},"fontFamily":{"body-md":["Montserrat"],"headline-md":["Montserrat"],"body-lg":["Montserrat"],"headline-sm":["Montserrat"],"display-lg-mobile":["Montserrat"],"label-md":["Montserrat"],"display-lg":["Montserrat"]},"fontSize":{"body-md":["14px",{"lineHeight":"20px","fontWeight":"400"}],"headline-md":["24px",{"lineHeight":"32px","fontWeight":"600"}],"body-lg":["16px",{"lineHeight":"24px","fontWeight":"400"}],"headline-sm":["20px",{"lineHeight":"28px","fontWeight":"600"}],"display-lg-mobile":["26px",{"lineHeight":"32px","fontWeight":"700"}],"label-md":["12px",{"lineHeight":"16px","letterSpacing":"0.05em","fontWeight":"600"}],"display-lg":["32px",{"lineHeight":"40px","letterSpacing":"-0.02em","fontWeight":"700"}]}}}}</script><link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/></head><body class="bg-background font-body-md text-on-surface"><aside class="fixed left-0 top-0 h-full w-[260px] bg-surface-container-lowest shadow-[1px_0_8px_rgba(0,0,0,0.02)] z-50 overflow-y-auto"><div class="flex flex-col h-full"><div class="px-sidebar-indent py-8 border-b border-surface-variant/30 flex items-center gap-3"><div class="w-10 h-10 bg-primary rounded-lg flex items-center justify-center"><span class="material-symbols-outlined text-on-primary">account_balance</span></div><div class="flex flex-col"><span class="font-headline-sm text-idbi-deep leading-tight uppercase">IDBI Bank</span><span class="font-label-md text-on-surface-variant">TAX APPLICATION</span></div></div><nav class="flex-1 px-3 py-6 space-y-1" data-active-classes="bg-secondary-container text-primary font-semibold"><a class="flex items-center gap-3 px-sidebar-indent py-component-padding-y text-on-surface-variant hover:bg-surface-container hover:text-on-surface rounded-lg transition-all" data-path="dashboard" href="#"><span class="material-symbols-outlined">dashboard</span><span class="font-body-md">Dashboard</span></a><div class="pt-4 pb-2 px-sidebar-indent font-label-md text-outline uppercase tracking-wider">User &amp; Access Management</div><a class="flex items-center gap-3 px-sidebar-indent py-component-padding-y text-on-surface-variant hover:bg-surface-container hover:text-on-surface rounded-lg transition-all" data-path="user-management" href="#"><span class="material-symbols-outlined">person</span><span class="font-body-md">User Management</span></a><a class="flex items-center gap-3 px-sidebar-indent py-component-padding-y text-on-surface-variant hover:bg-surface-container hover:text-on-surface rounded-lg transition-all" data-path="role-management" href="#"><span class="material-symbols-outlined">security</span><span class="font-body-md">Role Management</span></a><a class="flex items-center gap-3 px-sidebar-indent py-component-padding-y text-on-surface-variant hover:bg-surface-container hover:text-on-surface rounded-lg transition-all" data-path="role-permission-mapping" href="#"><span class="material-symbols-outlined">rule</span><span class="font-body-md">Role Permission Mapping</span></a><a class="flex items-center gap-3 px-sidebar-indent py-component-padding-y text-on-surface-variant hover:bg-surface-container hover:text-on-surface rounded-lg transition-all" data-path="user-role-assignment" href="#"><span class="material-symbols-outlined">assignment_ind</span><span class="font-body-md">User Role Assignment</span></a><div class="pt-4 pb-2 px-sidebar-indent font-label-md text-outline uppercase tracking-wider">Master &amp; Tax Configuration</div><a class="flex items-center gap-3 px-sidebar-indent py-component-padding-y text-on-surface-variant hover:bg-surface-container hover:text-on-surface rounded-lg transition-all" data-path="master-configuration" href="#"><span class="material-symbols-outlined">settings_applications</span><span class="font-body-md">Master Configuration</span></a><a class="flex items-center gap-3 px-sidebar-indent py-component-padding-y text-on-surface-variant hover:bg-surface-container hover:text-on-surface rounded-lg transition-all" data-path="tax-type-configuration" href="#"><span class="material-symbols-outlined">receipt_long</span><span class="font-body-md">Tax Type Configuration</span></a><div class="pt-4 pb-2 px-sidebar-indent font-label-md text-outline uppercase tracking-wider">Document &amp; Repository</div><a class="flex items-center gap-3 px-sidebar-indent py-component-padding-y text-on-surface-variant hover:bg-surface-container hover:text-on-surface rounded-lg transition-all" data-path="document-type" href="#"><span class="material-symbols-outlined">description</span><span class="font-body-md">Document Type</span></a><a class="flex items-center gap-3 px-sidebar-indent py-component-padding-y text-on-surface-variant hover:bg-surface-container hover:text-on-surface rounded-lg transition-all" data-path="repository-folder" href="#"><span class="material-symbols-outlined">folder_open</span><span class="font-body-md">Repository Folder</span></a><a class="flex items-center gap-3 px-sidebar-indent py-component-padding-y text-on-surface-variant hover:bg-surface-container hover:text-on-surface rounded-lg transition-all" data-path="document-requirements" href="#"><span class="material-symbols-outlined">list_alt</span><span class="font-body-md">Document Requirements</span></a><a aria-current="page" class="flex items-center gap-3 px-sidebar-indent py-component-padding-y rounded-lg transition-all bg-secondary-container text-primary font-semibold" data-path="document-metadata" href="#"><span class="material-symbols-outlined">database</span><span class="font-body-md">Document Metadata</span></a><div class="pt-4 pb-2 px-sidebar-indent font-label-md text-outline uppercase tracking-wider">Process &amp; Communication</div><a class="flex items-center gap-3 px-sidebar-indent py-component-padding-y text-on-surface-variant hover:bg-surface-container hover:text-on-surface rounded-lg transition-all" data-path="workflow-configuration" href="#"><span class="material-symbols-outlined">account_tree</span><span class="font-body-md">Workflow Configuration</span></a><a class="flex items-center gap-3 px-sidebar-indent py-component-padding-y text-on-surface-variant hover:bg-surface-container hover:text-on-surface rounded-lg transition-all" data-path="notification-reminder" href="#"><span class="material-symbols-outlined">notifications_active</span><span class="font-body-md">Reminders</span></a><div class="pt-4 pb-2 px-sidebar-indent font-label-md text-outline uppercase tracking-wider">Administration</div><a class="flex items-center gap-3 px-sidebar-indent py-component-padding-y text-on-surface-variant hover:bg-surface-container hover:text-on-surface rounded-lg transition-all" data-path="configuration-audit" href="#"><span class="material-symbols-outlined">history</span><span class="font-body-md">Configuration Audit</span></a><a class="flex items-center gap-3 px-sidebar-indent py-component-padding-y text-on-surface-variant hover:bg-surface-container hover:text-on-surface rounded-lg transition-all" data-path="notifications" href="#"><span class="material-symbols-outlined">mail</span><span class="font-body-md">Notifications</span></a></nav></div></aside><div class="pl-[260px]"><header class="fixed top-0 left-[260px] right-0 h-16 bg-surface-container-lowest shadow-[0_1px_8px_rgba(0,0,0,0.04)] z-40 flex items-center justify-end px-container-margin gap-6"><button class="relative p-2 rounded-full hover:bg-surface-container transition-colors"><span class="material-symbols-outlined text-outline">notifications</span><span class="absolute top-1.5 right-1.5 w-2 h-2 bg-idbi-accent rounded-full border-2 border-white"></span></button><div class="h-8 w-[1px] bg-outline-variant/30 mx-2"></div><div class="flex items-center gap-4 text-right"><div class="flex flex-col"><span class="font-label-md text-on-surface leading-tight">Super Admin</span><span class="text-[10px] text-outline font-bold uppercase tracking-widest">System Administration</span></div><div class="w-9 h-9 rounded-full bg-primary flex items-center justify-center border-2 border-primary-container shadow-sm"><span class="material-symbols-outlined text-on-primary text-[20px]">person</span></div></div></header><main class="relative pt-16 min-h-screen bg-background p-container-margin"><div class="flex flex-col w-full h-full gap-6 max-w-7xl mx-auto pb-12">
+<!-- Breadcrumbs -->
+<nav aria-label="Breadcrumb" class="flex text-label-md text-on-surface-variant font-medium items-center gap-2 mb-2">
+<a class="hover:text-primary transition-colors flex items-center gap-1" href="#">
+<span class="material-symbols-outlined text-[18px]">database</span>
+            Document Metadata
+        </a>
+<span class="material-symbols-outlined text-[18px]">chevron_right</span>
+<span class="text-on-surface">Add Metadata Field</span>
+</nav>
+<!-- Header Section -->
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-4">
+<div>
+<h1 class="font-display-lg text-on-surface tracking-tight mb-2">Add Metadata Field</h1>
+<p class="font-body-md text-on-surface-variant max-w-2xl">Create a reusable metadata field for document classification, search and processing.</p>
+</div>
+</div>
+<!-- Main Content Layout -->
+<div class="grid grid-cols-1 xl:grid-cols-3 gap-6">
+<!-- Left Column: Forms -->
+<div class="xl:col-span-2 flex flex-col gap-6">
+<!-- Metadata Field Details Card -->
+<div class="bg-surface-container-lowest rounded-xl shadow-sm overflow-hidden border border-outline-variant/30 transition-all hover:shadow-md">
+<div class="px-6 py-5 border-b border-outline-variant/30 flex items-center justify-between">
+<h2 class="font-headline-sm text-idbi-deep flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">edit_document</span>
+                        Metadata Field Details
+                    </h2>
+</div>
+<div class="p-6 grid grid-cols-1 md:grid-cols-2 gap-6">
+<!-- Metadata Name -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-on-surface-variant" for="metadata-name">Metadata Name <span class="text-error">*</span></label>
+<input class="w-full h-11 px-3 bg-surface-container-lowest border border-outline-variant rounded-md text-body-md text-on-surface focus:outline-none focus:border-primary focus:ring-2 focus:ring-primary/20 transition-all" id="metadata-name" type="text" value="Financial Year"/>
+</div>
+<!-- Metadata Code -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-on-surface-variant" for="metadata-code">Metadata Code <span class="text-error">*</span></label>
+<input class="w-full h-11 px-3 bg-surface-container-lowest border border-outline-variant rounded-md text-body-md text-on-surface focus:outline-none focus:border-primary focus:ring-2 focus:ring-primary/20 transition-all uppercase bg-surface-container-low cursor-not-allowed" id="metadata-code" readonly="" type="text" value="FINANCIAL_YEAR"/>
+<span class="text-[11px] text-outline mt-1">Auto-generated based on name. Used as system key.</span>
+</div>
+<!-- Description -->
+<div class="flex flex-col gap-1.5 md:col-span-2">
+<label class="font-label-md text-on-surface-variant" for="metadata-desc">Description</label>
+<textarea class="w-full px-3 py-2 bg-surface-container-lowest border border-outline-variant rounded-md text-body-md text-on-surface focus:outline-none focus:border-primary focus:ring-2 focus:ring-primary/20 transition-all resize-none" id="metadata-desc" rows="2">The financial year applicable for tax filing and reporting.</textarea>
+</div>
+<!-- Data Type -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-on-surface-variant" for="data-type">Data Type <span class="text-error">*</span></label>
+<div class="relative">
+<select class="w-full h-11 px-3 appearance-none bg-surface-container-lowest border border-outline-variant rounded-md text-body-md text-on-surface focus:outline-none focus:border-primary focus:ring-2 focus:ring-primary/20 transition-all" id="data-type">
+<option>Text</option>
+<option>Number</option>
+<option>Date</option>
+<option selected="">Dropdown</option>
+<option>Boolean (Yes/No)</option>
+<option>Amount</option>
+</select>
+<span class="material-symbols-outlined absolute right-3 top-1/2 -translate-y-1/2 pointer-events-none text-on-surface-variant">arrow_drop_down</span>
+</div>
+</div>
+<!-- Category -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-on-surface-variant" for="category">Category</label>
+<div class="relative">
+<select class="w-full h-11 px-3 appearance-none bg-surface-container-lowest border border-outline-variant rounded-md text-body-md text-on-surface focus:outline-none focus:border-primary focus:ring-2 focus:ring-primary/20 transition-all" id="category">
+<option>General Information</option>
+<option>Tax Details</option>
+<option>Customer Info</option>
+<option selected="">Period</option>
+<option>Compliance</option>
+</select>
+<span class="material-symbols-outlined absolute right-3 top-1/2 -translate-y-1/2 pointer-events-none text-on-surface-variant">arrow_drop_down</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Configuration Based on Data Type -->
+<div class="bg-surface-container-lowest rounded-xl shadow-sm overflow-hidden border border-primary/20 relative transition-all" id="dropdown-config-card">
+<!-- Highlight Indicator -->
+<div class="absolute left-0 top-0 bottom-0 w-1 bg-primary"></div>
+<div class="px-6 py-4 border-b border-outline-variant/30 flex items-center justify-between bg-surface-container/30">
+<h3 class="font-headline-sm text-on-surface flex items-center gap-2 text-[18px]">
+<span class="material-symbols-outlined text-primary text-[20px]">list_alt</span>
+                        Dropdown Configuration
+                    </h3>
+</div>
+<div class="p-6 grid grid-cols-1 md:grid-cols-2 gap-6">
+<!-- Source Type -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-on-surface-variant" for="source-type">Value Source <span class="text-error">*</span></label>
+<div class="flex gap-4 mt-1">
+<label class="flex items-center gap-2 cursor-pointer group">
+<input class="peer sr-only" name="source-type" type="radio" value="custom"/>
+<div class="w-5 h-5 rounded-full border-2 border-outline-variant peer-checked:border-primary flex items-center justify-center transition-colors group-hover:border-primary">
+<div class="w-2.5 h-2.5 rounded-full bg-primary scale-0 peer-checked:scale-100 transition-transform"></div>
+</div>
+<span class="font-body-md text-on-surface">Custom List</span>
+</label>
+<label class="flex items-center gap-2 cursor-pointer group">
+<input checked="" class="peer sr-only" name="source-type" type="radio" value="master"/>
+<div class="w-5 h-5 rounded-full border-2 border-outline-variant peer-checked:border-primary flex items-center justify-center transition-colors group-hover:border-primary">
+<div class="w-2.5 h-2.5 rounded-full bg-primary scale-0 peer-checked:scale-100 transition-transform"></div>
+</div>
+<span class="font-body-md text-on-surface">Master Configuration</span>
+</label>
+</div>
+</div>
+<!-- Master Source -->
+<div class="flex flex-col gap-1.5" id="master-source-container">
+<label class="font-label-md text-on-surface-variant" for="master-source">Master Source Table <span class="text-error">*</span></label>
+<div class="relative">
+<select class="w-full h-11 px-3 appearance-none bg-surface-container-lowest border border-outline-variant rounded-md text-body-md text-on-surface focus:outline-none focus:border-primary focus:ring-2 focus:ring-primary/20 transition-all" id="master-source">
+<option>Select Master Table</option>
+<option selected="">Financial Year Master</option>
+<option>Assessment Year Master</option>
+<option>Branch Master</option>
+<option>Customer Type Master</option>
+</select>
+<span class="material-symbols-outlined absolute right-3 top-1/2 -translate-y-1/2 pointer-events-none text-on-surface-variant">arrow_drop_down</span>
+</div>
+<span class="text-[11px] text-primary flex items-center gap-1 mt-1">
+<span class="material-symbols-outlined text-[14px]">link</span> Linked to global master data
+                        </span>
+</div>
+</div>
+</div>
+<!-- Validation Rules & Properties -->
+<div class="bg-surface-container-lowest rounded-xl shadow-sm overflow-hidden border border-outline-variant/30 transition-all hover:shadow-md">
+<div class="px-6 py-4 border-b border-outline-variant/30">
+<h3 class="font-headline-sm text-on-surface flex items-center gap-2 text-[18px]">
+<span class="material-symbols-outlined text-outline text-[20px]">rule</span>
+                        Validation &amp; Properties
+                    </h3>
+</div>
+<div class="p-6">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<!-- Toggles -->
+<div class="flex flex-col gap-6">
+<!-- Required -->
+<div class="flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-body-md font-medium text-on-surface">Required Field</span>
+<span class="font-label-md text-on-surface-variant mt-0.5">Make mandatory during indexing</span>
+</div>
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-11 h-6 bg-surface-container-highest peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-outline-variant after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary"></div>
+</label>
+</div>
+<!-- Searchable -->
+<div class="flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-body-md font-medium text-on-surface">Searchable Index</span>
+<span class="font-label-md text-on-surface-variant mt-0.5">Use in advanced repository search</span>
+</div>
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-11 h-6 bg-surface-container-highest peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-outline-variant after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary"></div>
+</label>
+</div>
+<!-- Status -->
+<div class="flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-body-md font-medium text-on-surface">Active Status</span>
+<span class="font-label-md text-on-surface-variant mt-0.5">Enable for immediate use</span>
+</div>
+<label class="relative inline-flex items-center cursor-pointer">
+<input class="sr-only peer" type="checkbox"/>
+<div class="w-11 h-6 bg-surface-container-highest peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-outline-variant after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary"></div>
+</label>
+</div>
+</div>
+<!-- Rule Inputs (Disabled for Dropdown) -->
+<div class="flex flex-col gap-4 bg-surface-container/50 p-4 rounded-lg border border-outline-variant/30">
+<div class="flex items-center gap-2 mb-2">
+<span class="material-symbols-outlined text-[16px] text-outline">info</span>
+<span class="font-label-md text-outline font-medium">Text constraints disabled for Dropdown type</span>
+</div>
+<div class="flex gap-4 opacity-50 pointer-events-none">
+<div class="flex flex-col gap-1.5 flex-1">
+<label class="font-label-md text-on-surface-variant">Min Length</label>
+<input class="w-full h-9 px-3 bg-surface-container-lowest border border-outline-variant rounded-md text-body-md" disabled="" placeholder="N/A" type="number"/>
+</div>
+<div class="flex flex-col gap-1.5 flex-1">
+<label class="font-label-md text-on-surface-variant">Max Length</label>
+<input class="w-full h-9 px-3 bg-surface-container-lowest border border-outline-variant rounded-md text-body-md" disabled="" placeholder="N/A" type="number"/>
+</div>
+</div>
+<div class="flex flex-col gap-1.5 opacity-50 pointer-events-none mt-2">
+<label class="font-label-md text-on-surface-variant">Format Regex</label>
+<input class="w-full h-9 px-3 bg-surface-container-lowest border border-outline-variant rounded-md text-body-md font-mono text-sm" disabled="" placeholder="N/A" type="text"/>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Right Column: Sidebar Guidance -->
+<div class="flex flex-col gap-6">
+<!-- Usage Card -->
+<div class="bg-surface-container-lowest rounded-xl shadow-sm border border-outline-variant/30 overflow-hidden relative">
+<div class="h-1.5 w-full bg-gradient-to-r from-primary to-idbi-deep"></div>
+<div class="p-6">
+<div class="w-12 h-12 bg-secondary-container rounded-full flex items-center justify-center mb-4 text-primary">
+<span class="material-symbols-outlined text-[24px]">hub</span>
+</div>
+<h3 class="font-headline-sm text-on-surface mb-2">Where is this used?</h3>
+<p class="font-body-md text-on-surface-variant mb-6">Metadata fields power the core organization capabilities of the application. Once created, this field can be integrated into:</p>
+<ul class="space-y-4">
+<li class="flex gap-3">
+<span class="material-symbols-outlined text-outline shrink-0">scanner</span>
+<div>
+<h4 class="font-body-md font-semibold text-on-surface">Document Capture</h4>
+<p class="font-label-md text-on-surface-variant mt-0.5">Prompt users to enter this data when uploading new documents.</p>
+</div>
+</li>
+<li class="flex gap-3">
+<span class="material-symbols-outlined text-outline shrink-0">search</span>
+<div>
+<h4 class="font-body-md font-semibold text-on-surface">Search &amp; Filters</h4>
+<p class="font-label-md text-on-surface-variant mt-0.5">Allow users to find documents based on Financial Year values.</p>
+</div>
+</li>
+<li class="flex gap-3">
+<span class="material-symbols-outlined text-outline shrink-0">route</span>
+<div>
+<h4 class="font-body-md font-semibold text-on-surface">Workflow Routing</h4>
+<p class="font-label-md text-on-surface-variant mt-0.5">Trigger specific approval paths based on the selected value.</p>
+</div>
+</li>
+</ul>
+</div>
+</div>
+<!-- Next Steps Card -->
+<div class="bg-surface-container-lowest rounded-xl shadow-sm border border-outline-variant/30 p-6">
+<h3 class="font-body-md font-semibold text-on-surface mb-3 flex items-center gap-2">
+<span class="material-symbols-outlined text-idbi-accent text-[20px]">lightbulb</span>
+                    Next Step
+                </h3>
+<p class="font-body-md text-on-surface-variant text-sm leading-relaxed mb-4">
+                    Creating a metadata field adds it to the global pool. It will not appear on any documents until you map its <strong>applicability</strong> to specific Document Types.
+                </p>
+<div class="bg-surface-container/50 rounded p-3 border border-outline-variant/20 flex items-start gap-2">
+<span class="material-symbols-outlined text-[16px] text-outline mt-0.5">info</span>
+<span class="font-label-md text-on-surface-variant">You can map applicability immediately using the primary action button below.</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Action Bar (Sticky Bottom) -->
+<div class="fixed bottom-0 right-0 left-[260px] bg-surface-container-lowest border-t border-outline-variant/30 px-container-margin py-4 flex items-center justify-between z-30 shadow-[0_-4px_6px_-1px_rgba(0,0,0,0.05)]">
+<button class="px-6 py-2.5 rounded-md font-body-md font-semibold text-secondary hover:bg-surface-container transition-colors focus:ring-2 focus:ring-outline/50 focus:outline-none">
+            Cancel
+        </button>
+<div class="flex items-center gap-4">
+<button class="px-6 py-2.5 rounded-md font-body-md font-semibold text-primary border border-primary hover:bg-primary/5 transition-colors focus:ring-2 focus:ring-primary/50 focus:outline-none">
+                Create Metadata Field
+            </button>
+<button class="px-6 py-2.5 rounded-md font-body-md font-semibold bg-primary text-on-primary hover:bg-primary-container hover:shadow-md transition-all focus:ring-2 focus:ring-primary focus:ring-offset-2 focus:ring-offset-surface-container-lowest focus:outline-none flex items-center gap-2">
+                Create &amp; Configure Applicability
+                <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+</div>
+</div>
+<script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const nameInput = document.getElementById('metadata-name');
+            const codeInput = document.getElementById('metadata-code');
+
+            // Simple auto-generate code from name
+            nameInput.addEventListener('input', (e) => {
+                const name = e.target.value;
+                const code = name.toUpperCase().replace(/[^A-Z0-9]+/g, '_').replace(/^_|_$/g, '');
+                codeInput.value = code;
+            });
+        });
+    </script>
+</div></main></div></body></html>

@@ -1,0 +1,171 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0" name="viewport"><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={theme:{extend:{"colors":{"white":"#FFFFFF","on-tertiary-fixed-variant":"#7d2c21","surface-variant":"#e1e3e4","surface-container-low":"#f2f4f5","secondary-fixed":"#d7e5e2","text-primary":"#222222","background":"#f8fafb","primary-fixed":"#81f8d1","secondary":"#54615f","error-container":"#ffdad6","on-secondary-fixed":"#121e1c","surface-container":"#eceeef","inverse-primary":"#63dbb6","outline-variant":"#bccac2","idbi-deep":"#00836C","on-tertiary-fixed":"#410100","on-primary":"#ffffff","on-tertiary-container":"#fffbff","on-surface-variant":"#3d4944","tertiary-fixed":"#ffdad4","tertiary-fixed-dim":"#ffb4a8","tertiary-container":"#b8584a","secondary-container":"#d7e5e2","on-tertiary":"#ffffff","primary-fixed-dim":"#63dbb6","secondary-fixed-dim":"#bcc9c7","on-secondary-fixed-variant":"#3d4947","on-secondary-container":"#5a6765","tertiary":"#994034","primary":"#006952","on-error-container":"#93000a","surface-bright":"#f8fafb","on-error":"#ffffff","on-primary-container":"#f5fff8","inverse-surface":"#2e3132","surface-tint":"#006b54","surface-container-lowest":"#ffffff","surface-container-high":"#e6e8e9","outline":"#6d7a74","surface-container-highest":"#e1e3e4","error":"#ba1a1a","on-primary-fixed":"#002117","surface-dim":"#d8dadb","on-primary-fixed-variant":"#00513e","primary-container":"#008468","on-surface":"#191c1d","idbi-accent":"#F16522","inverse-on-surface":"#eff1f2","surface":"#f8fafb","on-background":"#191c1d","on-secondary":"#ffffff"},"borderRadius":{"DEFAULT":"0.125rem","lg":"0.25rem","xl":"0.5rem","full":"0.75rem"},"spacing":{"sidebar-width":"250px","sidebar-indent":"12px","component-padding-x":"16px","container-margin":"24px","component-padding-y":"12px","gutter":"16px"},"fontFamily":{"label-md":["Montserrat"],"display-lg-mobile":["Montserrat"],"headline-md":["Montserrat"],"headline-sm":["Montserrat"],"display-lg":["Montserrat"],"body-lg":["Montserrat"],"body-md":["Montserrat"]},"fontSize":{"label-md":["12px",{"lineHeight":"16px","letterSpacing":"0.05em","fontWeight":"600"}],"display-lg-mobile":["26px",{"lineHeight":"32px","fontWeight":"700"}],"headline-md":["24px",{"lineHeight":"32px","fontWeight":"600"}],"headline-sm":["20px",{"lineHeight":"28px","fontWeight":"600"}],"display-lg":["32px",{"lineHeight":"40px","letterSpacing":"-0.02em","fontWeight":"700"}],"body-lg":["16px",{"lineHeight":"24px","fontWeight":"400"}],"body-md":["14px",{"lineHeight":"20px","fontWeight":"400"}]}}}}</script><link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&amp;display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"></head><body class="bg-background font-body-md text-on-surface"><header class="fixed top-0 left-0 right-0 h-16 bg-white z-50 flex items-center justify-between px-6 shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="flex items-center gap-4"><div class="flex flex-col"><span class="text-primary font-bold text-lg tracking-tight">IDBI BANK</span><span class="text-[10px] font-bold text-idbi-accent uppercase tracking-widest leading-none">Tax Application</span></div></div><div class="flex items-center gap-6"><button class="relative p-2 text-on-surface-variant hover:bg-surface-container rounded-full transition-colors"><span class="material-symbols-outlined">notifications</span><span class="absolute top-2 right-2 w-2 h-2 bg-error rounded-full"></span></button><div class="flex items-center gap-3 pl-4 border-l border-outline-variant"><div class="text-right hidden sm:block"><p class="text-sm font-semibold text-on-surface leading-tight">Corporate Tax Cell</p><p class="text-[11px] font-medium text-on-surface-variant uppercase tracking-tighter">CORPORATE OFFICE</p></div><div class="w-10 h-10 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[24px]">person</span></div></div></div></header><div class="flex min-h-screen pt-16"><aside class="fixed left-0 top-16 bottom-0 w-[250px] bg-surface-container-low overflow-y-auto overflow-x-hidden z-40 border-r border-outline-variant"><nav class="py-4 px-3 flex flex-col gap-1" data-active-classes="bg-secondary-container text-primary font-semibold"><a class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-on-surface-variant hover:bg-surface-container-high transition-all text-sm" data-path="dashboard" href="#"><span class="material-symbols-outlined text-[20px]">dashboard</span>Dashboard</a><div class="mt-4 mb-2 px-3 text-[11px] font-bold text-outline uppercase tracking-widest">Collections</div><a class="flex items-center gap-3 px-3 py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high transition-all text-sm" data-path="collection-dashboard" href="#"><span class="material-symbols-outlined text-[20px]">analytics</span>Collection Dashboard</a><a class="flex items-center gap-3 px-3 py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high transition-all text-sm" data-path="create-collection-request" href="#"><span class="material-symbols-outlined text-[20px]">add_circle</span>Create Collection Request</a><a class="flex items-center gap-3 px-3 py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high transition-all text-sm" data-path="active-collections" href="#"><span class="material-symbols-outlined text-[20px]">pending_actions</span>Active Collections</a><a class="flex items-center gap-3 px-3 py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high transition-all text-sm" data-path="pending-submissions" href="#"><span class="material-symbols-outlined text-[20px]">assignment_late</span>Pending Submissions</a><a class="flex items-center gap-3 px-3 py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high transition-all text-sm" data-path="review-submissions" href="#"><span class="material-symbols-outlined text-[20px]">rate_review</span>Review Submissions</a><a class="flex items-center gap-3 px-3 py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high transition-all text-sm" data-path="action-required" href="#"><span class="material-symbols-outlined text-[20px]">warning</span>Action Required</a><a class="flex items-center gap-3 px-3 py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high transition-all text-sm" data-path="completed-collections" href="#"><span class="material-symbols-outlined text-[20px]">check_circle</span>Completed Collections</a><div class="mt-4 mb-2 px-3 text-[11px] font-bold text-outline uppercase tracking-widest">Tax Filing</div><a class="flex items-center gap-3 px-3 py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high transition-all text-sm" data-path="filing-dashboard" href="#"><span class="material-symbols-outlined text-[20px]">bar_chart</span>Filing Dashboard</a><a class="flex items-center gap-3 px-3 py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high transition-all text-sm" data-path="filing-periods" href="#"><span class="material-symbols-outlined text-[20px]">calendar_today</span>Filing Periods</a><a aria-current="page" class="flex items-center gap-3 px-3 py-2 rounded-lg transition-all bg-secondary-container text-primary font-semibold" data-path="active-filings" href="#"><span class="material-symbols-outlined text-[20px]">history_edu</span>Active Filings</a><a class="flex items-center gap-3 px-3 py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high transition-all text-sm" data-path="completed-filings" href="#"><span class="material-symbols-outlined text-[20px]">verified</span>Completed Filings</a><a class="flex items-center gap-3 px-3 py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high transition-all text-sm" data-path="return-repository" href="#"><span class="material-symbols-outlined text-[20px]">folder_shared</span>Return Repository</a><div class="mt-4 mb-2 px-3 text-[11px] font-bold text-outline uppercase tracking-widest">Query Management</div><a class="flex items-center gap-3 px-3 py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high transition-all text-sm" data-path="query-bucket" href="#"><span class="material-symbols-outlined text-[20px]">all_inbox</span>Query Bucket</a><a class="flex items-center gap-3 px-3 py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high transition-all text-sm" data-path="my-queries" href="#"><span class="material-symbols-outlined text-[20px]">person_search</span>My Queries</a><a class="flex items-center gap-3 px-3 py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high transition-all text-sm" data-path="all-queries" href="#"><span class="material-symbols-outlined text-[20px]">groups</span>All Queries</a><div class="mt-4 mb-2 px-3 text-[11px] font-bold text-outline uppercase tracking-widest">Knowledge Repository</div><a class="flex items-center gap-3 px-3 py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high transition-all text-sm" data-path="search-knowledge" href="#"><span class="material-symbols-outlined text-[20px]">search</span>Search Knowledge</a><a class="flex items-center gap-3 px-3 py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high transition-all text-sm" data-path="faqs" href="#"><span class="material-symbols-outlined text-[20px]">help_center</span>FAQs</a><a class="flex items-center gap-3 px-3 py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high transition-all text-sm" data-path="advisories" href="#"><span class="material-symbols-outlined text-[20px]">info</span>Advisories</a><a class="flex items-center gap-3 px-3 py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high transition-all text-sm" data-path="circulars" href="#"><span class="material-symbols-outlined text-[20px]">description</span>Circulars</a><div class="mt-4 mb-2 px-3 text-[11px] font-bold text-outline uppercase tracking-widest">Management</div><a class="flex items-center gap-3 px-3 py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high transition-all text-sm" data-path="create-faq" href="#"><span class="material-symbols-outlined text-[20px]">edit_note</span>Create FAQ</a><a class="flex items-center gap-3 px-3 py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high transition-all text-sm" data-path="upload-document" href="#"><span class="material-symbols-outlined text-[20px]">upload_file</span>Upload Document</a></nav></aside><main class="flex-1 ml-[250px] min-w-0 bg-background"><div class="flex flex-col w-full">
+<div class="px-6 py-8 flex flex-col gap-8 max-w-7xl mx-auto w-full">
+<!-- Page Header -->
+<div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-4">
+<div class="flex flex-col gap-2">
+<div class="flex items-center gap-3">
+<h1 class="text-display-lg text-primary tracking-tight">Tax Filing Workspace</h1>
+<span class="bg-surface-variant text-on-surface-variant px-2.5 py-1 rounded text-label-md uppercase tracking-wider font-bold">FIL-2026-0087</span>
+<span class="bg-[#FFF4E5] text-[#F16522] border border-[#F16522]/20 px-2.5 py-1 rounded text-label-md uppercase tracking-wider font-bold flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">pending</span>
+            Preparation In Progress
+          </span>
+</div>
+<p class="text-body-lg text-secondary font-medium">GST • September 2026 • Maharashtra</p>
+</div>
+<div class="flex items-center gap-3">
+<button class="px-4 py-2 border border-outline hover:bg-surface-container rounded-lg text-primary font-semibold text-sm transition-colors flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]">visibility</span>
+          View Related Collection
+        </button>
+<button class="p-2 border border-outline hover:bg-surface-container rounded-lg text-on-surface-variant transition-colors flex items-center">
+<span class="material-symbols-outlined text-[20px]">more_vert</span>
+</button>
+</div>
+</div>
+<!-- Filing Context Summary -->
+<div class="bg-white rounded-xl shadow-[0_2px_8px_rgba(0,0,0,0.04)] border border-surface-container-high p-6 grid grid-cols-2 md:grid-cols-4 gap-6 relative overflow-hidden group">
+<div class="absolute -right-16 -top-16 w-48 h-48 bg-primary/5 rounded-full blur-3xl group-hover:bg-primary/10 transition-colors duration-700 pointer-events-none"></div>
+<div class="flex flex-col gap-1">
+<span class="text-label-md text-secondary uppercase tracking-widest">Filing ID</span>
+<span class="text-body-md font-semibold text-on-surface">FIL-2026-0087</span>
+</div>
+<div class="flex flex-col gap-1">
+<span class="text-label-md text-secondary uppercase tracking-widest">Tax Type &amp; Period</span>
+<span class="text-body-md font-semibold text-on-surface">GST • Sept 2026 (FY 26-27)</span>
+</div>
+<div class="flex flex-col gap-1">
+<span class="text-label-md text-secondary uppercase tracking-widest">Return &amp; Jurisdiction</span>
+<span class="text-body-md font-semibold text-on-surface">GSTR-3B • Maharashtra</span>
+</div>
+<div class="flex flex-col gap-1">
+<span class="text-label-md text-secondary uppercase tracking-widest">Due Date</span>
+<span class="text-body-md font-semibold text-error flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">event</span>
+          20 Oct 2026
+        </span>
+</div>
+<div class="col-span-2 md:col-span-4 pt-4 border-t border-surface-container flex items-center gap-2">
+<span class="text-label-md text-secondary uppercase tracking-widest">Related Collection:</span>
+<a class="text-primary font-semibold hover:underline text-sm flex items-center gap-1" href="#">
+          COL-2026-0085
+          <span class="material-symbols-outlined text-[14px]">open_in_new</span>
+</a>
+<span class="ml-2 bg-secondary-container text-primary px-2 py-0.5 rounded text-[10px] uppercase font-bold tracking-wider">Completed</span>
+</div>
+</div>
+<!-- Workspace Tabs & Content -->
+<div class="flex flex-col gap-6">
+<div class="border-b border-surface-container-high overflow-x-auto no-scrollbar">
+<div class="flex gap-6 min-w-max pb-px px-1">
+<button class="pb-3 border-b-2 border-primary text-primary font-semibold text-sm transition-colors">Overview</button>
+<button class="pb-3 border-b-2 border-transparent text-secondary hover:text-on-surface transition-colors text-sm flex items-center gap-2">Working Files <span class="bg-surface-container-high text-on-surface-variant px-1.5 py-0.5 rounded text-[10px] font-bold">3</span></button>
+<button class="pb-3 border-b-2 border-transparent text-secondary hover:text-on-surface transition-colors text-sm flex items-center gap-2">Data Extraction <span class="bg-surface-container-high text-on-surface-variant px-1.5 py-0.5 rounded text-[10px] font-bold">2</span></button>
+<button class="pb-3 border-b-2 border-transparent text-secondary hover:text-on-surface transition-colors text-sm flex items-center gap-2">Reconciliation <span class="bg-surface-container-high text-on-surface-variant px-1.5 py-0.5 rounded text-[10px] font-bold">1</span></button>
+<button class="pb-3 border-b-2 border-transparent text-secondary hover:text-on-surface transition-colors text-sm flex items-center gap-2">Consultant Comments <span class="bg-surface-container-high text-on-surface-variant px-1.5 py-0.5 rounded text-[10px] font-bold">1</span></button>
+<button class="pb-3 border-b-2 border-transparent text-secondary hover:text-on-surface transition-colors text-sm flex items-center gap-2">Supporting Docs <span class="bg-surface-container-high text-on-surface-variant px-1.5 py-0.5 rounded text-[10px] font-bold">4</span></button>
+<button class="pb-3 border-b-2 border-transparent text-secondary hover:text-on-surface transition-colors text-sm flex items-center gap-2">Internal Approvals <span class="bg-[#FFF4E5] text-[#F16522] px-1.5 py-0.5 rounded text-[10px] font-bold">1</span></button>
+<button class="pb-3 border-b-2 border-transparent text-secondary hover:text-on-surface transition-colors text-sm">Final Return</button>
+<button class="pb-3 border-b-2 border-transparent text-secondary hover:text-on-surface transition-colors text-sm">Acknowledgement</button>
+</div>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+<!-- Main Overview Area -->
+<div class="lg:col-span-2 flex flex-col gap-6">
+<div class="bg-white rounded-xl shadow-[0_2px_8px_rgba(0,0,0,0.04)] border border-surface-container-high p-6 flex items-start gap-4">
+<div class="p-3 bg-surface-container rounded-full text-secondary">
+<span class="material-symbols-outlined">info</span>
+</div>
+<div>
+<h3 class="text-headline-sm text-on-surface mb-1">External Filing Process</h3>
+<p class="text-body-md text-secondary leading-relaxed">Statutory GST filing is completed through the applicable external GST portal/process. Tax-Hub maintains the related filing record, return documents and acknowledgement.</p>
+</div>
+</div>
+<div class="bg-white rounded-xl shadow-[0_2px_8px_rgba(0,0,0,0.04)] border border-surface-container-high p-6">
+<div class="flex items-center justify-between mb-6">
+<h3 class="text-headline-sm text-on-surface">Final Filing Records</h3>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<div class="border border-outline-variant border-dashed rounded-lg p-5 flex flex-col items-center justify-center text-center gap-3 bg-surface/50 hover:bg-surface transition-colors cursor-pointer group">
+<div class="w-12 h-12 rounded-full bg-surface-container-high flex items-center justify-center group-hover:bg-primary/10 group-hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-[24px]">upload_file</span>
+</div>
+<div>
+<h4 class="text-body-md font-semibold text-on-surface">Final Return</h4>
+<p class="text-[12px] text-secondary mt-1">Pending Upload</p>
+</div>
+<button class="mt-2 text-sm text-primary font-semibold hover:underline">Upload Final Return</button>
+</div>
+<div class="border border-surface-container-high rounded-lg p-5 flex flex-col items-center justify-center text-center gap-3 bg-surface-container-low opacity-60">
+<div class="w-12 h-12 rounded-full bg-surface-variant flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[24px]">verified</span>
+</div>
+<div>
+<h4 class="text-body-md font-semibold text-on-surface">Portal Acknowledgement</h4>
+<p class="text-[12px] text-secondary mt-1">Pending Return Upload</p>
+</div>
+</div>
+</div>
+</div>
+
+</div>
+<!-- Sidebar / Recent Activity -->
+<div class="flex flex-col gap-6">
+<div class="bg-white rounded-xl shadow-[0_2px_8px_rgba(0,0,0,0.04)] border border-surface-container-high p-6">
+<h3 class="text-headline-sm text-on-surface mb-6">Dossier Progress</h3>
+<div class="flex items-center justify-between mb-2">
+<span class="text-sm font-semibold text-on-surface">Preparation documents available</span>
+<span class="text-sm font-bold text-primary">65%</span>
+</div>
+<div class="w-full bg-surface-container-high h-2 rounded-full overflow-hidden">
+<div class="bg-primary h-full rounded-full w-[65%]"></div>
+</div>
+<div class="mt-6 flex flex-col gap-4">
+<div class="flex justify-between items-center text-sm border-b border-surface-container pb-2">
+<span class="text-secondary">Working Files</span>
+<span class="font-semibold text-on-surface">3/3</span>
+</div>
+<div class="flex justify-between items-center text-sm border-b border-surface-container pb-2">
+<span class="text-secondary">Reconciliation</span>
+<span class="font-semibold text-on-surface">1/2</span>
+</div>
+<div class="flex justify-between items-center text-sm pb-2">
+<span class="text-secondary">Approvals</span>
+<span class="font-semibold text-[#F16522]">1 Pending</span>
+</div>
+</div>
+</div>
+<div class="bg-white rounded-xl shadow-[0_2px_8px_rgba(0,0,0,0.04)] border border-surface-container-high p-6 flex flex-col h-full">
+<div class="flex items-center justify-between mb-6">
+<h3 class="text-headline-sm text-on-surface">Recent Activity</h3>
+<button class="text-primary hover:bg-surface-container p-1 rounded transition-colors"><span class="material-symbols-outlined text-[20px]">refresh</span></button>
+</div>
+<div class="relative border-l-2 border-surface-container-high ml-3 flex flex-col gap-6 flex-1">
+<div class="relative pl-6">
+<span class="absolute -left-[9px] top-1 w-4 h-4 rounded-full bg-primary ring-4 ring-white"></span>
+<p class="text-sm text-on-surface font-medium">Reconciliation Updated</p>
+<p class="text-xs text-secondary mt-1">16 Oct 2026, 11:42 AM</p>
+</div>
+<div class="relative pl-6">
+<span class="absolute -left-[9px] top-1 w-4 h-4 rounded-full bg-surface-container-high ring-4 ring-white"></span>
+<p class="text-sm text-on-surface font-medium">Working File Uploaded</p>
+<p class="text-xs text-secondary mt-1">15 Oct 2026, 04:15 PM</p>
+</div>
+<div class="relative pl-6">
+<span class="absolute -left-[9px] top-1 w-4 h-4 rounded-full bg-surface-container-high ring-4 ring-white"></span>
+<p class="text-sm text-on-surface font-medium">Filing Workspace Created</p>
+<p class="text-xs text-secondary mt-1">15 Oct 2026, 09:30 AM</p>
+</div>
+</div>
+<button class="mt-6 w-full py-2.5 border border-outline hover:bg-surface-container rounded-lg text-primary font-semibold text-sm transition-colors text-center">
+              View Full Audit History
+            </button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div></main></div>
+
+</body></html>

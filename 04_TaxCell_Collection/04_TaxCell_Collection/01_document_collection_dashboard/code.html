@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+
+<html lang="en" style=""><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={theme:{extend:{"colors":{"on-error":"#ffffff","surface":"#f8fafb","outline":"#6d7a74","secondary-container":"#d7e5e2","primary-container":"#008468","secondary-fixed-dim":"#bcc9c7","tertiary":"#994034","on-surface":"#191c1d","on-secondary-container":"#5a6765","on-primary-container":"#f5fff8","on-primary-fixed":"#002117","surface-container-lowest":"#ffffff","idbi-deep":"#00836C","on-tertiary":"#ffffff","inverse-on-surface":"#eff1f2","tertiary-fixed":"#ffdad4","surface-variant":"#e1e3e4","on-secondary-fixed":"#121e1c","white":"#FFFFFF","surface-tint":"#006b54","surface-container-high":"#e6e8e9","on-background":"#191c1d","on-tertiary-container":"#fffbff","tertiary-container":"#b8584a","on-primary-fixed-variant":"#00513e","primary":"#006952","surface-container-highest":"#e1e3e4","on-tertiary-fixed":"#410100","text-primary":"#222222","primary-fixed":"#81f8d1","inverse-surface":"#2e3132","background":"#f8fafb","on-error-container":"#93000a","on-surface-variant":"#3d4944","on-primary":"#ffffff","inverse-primary":"#63dbb6","on-tertiary-fixed-variant":"#7d2c21","error":"#ba1a1a","secondary-fixed":"#d7e5e2","on-secondary-fixed-variant":"#3d4947","error-container":"#ffdad6","surface-container":"#eceeef","outline-variant":"#bccac2","surface-container-low":"#f2f4f5","surface-dim":"#d8dadb","tertiary-fixed-dim":"#ffb4a8","primary-fixed-dim":"#63dbb6","secondary":"#54615f","on-secondary":"#ffffff","idbi-accent":"#F16522","surface-bright":"#f8fafb"},"borderRadius":{"DEFAULT":"0.125rem","lg":"0.25rem","xl":"0.5rem","full":"0.75rem"},"spacing":{"component-padding-x":"16px","container-margin":"24px","component-padding-y":"12px","sidebar-width":"260px","gutter":"16px","sidebar-indent":"12px"},"fontFamily":{"display-lg-mobile":["Montserrat"],"body-lg":["Montserrat"],"headline-md":["Montserrat"],"label-md":["Montserrat"],"headline-sm":["Montserrat"],"body-md":["Montserrat"],"display-lg":["Montserrat"]},"fontSize":{"display-lg-mobile":["26px",{"lineHeight":"32px","fontWeight":"700"}],"body-lg":["16px",{"lineHeight":"24px","fontWeight":"400"}],"headline-md":["24px",{"lineHeight":"32px","fontWeight":"600"}],"label-md":["12px",{"lineHeight":"16px","letterSpacing":"0.05em","fontWeight":"600"}],"headline-sm":["20px",{"lineHeight":"28px","fontWeight":"600"}],"body-md":["14px",{"lineHeight":"20px","fontWeight":"400"}],"display-lg":["32px",{"lineHeight":"40px","letterSpacing":"-0.02em","fontWeight":"700"}]}}}}</script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@100..900&amp;display=swap" rel="stylesheet"/></head><body class="bg-surface font-body-md text-on-surface flex"><aside class="sticky top-0 h-screen w-[250px] shrink-0 bg-white shadow-[1px_0_8px_rgba(0,0,0,0.02)] z-50 flex flex-col py-component-padding-y overflow-y-auto"><div class="px-component-padding-x mb-8"><div class="flex flex-col"><span class="text-idbi-deep font-headline-sm text-headline-sm tracking-tight">IDBI BANK</span><span class="text-on-surface-variant font-label-md text-[10px] tracking-widest uppercase">Tax Application</span></div></div><nav class="flex-1 px-3 space-y-1" data-active-classes="bg-secondary-container text-primary font-semibold"><a aria-current="page" class="flex items-center px-4 py-3 rounded-lg transition-all bg-secondary-container text-primary font-semibold" href="#"><span class="material-symbols-outlined mr-3 text-[20px]">dashboard</span><span class="font-body-md text-body-md">Dashboard</span></a><div class="pt-4 pb-2 px-4 text-on-surface-variant font-label-md text-label-md uppercase tracking-wider">Collections</div><a class="flex items-center px-4 py-3 pl-sidebar-indent rounded-lg text-primary bg-secondary-container font-semibold transition-all" href="#"><span class="material-symbols-outlined mr-3 text-[20px]">analytics</span><span class="font-body-md text-body-md">Collection Dashboard</span></a><a class="flex items-center px-4 py-3 pl-sidebar-indent rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-all" href="#"><span class="material-symbols-outlined mr-3 text-[20px]">add_circle</span><span class="font-body-md text-body-md">Create Collection Request</span></a><a class="flex items-center px-4 py-3 pl-sidebar-indent rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-all" href="#"><span class="material-symbols-outlined mr-3 text-[20px]">folder_open</span><span class="font-body-md text-body-md">Active Collections</span></a><a class="flex items-center px-4 py-3 pl-sidebar-indent rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-all" href="#"><span class="material-symbols-outlined mr-3 text-[20px]">pending_actions</span><span class="font-body-md text-body-md">Pending Submissions</span></a><a class="flex items-center px-4 py-3 pl-sidebar-indent rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-all" href="#"><span class="material-symbols-outlined mr-3 text-[20px]">checklist</span><span class="font-body-md text-body-md">Review Submissions</span></a><a class="flex items-center px-4 py-3 pl-sidebar-indent rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-all" href="#"><span class="material-symbols-outlined mr-3 text-[20px]">notification_important</span><span class="font-body-md text-body-md">Action Required</span></a><a class="flex items-center px-4 py-3 pl-sidebar-indent rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-all" href="#"><span class="material-symbols-outlined mr-3 text-[20px]">task_alt</span><span class="font-body-md text-body-md">Completed Collections</span></a><div class="pt-4 pb-2 px-4 text-on-surface-variant font-label-md text-label-md uppercase tracking-wider">Query Management</div><a class="flex items-center px-4 py-3 pl-sidebar-indent rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-all" href="#"><span class="material-symbols-outlined mr-3 text-[20px]">inbox</span><span class="font-body-md text-body-md">Query Bucket</span></a><a class="flex items-center px-4 py-3 pl-sidebar-indent rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-all" href="#"><span class="material-symbols-outlined mr-3 text-[20px]">person_search</span><span class="font-body-md text-body-md">My Queries</span></a><a class="flex items-center px-4 py-3 pl-sidebar-indent rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-all" href="#"><span class="material-symbols-outlined mr-3 text-[20px]">list_alt</span><span class="font-body-md text-body-md">All Queries</span></a><div class="pt-4 pb-2 px-4 text-on-surface-variant font-label-md text-label-md uppercase tracking-wider">Knowledge Repository</div><a class="flex items-center px-4 py-3 pl-sidebar-indent rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-all" href="#"><span class="material-symbols-outlined mr-3 text-[20px]">search</span><span class="font-body-md text-body-md">Search Knowledge</span></a><a class="flex items-center px-4 py-3 pl-sidebar-indent rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-all" href="#"><span class="material-symbols-outlined mr-3 text-[20px]">quiz</span><span class="font-body-md text-body-md">FAQs</span></a><a class="flex items-center px-4 py-3 pl-sidebar-indent rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-all" href="#"><span class="material-symbols-outlined mr-3 text-[20px]">campaign</span><span class="font-body-md text-body-md">Advisories</span></a><a class="flex items-center px-4 py-3 pl-sidebar-indent rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-all" href="#"><span class="material-symbols-outlined mr-3 text-[20px]">description</span><span class="font-body-md text-body-md">Circulars</span></a><a class="flex items-center px-4 py-3 pl-sidebar-indent rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-all" href="#"><span class="material-symbols-outlined mr-3 text-[20px]">help_center</span><span class="font-body-md text-body-md">Clarifications</span></a><a class="flex items-center px-4 py-3 pl-sidebar-indent rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-all" href="#"><span class="material-symbols-outlined mr-3 text-[20px]">menu_book</span><span class="font-body-md text-body-md">Guidance Notes</span></a><a class="flex items-center px-4 py-3 pl-sidebar-indent rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-all" href="#"><span class="material-symbols-outlined mr-3 text-[20px]">gavel</span><span class="font-body-md text-body-md">Judicial Developments</span></a><div class="pt-4 pb-2 px-4 text-on-surface-variant font-label-md text-label-md uppercase tracking-wider">Knowledge Management</div><a class="flex items-center px-4 py-3 pl-sidebar-indent rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-all" href="#"><span class="material-symbols-outlined mr-3 text-[20px]">add_comment</span><span class="font-body-md text-body-md">Create FAQ</span></a><a class="flex items-center px-4 py-3 pl-sidebar-indent rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-all" href="#"><span class="material-symbols-outlined mr-3 text-[20px]">upload_file</span><span class="font-body-md text-body-md">Upload Knowledge Document</span></a><div class="pt-4 pb-1"></div><a class="flex items-center px-4 py-3 rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-all" href="#"><span class="material-symbols-outlined mr-3 text-[20px]">notifications</span><span class="font-body-md text-body-md">Notifications</span></a></nav></aside><div class="flex-1 min-w-0 flex flex-col"><header class="sticky top-0 h-16 bg-white/90 backdrop-blur-md shadow-[0_1px_4px_rgba(0,0,0,0.03)] z-40 flex items-center justify-between px-component-padding-x shrink-0"><div class="flex items-center gap-4"></div><div class="flex items-center gap-6"><button class="relative p-2 text-on-surface-variant hover:bg-surface-container rounded-full transition-colors"><span class="material-symbols-outlined text-[24px]">notifications</span><span class="absolute top-2 right-2 w-2 h-2 bg-idbi-accent rounded-full ring-2 ring-white"></span></button><div class="flex items-center gap-3 border-l pl-6 border-outline-variant"><div class="text-right flex flex-col"><span class="font-body-md text-body-md font-semibold text-on-surface">Corporate Tax Cell</span><span class="font-label-md text-label-md text-on-surface-variant">CORPORATE OFFICE</span></div><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="relative bg-surface min-h-screen p-8"><div class="flex flex-col w-full gap-6">
+<!-- Header Section -->
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-4 bg-surface-container-lowest p-6 rounded-xl shadow-sm border border-surface-container-low">
+<div class="flex flex-col max-w-2xl">
+<h1 class="font-display-lg text-display-lg text-on-surface mb-2">Collection Dashboard</h1>
+<p class="font-body-md text-body-md text-on-surface-variant">Monitor compliance data collection, department submissions and review progress across tax periods.</p>
+</div>
+<div class="flex items-center gap-3 shrink-0">
+<button class="flex items-center gap-2 px-4 py-2 rounded border border-primary text-primary font-label-md text-label-md uppercase tracking-wider hover:bg-surface-container-low transition-colors">
+<span class="material-symbols-outlined text-[18px]">download</span>
+                Export Report
+            </button>
+<button class="flex items-center gap-2 px-4 py-2 rounded bg-primary text-on-primary font-label-md text-label-md uppercase tracking-wider shadow-sm hover:bg-idbi-deep transition-colors">
+<span class="material-symbols-outlined text-[18px]">add</span>
+                Create Collection Request
+            </button>
+</div>
+</div><div class="bg-white p-4 rounded-xl shadow-sm border border-surface-container-low flex flex-wrap items-center gap-4"><div class="flex flex-col gap-1"><label class="font-label-md text-[10px] text-on-surface-variant uppercase tracking-wider">Tax Type</label><div class="flex items-center gap-2 px-3 py-1.5 rounded border border-outline-variant bg-surface-container-low cursor-pointer hover:border-primary transition-colors"><span class="font-body-md text-body-md text-on-surface">GST</span><span class="material-symbols-outlined text-[18px] text-on-surface-variant">expand_more</span></div></div><div class="flex flex-col gap-1"><label class="font-label-md text-[10px] text-on-surface-variant uppercase tracking-wider">Financial Year</label><div class="flex items-center gap-2 px-3 py-1.5 rounded border border-outline-variant bg-surface-container-low cursor-pointer hover:border-primary transition-colors"><span class="font-body-md text-body-md text-on-surface">FY 2026-27</span><span class="material-symbols-outlined text-[18px] text-on-surface-variant">expand_more</span></div></div><div class="flex flex-col gap-1"><label class="font-label-md text-[10px] text-on-surface-variant uppercase tracking-wider">Period</label><div class="flex items-center gap-2 px-3 py-1.5 rounded border border-outline-variant bg-surface-container-low cursor-pointer hover:border-primary transition-colors"><span class="font-body-md text-body-md text-on-surface">All Periods</span><span class="material-symbols-outlined text-[18px] text-on-surface-variant">expand_more</span></div></div><div class="ml-auto flex items-center gap-2 self-end pb-0.5"><button class="p-2 text-primary hover:bg-secondary-container rounded transition-colors"><span class="material-symbols-outlined">filter_list</span></button><button class="p-2 text-on-surface-variant hover:bg-surface-container rounded transition-colors"><span class="material-symbols-outlined">refresh</span></button></div></div>
+<!-- Summary Cards -->
+<div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4">
+<!-- Active Collections -->
+<div class="bg-surface-container-lowest p-4 rounded-xl shadow-sm border border-surface-container-low flex flex-col justify-between relative overflow-hidden group hover:shadow-md transition-shadow">
+<div class="absolute top-0 right-0 w-16 h-16 bg-gradient-to-br from-primary/10 to-transparent rounded-bl-full -mr-8 -mt-8 transition-transform group-hover:scale-110"></div>
+<div class="flex items-center gap-2 mb-3 text-on-surface-variant">
+<span class="material-symbols-outlined text-[20px] text-primary">folder_open</span>
+</div>
+<div class="flex flex-col">
+<span class="font-display-lg text-display-lg text-on-surface leading-tight">12</span>
+<span class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider mt-1">Active Collections</span>
+</div>
+</div>
+<!-- Depts Pending -->
+<div class="bg-surface-container-lowest p-4 rounded-xl shadow-sm border border-surface-container-low flex flex-col justify-between relative overflow-hidden group hover:shadow-md transition-shadow">
+<div class="absolute top-0 right-0 w-16 h-16 bg-gradient-to-br from-tertiary-container/10 to-transparent rounded-bl-full -mr-8 -mt-8 transition-transform group-hover:scale-110"></div>
+<div class="flex items-center gap-2 mb-3 text-on-surface-variant">
+<span class="material-symbols-outlined text-[20px] text-tertiary">domain_disabled</span>
+</div>
+<div class="flex flex-col">
+<span class="font-display-lg text-display-lg text-on-surface leading-tight">8</span>
+<span class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider mt-1">Depts Pending</span>
+</div>
+</div>
+<!-- Pending Reqs -->
+<div class="bg-surface-container-lowest p-4 rounded-xl shadow-sm border border-surface-container-low flex flex-col justify-between relative overflow-hidden group hover:shadow-md transition-shadow">
+<div class="absolute top-0 right-0 w-16 h-16 bg-gradient-to-br from-tertiary-container/10 to-transparent rounded-bl-full -mr-8 -mt-8 transition-transform group-hover:scale-110"></div>
+<div class="flex items-center gap-2 mb-3 text-on-surface-variant">
+<span class="material-symbols-outlined text-[20px] text-tertiary">assignment_late</span>
+</div>
+<div class="flex flex-col">
+<span class="font-display-lg text-display-lg text-on-surface leading-tight">36</span>
+<span class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider mt-1">Pending Requirements</span>
+</div>
+</div>
+<!-- Under Review -->
+<div class="bg-surface-container-lowest p-4 rounded-xl shadow-sm border border-surface-container-low flex flex-col justify-between relative overflow-hidden group hover:shadow-md transition-shadow">
+<div class="absolute top-0 right-0 w-16 h-16 bg-gradient-to-br from-outline/10 to-transparent rounded-bl-full -mr-8 -mt-8 transition-transform group-hover:scale-110"></div>
+<div class="flex items-center gap-2 mb-3 text-on-surface-variant">
+<span class="material-symbols-outlined text-[20px] text-outline">rate_review</span>
+</div>
+<div class="flex flex-col">
+<span class="font-display-lg text-display-lg text-on-surface leading-tight">5</span>
+<span class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider mt-1">Under Review</span>
+</div>
+</div>
+<!-- Action Required -->
+<div class="bg-surface-container-lowest p-4 rounded-xl shadow-sm border border-surface-container-low flex flex-col justify-between relative overflow-hidden group hover:shadow-md transition-shadow ring-1 ring-error/20">
+<div class="absolute top-0 right-0 w-16 h-16 bg-gradient-to-br from-error/10 to-transparent rounded-bl-full -mr-8 -mt-8 transition-transform group-hover:scale-110"></div>
+<div class="flex items-center gap-2 mb-3 text-on-surface-variant">
+<span class="material-symbols-outlined text-[20px] text-error">notification_important</span>
+</div>
+<div class="flex flex-col">
+<span class="font-display-lg text-display-lg text-error leading-tight">3</span>
+<span class="font-label-md text-label-md text-error uppercase tracking-wider mt-1">Action Required</span>
+</div>
+</div>
+<!-- Completed -->
+<div class="bg-surface-container-lowest p-4 rounded-xl shadow-sm border border-surface-container-low flex flex-col justify-between relative overflow-hidden group hover:shadow-md transition-shadow">
+<div class="absolute top-0 right-0 w-16 h-16 bg-gradient-to-br from-primary/10 to-transparent rounded-bl-full -mr-8 -mt-8 transition-transform group-hover:scale-110"></div>
+<div class="flex items-center gap-2 mb-3 text-on-surface-variant">
+<span class="material-symbols-outlined text-[20px] text-primary">task_alt</span>
+</div>
+<div class="flex flex-col">
+<span class="font-display-lg text-display-lg text-on-surface leading-tight">142</span>
+<span class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider mt-1">Completed Collections</span>
+</div>
+</div>
+</div>
+<!-- Main Content Grid -->
+<div class="grid grid-cols-1 xl:grid-cols-3 gap-6">
+<!-- Left Column (Active Collections Table) -->
+<div class="xl:col-span-2 flex flex-col gap-6">
+<div class="bg-surface-container-lowest rounded-xl shadow-sm border border-surface-container-low overflow-hidden">
+<div class="flex items-center justify-between p-6 border-b border-surface-container-low bg-surface-container-lowest">
+<h2 class="font-headline-sm text-headline-sm text-on-surface flex items-center gap-2">
+<div class="w-1 h-6 bg-primary rounded-full"></div>
+                        Active Collections
+                    </h2>
+<a class="font-label-md text-label-md text-primary hover:text-idbi-deep uppercase tracking-wider flex items-center gap-1" href="#">
+                        View All
+                        <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+<div class="overflow-x-auto">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-surface border-b border-surface-container-low">
+<th class="p-4 font-label-md text-label-md text-on-surface-variant uppercase tracking-wider whitespace-nowrap">ID</th>
+<th class="p-4 font-label-md text-label-md text-on-surface-variant uppercase tracking-wider">Collection Name</th>
+<th class="p-4 font-label-md text-label-md text-on-surface-variant uppercase tracking-wider whitespace-nowrap">Period</th>
+<th class="p-4 font-label-md text-label-md text-on-surface-variant uppercase tracking-wider whitespace-nowrap">Depts</th>
+<th class="p-4 font-label-md text-label-md text-on-surface-variant uppercase tracking-wider whitespace-nowrap">Progress</th>
+<th class="p-4 font-label-md text-label-md text-on-surface-variant uppercase tracking-wider whitespace-nowrap">Due Date</th>
+<th class="p-4 font-label-md text-label-md text-on-surface-variant uppercase tracking-wider whitespace-nowrap">Status</th>
+<th class="p-4 font-label-md text-label-md text-on-surface-variant uppercase tracking-wider text-right whitespace-nowrap">Action</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-surface-container-low bg-surface-container-lowest">
+<tr class="hover:bg-surface/50 transition-colors">
+<td class="p-4 font-body-md text-body-md text-on-surface whitespace-nowrap">COL-2026-0085</td>
+<td class="p-4 font-body-md text-body-md text-on-surface font-medium min-w-[200px]">GST Monthly Collection — September 2026</td>
+<td class="p-4 font-body-md text-body-md text-on-surface-variant whitespace-nowrap">Sep 2026</td>
+<td class="p-4 font-body-md text-body-md text-on-surface-variant whitespace-nowrap text-center">6</td>
+<td class="p-4 w-32">
+<div class="flex items-center gap-2">
+<div class="h-1.5 w-full bg-surface-container-high rounded-full overflow-hidden">
+<div class="h-full bg-primary rounded-full" style="width: 45%"></div>
+</div>
+<span class="font-label-md text-[10px] text-on-surface-variant">45%</span>
+</div>
+</td>
+<td class="p-4 font-body-md text-body-md text-on-surface-variant whitespace-nowrap">05 Oct 2026</td>
+<td class="p-4 whitespace-nowrap">
+<span class="inline-flex items-center px-2 py-1 rounded bg-secondary-container text-primary font-label-md text-[10px] uppercase tracking-wider">
+                                        In Progress
+                                    </span>
+</td>
+<td class="p-4 text-right">
+<button class="p-1.5 text-on-surface-variant hover:text-primary hover:bg-secondary-container rounded transition-colors">
+<span class="material-symbols-outlined text-[20px]">visibility</span>
+</button>
+</td>
+</tr>
+<tr class="hover:bg-surface/50 transition-colors">
+<td class="p-4 font-body-md text-body-md text-on-surface whitespace-nowrap">COL-2026-0081</td>
+<td class="p-4 font-body-md text-body-md text-on-surface font-medium min-w-[200px]">GST Monthly Collection — August 2026</td>
+<td class="p-4 font-body-md text-body-md text-on-surface-variant whitespace-nowrap">Aug 2026</td>
+<td class="p-4 font-body-md text-body-md text-on-surface-variant whitespace-nowrap text-center">6</td>
+<td class="p-4 w-32">
+<div class="flex items-center gap-2">
+<div class="h-1.5 w-full bg-surface-container-high rounded-full overflow-hidden">
+<div class="h-full bg-primary rounded-full" style="width: 82%"></div>
+</div>
+<span class="font-label-md text-[10px] text-on-surface-variant">82%</span>
+</div>
+</td>
+<td class="p-4 font-body-md text-body-md text-on-surface-variant whitespace-nowrap">05 Sep 2026</td>
+<td class="p-4 whitespace-nowrap">
+<span class="inline-flex items-center px-2 py-1 rounded bg-surface-container text-on-surface font-label-md text-[10px] uppercase tracking-wider">
+                                        Under Review
+                                    </span>
+</td>
+<td class="p-4 text-right">
+<button class="p-1.5 text-on-surface-variant hover:text-primary hover:bg-secondary-container rounded transition-colors">
+<span class="material-symbols-outlined text-[20px]">visibility</span>
+</button>
+</td>
+</tr>
+<tr class="hover:bg-surface/50 transition-colors">
+<td class="p-4 font-body-md text-body-md text-on-surface whitespace-nowrap">COL-2026-0079</td>
+<td class="p-4 font-body-md text-body-md text-on-surface font-medium min-w-[200px]">GST Supporting Data Collection — August 2026</td>
+<td class="p-4 font-body-md text-body-md text-on-surface-variant whitespace-nowrap">Aug 2026</td>
+<td class="p-4 font-body-md text-body-md text-on-surface-variant whitespace-nowrap text-center">4</td>
+<td class="p-4 w-32">
+<div class="flex items-center gap-2">
+<div class="h-1.5 w-full bg-surface-container-high rounded-full overflow-hidden">
+<div class="h-full bg-tertiary rounded-full" style="width: 67%"></div>
+</div>
+<span class="font-label-md text-[10px] text-on-surface-variant">67%</span>
+</div>
+</td>
+<td class="p-4 font-body-md text-body-md text-error whitespace-nowrap font-medium">07 Sep 2026</td>
+<td class="p-4 whitespace-nowrap">
+<span class="inline-flex items-center px-2 py-1 rounded bg-error-container text-on-error-container font-label-md text-[10px] uppercase tracking-wider">
+                                        Action Required
+                                    </span>
+</td>
+<td class="p-4 text-right">
+<button class="p-1.5 text-on-surface-variant hover:text-primary hover:bg-secondary-container rounded transition-colors">
+<span class="material-symbols-outlined text-[20px]">visibility</span>
+</button>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<!-- Quick Actions Grid -->
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+<button class="flex flex-col items-center justify-center p-6 bg-surface-container-lowest rounded-xl border border-surface-container-low hover:border-primary hover:shadow-md transition-all group gap-3 text-center">
+<div class="w-12 h-12 rounded-full bg-secondary-container text-primary flex items-center justify-center group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-[24px]">add_circle</span>
+</div>
+<div>
+<div class="font-headline-sm text-body-lg font-semibold text-on-surface">Create Collection</div>
+<div class="font-body-md text-[12px] text-on-surface-variant mt-1">Initiate new request</div>
+</div>
+</button>
+<button class="flex flex-col items-center justify-center p-6 bg-surface-container-lowest rounded-xl border border-surface-container-low hover:border-primary hover:shadow-md transition-all group gap-3 text-center">
+<div class="w-12 h-12 rounded-full bg-surface-container text-on-surface flex items-center justify-center group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-[24px]">view_list</span>
+</div>
+<div>
+<div class="font-headline-sm text-body-lg font-semibold text-on-surface">View Active</div>
+<div class="font-body-md text-[12px] text-on-surface-variant mt-1">Manage ongoing cycles</div>
+</div>
+</button>
+<button class="flex flex-col items-center justify-center p-6 bg-surface-container-lowest rounded-xl border border-surface-container-low hover:border-primary hover:shadow-md transition-all group gap-3 text-center">
+<div class="w-12 h-12 rounded-full bg-surface-container text-on-surface flex items-center justify-center group-hover:scale-110 transition-transform relative">
+<span class="material-symbols-outlined text-[24px]">checklist</span>
+<div class="absolute top-0 right-0 w-3 h-3 bg-error rounded-full ring-2 ring-white"></div>
+</div>
+<div>
+<div class="font-headline-sm text-body-lg font-semibold text-on-surface">Review Submissions</div>
+<div class="font-body-md text-[12px] text-on-surface-variant mt-1">5 awaiting review</div>
+</div>
+</button>
+<button class="flex flex-col items-center justify-center p-6 bg-surface-container-lowest rounded-xl border border-surface-container-low hover:border-primary hover:shadow-md transition-all group gap-3 text-center">
+<div class="w-12 h-12 rounded-full bg-surface-container text-on-surface flex items-center justify-center group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-[24px]">pending_actions</span>
+</div>
+<div>
+<div class="font-headline-sm text-body-lg font-semibold text-on-surface">Pending Reqs</div>
+<div class="font-body-md text-[12px] text-on-surface-variant mt-1">Track missing files</div>
+</div>
+</button>
+</div>
+</div>
+<!-- Right Column (Secondary Panels) -->
+<div class="flex flex-col gap-6">
+<!-- Action Required Panel -->
+<div class="bg-surface-container-lowest rounded-xl shadow-sm border border-surface-container-low p-6">
+<h3 class="font-headline-sm text-headline-sm text-on-surface flex items-center gap-2 mb-6">
+<span class="material-symbols-outlined text-error">warning</span>
+                    Action Required
+                </h3>
+<div class="flex flex-col gap-3">
+<div class="flex items-center justify-between p-3 rounded-lg bg-surface hover:bg-surface-container-low transition-colors border border-transparent hover:border-surface-variant cursor-pointer">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-tertiary">live_help</span>
+<span class="font-body-md text-body-md text-on-surface">Clarification Required</span>
+</div>
+<span class="bg-tertiary-container/20 text-tertiary font-label-md text-label-md px-2 py-1 rounded">2</span>
+</div>
+<div class="flex items-center justify-between p-3 rounded-lg bg-error-container/20 border border-error/20 hover:bg-error-container/40 transition-colors cursor-pointer">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-error">replay</span>
+<span class="font-body-md text-body-md text-error font-medium">Rejected / Re-upload</span>
+</div>
+<span class="bg-error text-on-error font-label-md text-label-md px-2 py-1 rounded">1</span>
+</div>
+<div class="flex items-center justify-between p-3 rounded-lg bg-surface hover:bg-surface-container-low transition-colors border border-transparent hover:border-surface-variant cursor-pointer">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-tertiary">event_busy</span>
+<span class="font-body-md text-body-md text-on-surface">Near Due Date</span>
+</div>
+<span class="bg-tertiary-container/20 text-tertiary font-label-md text-label-md px-2 py-1 rounded">4</span>
+</div>
+<div class="flex items-center justify-between p-3 rounded-lg bg-surface hover:bg-surface-container-low transition-colors border border-transparent hover:border-surface-variant cursor-pointer">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-outline">hourglass_empty</span>
+<span class="font-body-md text-body-md text-on-surface">Awaiting Review</span>
+</div>
+<span class="bg-surface-container-high text-on-surface font-label-md text-label-md px-2 py-1 rounded">5</span>
+</div>
+</div>
+</div>
+<!-- Department Progress Panel -->
+<div class="bg-surface-container-lowest rounded-xl shadow-sm border border-surface-container-low p-6">
+<div class="flex items-center justify-between mb-6">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Department Progress</h3>
+<button class="p-1 text-on-surface-variant hover:bg-surface-container rounded-full transition-colors">
+<span class="material-symbols-outlined text-[20px]">more_vert</span>
+</button>
+</div>
+<div class="flex flex-col gap-5">
+<!-- Progress Item -->
+<div class="flex flex-col gap-1.5">
+<div class="flex justify-between items-end">
+<span class="font-body-md text-body-md text-on-surface">Treasury</span>
+<span class="font-label-md text-label-md text-on-surface-variant">80%</span>
+</div>
+<div class="h-1.5 w-full bg-surface-container-high rounded-full overflow-hidden">
+<div class="h-full bg-primary rounded-full" style="width: 80%"></div>
+</div>
+</div>
+<!-- Progress Item -->
+<div class="flex flex-col gap-1.5">
+<div class="flex justify-between items-end">
+<span class="font-body-md text-body-md text-on-surface">Accounts</span>
+<span class="font-label-md text-label-md text-primary font-bold">100%</span>
+</div>
+<div class="h-1.5 w-full bg-surface-container-high rounded-full overflow-hidden">
+<div class="h-full bg-primary rounded-full" style="width: 100%"></div>
+</div>
+</div>
+<!-- Progress Item -->
+<div class="flex flex-col gap-1.5">
+<div class="flex justify-between items-end">
+<span class="font-body-md text-body-md text-on-surface">Finance</span>
+<span class="font-label-md text-label-md text-on-surface-variant">65%</span>
+</div>
+<div class="h-1.5 w-full bg-surface-container-high rounded-full overflow-hidden">
+<div class="h-full bg-tertiary rounded-full" style="width: 65%"></div>
+</div>
+</div>
+<!-- Progress Item -->
+<div class="flex flex-col gap-1.5">
+<div class="flex justify-between items-end">
+<span class="font-body-md text-body-md text-on-surface">Operations</span>
+<span class="font-label-md text-label-md text-on-surface-variant">75%</span>
+</div>
+<div class="h-1.5 w-full bg-surface-container-high rounded-full overflow-hidden">
+<div class="h-full bg-primary rounded-full" style="width: 75%"></div>
+</div>
+</div>
+<!-- Progress Item -->
+<div class="flex flex-col gap-1.5">
+<div class="flex justify-between items-end">
+<span class="font-body-md text-body-md text-on-surface">IT / Backend</span>
+<span class="font-label-md text-label-md text-on-surface-variant">90%</span>
+</div>
+<div class="h-1.5 w-full bg-surface-container-high rounded-full overflow-hidden">
+<div class="h-full bg-primary rounded-full" style="width: 90%"></div>
+</div>
+</div>
+</div>
+<button class="w-full mt-6 py-2.5 rounded border border-outline-variant text-on-surface-variant font-label-md text-label-md uppercase tracking-wider hover:bg-surface-container-low transition-colors flex items-center justify-center gap-2">
+                    View Monitoring Matrix
+                    <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+</div></main></div>
+</body></html>
